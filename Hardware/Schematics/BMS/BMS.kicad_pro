@@ -615,12 +615,12 @@
       "Root"
     ],
     [
-      "783225c8-3643-49dc-8462-abaa5f400cdd",
-      "Cell Voltage Measurement1"
-    ],
-    [
       "7aac3b5b-c7d8-4baf-bcab-67966757c8a2",
       "Cell Voltage Measurement"
+    ],
+    [
+      "c5e7af28-fe85-4925-b131-d5c3aa06bdd9",
+      "Current Sensing"
     ]
   ],
   "text_variables": {}

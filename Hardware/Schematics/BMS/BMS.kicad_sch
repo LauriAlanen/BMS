@@ -295,6 +295,12 @@
 		(uuid "99bdd101-8c25-46bb-99bb-92259a5f7c2c")
 	)
 	(junction
+		(at 251.46 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19096b9a-3fc3-44f4-be12-a2f61d02fe48")
+	)
+	(junction
 		(at 251.46 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -460,6 +466,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 25.4) (xy 251.46 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80c8af8c-88c4-43a6-b3db-03691fd7c9ac")
+	)
+	(wire
+		(pts
 			(xy 238.76 95.25) (xy 238.76 76.2)
 		)
 		(stroke
@@ -490,6 +506,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 53.34) (xy 248.92 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2cce5a2-4274-4418-a61c-3901e14c7046")
+	)
+	(wire
+		(pts
 			(xy 228.6 120.65) (xy 251.46 120.65)
 		)
 		(stroke
@@ -497,6 +523,16 @@
 			(type default)
 		)
 		(uuid "b38b75a5-c7de-4ba0-a2c8-a7c7f5f2d0d0")
+	)
+	(wire
+		(pts
+			(xy 248.92 25.4) (xy 248.92 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf4d2bff-5fb2-469c-a5f3-71f1f0325b6a")
 	)
 	(wire
 		(pts
@@ -530,6 +566,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 53.34) (xy 251.46 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa84150c-5046-4e9f-9d7d-ddba08fd1330")
+	)
+	(wire
+		(pts
 			(xy 228.6 83.82) (xy 228.6 120.65)
 		)
 		(stroke
@@ -537,6 +583,72 @@
 			(type default)
 		)
 		(uuid "fd9f0469-369d-44f9-95a9-923d931eaf16")
+	)
+	(global_label "I_out"
+		(shape output)
+		(at 251.46 25.4 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "21f8e3fd-afc6-4e8e-9530-fac860cdb3af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.46 17.8187 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+3.3V"
+		(shape input)
+		(at 248.92 58.42 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "59bd6a4d-8c12-40ae-be19-96e0478f4553")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 67.09 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "U_Shunt"
+		(shape output)
+		(at 248.92 25.4 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b98c3806-878c-4712-8ad1-77662a355c5d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 248.92 14.7345 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1022,6 +1134,88 @@
 			(project "BMS"
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 245.11 30.48)
+		(size 10.16 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c5e7af28-fe85-4925-b131-d5c3aa06bdd9")
+		(property "Sheetname" "Current Sensing"
+			(at 244.3984 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sensing.kicad_sch"
+			(at 255.8546 53.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3.3V" input
+			(at 248.92 53.34 270)
+			(uuid "22e212c4-6166-4016-b1b4-53ca8064905c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I_in" input
+			(at 251.46 53.34 270)
+			(uuid "d2156d04-1145-45ec-b792-3703919f9df6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "U_Shunt" output
+			(at 248.92 30.48 90)
+			(uuid "f41747f3-63e1-4d58-8b6b-c5ed202d20f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I_out" output
+			(at 251.46 30.48 90)
+			(uuid "94fd01ff-eab1-4e53-86da-5dc6d7de30b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(page "3")
 				)
 			)
 		)

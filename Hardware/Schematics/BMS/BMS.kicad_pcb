@@ -1,2 +1,4495 @@
-(kicad_pcb (version 20241229) (generator "pcbnew") (generator_version "9.0")
+(kicad_pcb
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting front back)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12.000000)
+			(dashed_line_gap_ratio 3.000000)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(hpglpennumber 1)
+			(hpglpenspeed 20)
+			(hpglpendiameter 15.000000)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(net 0 "")
+	(net 1 "GND")
+	(net 2 "/Cell Voltage Measurement/+5v")
+	(net 3 "Net-(IC1-Y_COM_OUT{slash}IN)")
+	(net 4 "/Cell Voltage Measurement/BIT_1")
+	(net 5 "/Cell Voltage Measurement/MUX2")
+	(net 6 "Net-(IC1-X_COM_IN{slash}OUT_)")
+	(net 7 "/Cell Voltage Measurement/MUX0")
+	(net 8 "/Cell Voltage Measurement/INH")
+	(net 9 "/Cell Voltage Measurement/MUX1")
+	(net 10 "/Cell Voltage Measurement/MUX3")
+	(net 11 "/Cell Voltage Measurement/BIT_0")
+	(net 12 "Net-(IC2-+IN)")
+	(net 13 "/Cell Voltage Measurement/U_BT")
+	(net 14 "Net-(IC2--IN)")
+	(net 15 "unconnected-(C2-Pad1)")
+	(net 16 "/Current Sensing/+3.3V")
+	(net 17 "Net-(IC3-VIN+)")
+	(net 18 "OP_Vout")
+	(net 19 "/Current Sensing/I_in")
+	(net 20 "/Current Sensing/I_out")
+	(net 21 "/Current Sensing/U_Shunt")
+	(footprint "3rdparty:C0603"
+		(layer "F.Cu")
+		(uuid "0446e64f-f82a-46c2-9284-6a3b3962d0ce")
+		(at 97.625 94.425)
+		(descr "C0603")
+		(tags "Capacitor")
+		(property "Reference" "C1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "8240a6e5-263a-4c0a-ad01-f3490a97f0d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "C0603C104K4RACTU"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8236edf3-c73d-4c10-8fbf-77e82e2072d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14f1c90a-89a6-477b-a7d8-7d3aa2079836")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "SMD Comm X7R, Ceramic, 0.1 uF, 10%, 16 VDC, 40 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 3.5 % , 5 GOhms, 7.3 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2bcc91d-3758-43f3-bb33-3e8aad9bd439")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.87"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ec82813-49bd-41bf-81ff-b67547d23df7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "80-C0603C104K4R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de473ae6-ff6f-4e43-aaef-a47acaee5ef9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C104K4RACTU?qs=l5k%252BbMnNDknCtKnMv1oEgA%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97983a9f-7f54-4562-ba8a-4daadb862abf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "KEMET"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b33d0517-310d-49a8-8f20-54ea4e2cd704")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C0603C104K4RACTU"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08673d26-10ad-4625-88d0-81b198766175")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7aac3b5b-c7d8-4baf-bcab-67966757c8a2/64a7d566-e4b5-48a9-b69a-92ba86743f83")
+		(sheetname "/Cell Voltage Measurement/")
+		(sheetfile "voltage_measurement.kicad_sch")
+		(attr smd)
+		(fp_circle
+			(center -1.65 0)
+			(end -1.65 0.05)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "565ea5b8-4a74-459f-a26e-0850890c94c1")
+		)
+		(fp_line
+			(start -2.075 -1.4)
+			(end 2.075 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9774369b-20d8-4c77-ad0d-b007aa320e05")
+		)
+		(fp_line
+			(start -2.075 1.4)
+			(end -2.075 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "df584654-2849-4046-90f7-2fc93b7b8a21")
+		)
+		(fp_line
+			(start 2.075 -1.4)
+			(end 2.075 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f9270c65-6ce7-476f-b800-90e430ebfac8")
+		)
+		(fp_line
+			(start 2.075 1.4)
+			(end -2.075 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "15c473b8-b923-4c89-a5a4-b1b320c48813")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a2bcf3d0-1147-4bc1-b217-dc985f39cb94")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "65e49a2d-ed89-4095-93a9-4e8b14ddf6fa")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e4792ab2-bceb-47f0-b7ee-fba3ded1bca3")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f2b2a53f-693b-4685-a915-e19817717782")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "47207678-fff5-4f45-a6a5-2e5c0e371aca")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.8 0)
+			(size 0.95 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 2 "/Cell Voltage Measurement/+5v")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "ec6397a1-62df-4a08-af2e-2628b0ae5e56")
+		)
+		(pad "2" smd rect
+			(at 0.8 0)
+			(size 0.95 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "62dc21d1-0186-4ba3-88ef-d38ab07d04f8")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\C0603C104K4RACTU.stp"
+			(offset
+				(xyz -0.8699999917 -0.4799999821 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:ERA3AEB101V"
+		(layer "F.Cu")
+		(uuid "1dbe8bec-daf8-4e52-8569-a8774ff50b2f")
+		(at 107.575 89.375)
+		(descr "ERA3A")
+		(tags "Resistor")
+		(property "Reference" "R4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "ef82830c-bfd4-4fb2-98f6-bcfd1a119596")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "ERA-3AEB103V"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a9d26991-e85c-44cb-a927-d0d77fe8fa95")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f6d194a-f062-4c63-b536-3ccf17ca0b52")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0603 1/10W 10Kohms 0.1% 25ppm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d7fec97-16b1-4df2-b19f-fe81fc8b3b11")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.55"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41a89d4e-83a5-4afb-880d-897c28cf1e70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-3AEB103V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f8ddf51-ab5f-498e-8e86-35a59ea67a5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB103V?qs=1VWA5LkbEaprA2zo9bMIGA%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6aed77a0-55fc-42c5-bbe6-111cff54d873")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c5af308-48be-47c9-9b0b-807e5d6a3aaf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-3AEB103V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8dc51bff-9360-49e6-8fa8-198bb9508cc4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7aac3b5b-c7d8-4baf-bcab-67966757c8a2/cfdf8520-9738-4e29-ae1a-b2f68ef80059")
+		(sheetname "/Cell Voltage Measurement/")
+		(sheetfile "voltage_measurement.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.3 -0.05)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bf094468-e022-4139-9bc2-4639199c7b28")
+		)
+		(fp_line
+			(start -1.3 0.05)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "14ff58ec-f90e-4fed-8d7e-ca56e325c49d")
+		)
+		(fp_arc
+			(start -1.3 -0.05)
+			(mid -1.25 0)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "71457ec3-baad-465b-bbe1-fface46a6b06")
+		)
+		(fp_arc
+			(start -1.3 0.05)
+			(mid -1.35 0)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "58a45758-e01f-4b53-9b55-a4ae98811666")
+		)
+		(fp_line
+			(start -1.525 -0.75)
+			(end 1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "aa443da0-33bb-4aac-aa01-56a5c171d35f")
+		)
+		(fp_line
+			(start -1.525 0.75)
+			(end -1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c55975c5-3d44-4285-8bbc-f2a7c0b4cb85")
+		)
+		(fp_line
+			(start 1.525 -0.75)
+			(end 1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "55ead8ce-c5ff-470a-b96f-449c12ff145d")
+		)
+		(fp_line
+			(start 1.525 0.75)
+			(end -1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "279b7081-9814-4126-a6c5-1fac3b9438a7")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "30e4c7ee-12e7-4319-8d3f-af7ad0466943")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cc2f58de-45ac-419f-ac08-ea3b3d45fe6d")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "49ddaf21-7b29-46ca-af56-dc9ab228c730")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7ed7124e-86c5-4ae8-85ed-1415f3bdf1f3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "dd0bebea-6551-4f92-b847-c770b3d55817")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "Net-(IC1-Y_COM_OUT{slash}IN)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "a3a56e6d-0d77-4766-9b21-aea3985f690b")
+		)
+		(pad "2" smd rect
+			(at 0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 14 "Net-(IC2--IN)")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "eaf53b9c-c008-4ab0-8ee0-29d620353981")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\ERA-3AEB103V.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:CSNL2512FT3L00"
+		(layer "F.Cu")
+		(uuid "24984b7a-271a-4851-acab-d2c769792109")
+		(at 99.575 70)
+		(descr "CSNL2512FT3L00")
+		(tags "Resistor")
+		(property "Reference" "R5"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "642226d2-a5a1-4dbf-be2c-3ebab7193ec5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "CSNL2512FT3L00"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f2a05fde-3bdb-4a82-9250-c0985fd67b1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://cs.seielect.com/catalog/SEI-CSNL.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a7ac3ba-aecf-4dd0-b498-82803ebd7442")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "RES SHUNT, 2512, 0.003 ohm, 1%, 2W"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e6ce9b4-cb3d-4545-a0ee-a52acc07dd88")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.75"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "345ad609-9c8a-4ed5-82b2-46c5b757ff18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0aa2ee36-139c-4882-bacf-647f936a0c7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c2aa42e-0c7f-481a-8fb1-0721f36aa71c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Stackpole Electronics, Inc."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d45839c4-43d0-4413-974e-1edd07fd3eb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CSNL2512FT3L00"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d103f90-1986-42bf-9130-41092cffe98e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c5e7af28-fe85-4925-b131-d5c3aa06bdd9/1eeda4e1-6634-4230-a638-e2460ebbfbc2")
+		(sheetname "/Current Sensing/")
+		(sheetfile "current_sensing.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.4 -1.59)
+			(end 1.4 -1.59)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2fe67c21-866a-4912-b941-5b23015917ad")
+		)
+		(fp_line
+			(start -1.4 1.59)
+			(end 1.4 1.59)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e46df50e-1796-424f-9a26-2eb909a0dfe2")
+		)
+		(fp_line
+			(start -4.4 -2.7)
+			(end 4.4 -2.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3a506330-827f-41b5-8ee3-84ab5534c35f")
+		)
+		(fp_line
+			(start -4.4 2.7)
+			(end -4.4 -2.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "77c6d240-4840-45fc-b4c6-150dd402a0ed")
+		)
+		(fp_line
+			(start 4.4 -2.7)
+			(end 4.4 2.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3d62b341-1ad9-4c47-af00-d85dc7e0625a")
+		)
+		(fp_line
+			(start 4.4 2.7)
+			(end -4.4 2.7)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1cdebae3-bcb0-4aee-9736-9fa59e31d0d6")
+		)
+		(fp_line
+			(start -3.175 -1.59)
+			(end 3.175 -1.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "29ecf78b-5ac0-4baf-bafc-332fbfac5072")
+		)
+		(fp_line
+			(start -3.175 1.59)
+			(end -3.175 -1.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "54c3be63-c60c-463b-af45-665adc968f56")
+		)
+		(fp_line
+			(start 3.175 -1.59)
+			(end 3.175 1.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3897882b-451c-4f1b-b89e-fdf64bdf4cbf")
+		)
+		(fp_line
+			(start 3.175 1.59)
+			(end -3.175 1.59)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "dfb5c0f8-80e2-4afc-b969-d6f8c217c3e0")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "3ae5b9b9-96fe-49ce-a676-81284a46f8ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -2.585 0)
+			(size 1.63 3.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 19 "/Current Sensing/I_in")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "28742d9d-44b2-4195-87f4-9bc654e9d955")
+		)
+		(pad "2" smd rect
+			(at 2.585 0)
+			(size 1.63 3.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 20 "/Current Sensing/I_out")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "ed625689-d749-47da-bfd3-544e4eca37fd")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\CSNL2512FT3L00.stp"
+			(offset
+				(xyz -3.160000038 1.580000019 0.009999999626)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:SOT65P210X110-5N"
+		(layer "F.Cu")
+		(uuid "3e9234f7-3fb2-4239-bba0-88fc275e79db")
+		(at 102.55 94.35)
+		(descr "OPA333AIDCKR")
+		(tags "Integrated Circuit")
+		(property "Reference" "IC2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "33fc63da-842f-4647-a62f-82d2f80cf18f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "OPA333AIDCKR"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b37719b1-cab9-4de7-8725-9b916e1e27da")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa333.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2bd4577-8da7-48c2-b69a-de694fae1786")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "1.8V, 17A, microPower, Precision, Zero-Drift CMOS Op Amp"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "973c0ee1-e030-4d1b-a51d-f77c3afbc6c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "1.1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c8398e3-bac5-4a68-951b-e64b924a04f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "595-OPA333AIDCKR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a67e0fe-a25a-4a76-947e-9e173a521c7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/OPA333AIDCKR?qs=7nS3%252BbEUL6sD%252Blxh0%252BShWA%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e788cad7-724e-42ea-8781-569ceca4efd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38dfa1b5-73a9-4f69-b04a-56e97dc27fce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "OPA333AIDCKR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2eca705-5f7e-452b-b954-11d0f2bf64f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7aac3b5b-c7d8-4baf-bcab-67966757c8a2/ae659285-577a-46ea-9d99-f0f8264e3a80")
+		(sheetname "/Cell Voltage Measurement/")
+		(sheetfile "voltage_measurement.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.55 -1.1)
+			(end -0.35 -1.1)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1d72af4d-4e59-4c31-b95e-210a11a615e0")
+		)
+		(fp_line
+			(start -1.8 -1.325)
+			(end 1.8 -1.325)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0a7b17c1-46eb-4fb6-84df-1ecabfaf00af")
+		)
+		(fp_line
+			(start -1.8 1.325)
+			(end -1.8 -1.325)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a09fee24-4952-4af1-876b-d38c4b768956")
+		)
+		(fp_line
+			(start 1.8 -1.325)
+			(end 1.8 1.325)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a48ef585-6af0-43f0-848c-2a695abd5c86")
+		)
+		(fp_line
+			(start 1.8 1.325)
+			(end -1.8 1.325)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "cbf627bd-3cf2-4f37-8af9-962f874539ad")
+		)
+		(fp_line
+			(start -0.625 -1)
+			(end 0.625 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5e5610d2-3067-4ed0-af61-4cd7434cfe09")
+		)
+		(fp_line
+			(start -0.625 -0.35)
+			(end 0.025 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8470d590-029e-46ee-8e0e-6754fd8417e6")
+		)
+		(fp_line
+			(start -0.625 1)
+			(end -0.625 -1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9dff4ff6-7c5d-422f-aa83-b805dac6c45a")
+		)
+		(fp_line
+			(start 0.625 -1)
+			(end 0.625 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b86b170a-023c-4f6d-8145-c7ac41f45602")
+		)
+		(fp_line
+			(start 0.625 1)
+			(end -0.625 1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "85a45adb-ea3c-4f9f-8dbe-0908f5b65be8")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f04ddfda-9a80-4f5e-950e-0a6c6f26a456")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.95 -0.65 90)
+			(size 0.4 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 12 "Net-(IC2-+IN)")
+			(pinfunction "+IN")
+			(pintype "passive")
+			(uuid "1ac76988-8cb6-46aa-9240-0499538c0353")
+		)
+		(pad "2" smd rect
+			(at -0.95 0 90)
+			(size 0.4 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "V-")
+			(pintype "passive")
+			(uuid "fa67c4ce-0e0a-4282-96c5-01b15278a569")
+		)
+		(pad "3" smd rect
+			(at -0.95 0.65 90)
+			(size 0.4 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 14 "Net-(IC2--IN)")
+			(pinfunction "-IN")
+			(pintype "passive")
+			(uuid "34710f6c-18c3-4b3a-904d-7daa9cf52efb")
+		)
+		(pad "4" smd rect
+			(at 0.95 0.65 90)
+			(size 0.4 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 13 "/Cell Voltage Measurement/U_BT")
+			(pinfunction "OUT")
+			(pintype "passive")
+			(uuid "dcd7adfb-09da-48e3-8c39-694c080a2252")
+		)
+		(pad "5" smd rect
+			(at 0.95 -0.65 90)
+			(size 0.4 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 2 "/Cell Voltage Measurement/+5v")
+			(pinfunction "V+")
+			(pintype "passive")
+			(uuid "0d03d293-5431-4b75-91a9-d09edb382029")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\OPA333AIDCKR.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:C0603"
+		(layer "F.Cu")
+		(uuid "420dae55-895d-4243-b150-d124a0dbd845")
+		(at 85.425 81.6)
+		(descr "C0603")
+		(tags "Capacitor")
+		(property "Reference" "C3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "f6bc781e-9885-4515-b157-7ff9db334437")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "C0603C104K4RACTU"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5fec80de-0ec8-4891-a2f7-065f4a69d839")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b865175-0cb4-4da2-a49a-8bd6b486501b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "SMD Comm X7R, Ceramic, 0.1 uF, 10%, 16 VDC, 40 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 3.5 % , 5 GOhms, 7.3 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e40eea02-3fd2-4ff8-87bb-ae00e101225d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.87"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "947ed68d-43b3-438b-bb22-c6d812ce776a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "80-C0603C104K4R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60cc8ea1-00f3-4eb6-871b-cf01b9d87548")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C104K4RACTU?qs=l5k%252BbMnNDknCtKnMv1oEgA%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1dba2075-18b9-4ace-9f59-6535bacdf43f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "KEMET"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2e8df4c-52d3-478d-a715-5bad24de4429")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C0603C104K4RACTU"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2395406b-68e2-470e-9f18-cd16ca5503e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c5e7af28-fe85-4925-b131-d5c3aa06bdd9/4bb24f1b-4765-412d-bd94-8a686b945bd5")
+		(sheetname "/Current Sensing/")
+		(sheetfile "current_sensing.kicad_sch")
+		(attr smd)
+		(fp_circle
+			(center -1.65 0)
+			(end -1.65 0.05)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "d338493f-8c0d-4a15-993f-61547dd476b2")
+		)
+		(fp_line
+			(start -2.075 -1.4)
+			(end 2.075 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "3d1722cb-4d82-4aca-8c82-07439dbcba99")
+		)
+		(fp_line
+			(start -2.075 1.4)
+			(end -2.075 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a0379a15-f6b1-4fca-b56f-740f4c3076b1")
+		)
+		(fp_line
+			(start 2.075 -1.4)
+			(end 2.075 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "52408948-2a83-4465-9a68-26ac9fc380b2")
+		)
+		(fp_line
+			(start 2.075 1.4)
+			(end -2.075 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "59e7b646-53f2-4427-be16-ffb789caf10c")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "36df10aa-b08a-4074-9802-6af60087ed7a")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "718c4cc0-0ba6-4ddb-ad10-b2e15e4fe885")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4940fe2b-8710-4560-8261-090b9690f3f5")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6f4fd288-02eb-4396-b66f-a5e8d4791d67")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "bd2db36c-8fdc-42ae-9dc8-680aef7f4ec0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.8 0)
+			(size 0.95 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "c316a67c-4d62-45cf-bfee-df89bf3b910f")
+		)
+		(pad "2" smd rect
+			(at 0.8 0)
+			(size 0.95 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 16 "/Current Sensing/+3.3V")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "5e10893c-8a3f-49be-b124-54fe734e6a82")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\C0603C104K4RACTU.stp"
+			(offset
+				(xyz -0.8699999917 -0.4799999821 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:ERA3AEB101V"
+		(layer "F.Cu")
+		(uuid "4b4044de-e934-40c9-a86c-979dd4f4f1d9")
+		(at 90.075 88.15)
+		(descr "ERA3A")
+		(tags "Resistor")
+		(property "Reference" "R7"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "dd4ab922-b539-4647-b979-3b01ce245970")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "ERA-3AEB103V"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a8c215c7-3d17-4a1f-960d-bfbd47c46a51")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acbef124-c18b-4dbf-b595-b7fb05e4ba22")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0603 1/10W 10Kohms 0.1% 25ppm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6ff063c-ac4c-4865-9247-d79a927dfa33")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.55"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ece7cac0-43ac-4795-ade8-3db631402fc1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-3AEB103V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9441b807-e9d0-4c66-a385-7b69b19bc279")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB103V?qs=1VWA5LkbEaprA2zo9bMIGA%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da0c7e91-1441-4a91-ae3c-a2d00414a44d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "502ac6df-dcce-447a-b270-e5bac5fd2ebe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-3AEB103V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99c610a0-7de5-4e11-949a-e02b50090285")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c5e7af28-fe85-4925-b131-d5c3aa06bdd9/215ac55a-0cab-4fce-907e-285513632226")
+		(sheetname "/Current Sensing/")
+		(sheetfile "current_sensing.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.3 -0.05)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cacc5a83-becc-4aa2-b996-f8676fbd0c27")
+		)
+		(fp_line
+			(start -1.3 0.05)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1f5c9898-1214-4e83-b29d-6909051dc78a")
+		)
+		(fp_arc
+			(start -1.3 -0.05)
+			(mid -1.25 0)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e8103f2d-1af5-4e94-8153-e2f24d2a360b")
+		)
+		(fp_arc
+			(start -1.3 0.05)
+			(mid -1.35 0)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d449b0fd-934b-4147-92f6-c2267145d926")
+		)
+		(fp_line
+			(start -1.525 -0.75)
+			(end 1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c75728c3-5fce-4d0a-a12a-faf489f0f3a4")
+		)
+		(fp_line
+			(start -1.525 0.75)
+			(end -1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8f288132-c78f-4f4e-91a6-085f5c2fe905")
+		)
+		(fp_line
+			(start 1.525 -0.75)
+			(end 1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e43e83c4-de74-4b0d-b63f-a0668497b910")
+		)
+		(fp_line
+			(start 1.525 0.75)
+			(end -1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ac254841-84b1-4a23-8718-9ae94c549080")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "29235cf7-8866-4d25-b624-12dccede532a")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ce1e54e0-d20c-4d3c-9583-5fc36a3f63f0")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6c67bcb5-2658-4f67-b47d-072e135ea158")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "17b22992-5c3b-403e-89c5-60b95fcc6a1d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "081dba54-37c1-4fd2-b53e-cbb3f014c3ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 17 "Net-(IC3-VIN+)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "ffa0ed2d-9bed-46a8-8118-4ed5d7c47446")
+		)
+		(pad "2" smd rect
+			(at 0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "eefa99b5-c480-4ed0-b911-86b5eeb81f6e")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\ERA-3AEB103V.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:C0603"
+		(layer "F.Cu")
+		(uuid "7cbb880a-8cba-408b-b0df-d28f275d2339")
+		(at 91.7 94.5)
+		(descr "C0603")
+		(tags "Capacitor")
+		(property "Reference" "C2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "c3a4fb7b-4271-4fa4-94c0-89eb2f0511f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "C0603C104K4RACTU"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "32274df2-4c35-45a3-81b5-3f00f24279bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b098411-ccaf-42d5-af1f-9dfdfe83f9ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "SMD Comm X7R, Ceramic, 0.1 uF, 10%, 16 VDC, 40 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 3.5 % , 5 GOhms, 7.3 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2144c850-dd3e-4bd0-bda4-e86ff6eab308")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.87"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23b6d845-4ec8-427e-8ec1-86df56d1eec8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "80-C0603C104K4R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a29ad46e-aa26-4617-ad1d-e82000597059")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C104K4RACTU?qs=l5k%252BbMnNDknCtKnMv1oEgA%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94d95ebb-19ef-4db6-8f52-92ecf15f1dba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "KEMET"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7695da27-bebf-49fb-ac82-212127d13f21")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C0603C104K4RACTU"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8691be1-b2b1-4dc0-8d1a-2529fd72971f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7aac3b5b-c7d8-4baf-bcab-67966757c8a2/a6ea1ac9-1b92-4182-9122-dc253234d45b")
+		(sheetname "/Cell Voltage Measurement/")
+		(sheetfile "voltage_measurement.kicad_sch")
+		(attr smd)
+		(fp_circle
+			(center -1.65 0)
+			(end -1.65 0.05)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "10d750d0-191c-43d1-82a1-01186165e35b")
+		)
+		(fp_line
+			(start -2.075 -1.4)
+			(end 2.075 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ef3e9395-3ff2-4263-9537-c057c2756295")
+		)
+		(fp_line
+			(start -2.075 1.4)
+			(end -2.075 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ca065f32-1ec3-4050-9c75-0decf75ee7b7")
+		)
+		(fp_line
+			(start 2.075 -1.4)
+			(end 2.075 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4b3bb88c-eab2-4bd8-90e9-5b2cbdcd5064")
+		)
+		(fp_line
+			(start 2.075 1.4)
+			(end -2.075 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0922ba47-b352-4b96-9276-f4b61e4f415c")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "dad3049e-d866-4d02-9ed4-fb5e89213d2e")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0b00e95e-dae9-42a4-8d02-ec78d4102758")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7ebd6be0-11b5-4597-9cab-bab7a41c7d89")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "aae138d2-b085-46c3-9169-6afcb14718ee")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "7e402a3e-3801-4959-a0e5-cb6374629f70")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.8 0)
+			(size 0.95 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 15 "unconnected-(C2-Pad1)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "0d06e5d0-bfd5-4148-bca6-54ec69638c4c")
+		)
+		(pad "2" smd rect
+			(at 0.8 0)
+			(size 0.95 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 2 "/Cell Voltage Measurement/+5v")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "a657bfbc-bb25-4f23-b003-15bb22132106")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\C0603C104K4RACTU.stp"
+			(offset
+				(xyz -0.8699999917 -0.4799999821 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:SOIC127P780X200-16N"
+		(layer "F.Cu")
+		(uuid "9e5dca3c-5753-4795-946b-d93b82638865")
+		(at 100.275 86.475)
+		(descr "NS (R-PDSO-G16)")
+		(tags "Integrated Circuit")
+		(property "Reference" "IC1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "c366f0c1-c5ee-4092-b4a2-c93ec52d810f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "CD4052BNSR"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "618f2826-48d4-4a20-808b-1fa542c0946e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/cd4052b"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c543b02-2172-4cae-bf12-1641f9f60220")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "CMOS Differential 4-Channel Analog Multiplexer/Demultiplexer with Logic-Level Conversion"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d50d6eb-cbee-42c4-80e1-79c5b60fcaea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "2"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4fadc86e-6da5-4138-8787-dd1ab9be4268")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "595-CD4052BNSR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac0c82b4-0cfd-448b-ad68-7cea31781b31")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/CD4052BNSR?qs=L5CvrNUdZiocusu2t6yl5g%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4195d7e7-3689-4f6e-a8c3-3ba629a8a420")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cf2d810-2ca2-478b-8518-da27dea7672d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CD4052BNSR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be4bcebf-3978-4020-9e8e-7511ead542cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7aac3b5b-c7d8-4baf-bcab-67966757c8a2/0283eb8e-aaf4-41b3-8382-e1d18d57cdee")
+		(sheetname "/Cell Voltage Measurement/")
+		(sheetfile "voltage_measurement.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -4.475 -5.145)
+			(end -2.65 -5.145)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "941b9dac-d877-4bf4-af7e-726d0e0b1074")
+		)
+		(fp_line
+			(start -2.3 -5.1)
+			(end 2.3 -5.1)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fd7fe425-9455-4071-b35b-cc41990fdab1")
+		)
+		(fp_line
+			(start -2.3 5.1)
+			(end -2.3 -5.1)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c1aa5007-4f8e-4768-aa9a-da7d38f539fd")
+		)
+		(fp_line
+			(start 2.3 -5.1)
+			(end 2.3 5.1)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4c665663-6f92-49cb-836b-dccd1417aa04")
+		)
+		(fp_line
+			(start 2.3 5.1)
+			(end -2.3 5.1)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "90178b24-267a-4480-85d9-ac212e886b9e")
+		)
+		(fp_line
+			(start -4.725 -5.5)
+			(end 4.725 -5.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "044c4bba-971b-4272-a8d0-eedb7f31818f")
+		)
+		(fp_line
+			(start -4.725 5.5)
+			(end -4.725 -5.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7b663cc7-ee91-4a22-93d0-0819a95bf290")
+		)
+		(fp_line
+			(start 4.725 -5.5)
+			(end 4.725 5.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a3b76ff3-922e-4cca-b125-2a250e57a549")
+		)
+		(fp_line
+			(start 4.725 5.5)
+			(end -4.725 5.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0cbed27a-8b59-439c-a9e5-09d6c001304c")
+		)
+		(fp_line
+			(start -2.65 -5.1)
+			(end 2.65 -5.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0a687d29-a907-407e-810a-f7d272dadcd4")
+		)
+		(fp_line
+			(start -2.65 -3.83)
+			(end -1.38 -5.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "74c40ddd-4c21-49e6-bceb-c3531fe76c0a")
+		)
+		(fp_line
+			(start -2.65 5.1)
+			(end -2.65 -5.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c02a540a-c521-4f6b-b3ae-320fb8e42c87")
+		)
+		(fp_line
+			(start 2.65 -5.1)
+			(end 2.65 5.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c6c92b8d-949b-4c62-be44-ff0da7427458")
+		)
+		(fp_line
+			(start 2.65 5.1)
+			(end -2.65 5.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8529f2a3-a71e-4bac-8a80-77ebe63b8b5e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "85f9da62-e99f-4bca-9a08-b8e0d3bfcc00")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -3.562 -4.445 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 9 "/Cell Voltage Measurement/MUX1")
+			(pinfunction "Y_CH_0_IN/OUT")
+			(pintype "passive")
+			(uuid "a20d74ff-b4ed-43ea-8960-a70d10ce0603")
+		)
+		(pad "2" smd rect
+			(at -3.562 -3.175 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 10 "/Cell Voltage Measurement/MUX3")
+			(pinfunction "Y_CH_2_IN/OUT")
+			(pintype "passive")
+			(uuid "04d6c641-75a9-477c-bfe7-6cefefda1c35")
+		)
+		(pad "3" smd rect
+			(at -3.562 -1.905 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 3 "Net-(IC1-Y_COM_OUT{slash}IN)")
+			(pinfunction "Y_COM_OUT/IN")
+			(pintype "passive")
+			(uuid "6b31fd67-8266-473e-b6a7-7a4d9f6c500f")
+		)
+		(pad "4" smd rect
+			(at -3.562 -0.635 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "Y_CH_3_IN/OUT")
+			(pintype "passive")
+			(uuid "ba9560f5-1048-415b-952b-54b35afff949")
+		)
+		(pad "5" smd rect
+			(at -3.562 0.635 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 5 "/Cell Voltage Measurement/MUX2")
+			(pinfunction "Y_CH_1_IN/OUT_")
+			(pintype "passive")
+			(uuid "683e3c10-ccce-4d39-af82-a7a4898c36d3")
+		)
+		(pad "6" smd rect
+			(at -3.562 1.905 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 8 "/Cell Voltage Measurement/INH")
+			(pinfunction "INH")
+			(pintype "passive")
+			(uuid "f8c7fced-d4d0-4b96-a2c7-1f5ef008e310")
+		)
+		(pad "7" smd rect
+			(at -3.562 3.175 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "VEE")
+			(pintype "passive")
+			(uuid "c47fbc48-3f3a-4807-9765-1a90bb912cc1")
+		)
+		(pad "8" smd rect
+			(at -3.562 4.445 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "VSS")
+			(pintype "passive")
+			(uuid "d82b541f-c98a-4e62-9658-c9e4c89353ee")
+		)
+		(pad "9" smd rect
+			(at 3.562 4.445 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 4 "/Cell Voltage Measurement/BIT_1")
+			(pinfunction "B")
+			(pintype "passive")
+			(uuid "e459d04f-ef81-47b3-91b3-1acdf3d625cc")
+		)
+		(pad "10" smd rect
+			(at 3.562 3.175 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 11 "/Cell Voltage Measurement/BIT_0")
+			(pinfunction "A")
+			(pintype "passive")
+			(uuid "f7a4e1e5-5318-4f17-947a-7779ce43fd9f")
+		)
+		(pad "11" smd rect
+			(at 3.562 1.905 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 10 "/Cell Voltage Measurement/MUX3")
+			(pinfunction "X_CH_3_IN/OUT_")
+			(pintype "passive")
+			(uuid "1d063e9a-9629-45ae-8417-117edd007c6c")
+		)
+		(pad "12" smd rect
+			(at 3.562 0.635 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 7 "/Cell Voltage Measurement/MUX0")
+			(pinfunction "X_CH_0_IN/OUT")
+			(pintype "passive")
+			(uuid "a7ac91cc-8f02-4e99-a706-e1988d470cd5")
+		)
+		(pad "13" smd rect
+			(at 3.562 -0.635 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 6 "Net-(IC1-X_COM_IN{slash}OUT_)")
+			(pinfunction "X_COM_IN/OUT_")
+			(pintype "passive")
+			(uuid "e88fa7ce-c2dd-4171-b1ac-acc6890b7507")
+		)
+		(pad "14" smd rect
+			(at 3.562 -1.905 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 9 "/Cell Voltage Measurement/MUX1")
+			(pinfunction "X_CH_1_IN/OUT")
+			(pintype "passive")
+			(uuid "e682085e-11ba-434d-b121-3539987bb1ff")
+		)
+		(pad "15" smd rect
+			(at 3.562 -3.175 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 5 "/Cell Voltage Measurement/MUX2")
+			(pinfunction "X_CH_2_IN/OUT_")
+			(pintype "passive")
+			(uuid "fcbdd7da-566c-448c-9709-db938bd687b3")
+		)
+		(pad "16" smd rect
+			(at 3.562 -4.445 90)
+			(size 0.7 1.825)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 2 "/Cell Voltage Measurement/+5v")
+			(pinfunction "VDD")
+			(pintype "passive")
+			(uuid "d9c43228-e646-4ab2-80f4-0cae9570bd7d")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\CD4052BNSR.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:ERA3AEB101V"
+		(layer "F.Cu")
+		(uuid "b8b5947b-9165-47b1-96e4-8417dbda3fb5")
+		(at 107.575 81.725)
+		(descr "ERA3A")
+		(tags "Resistor")
+		(property "Reference" "R1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "bf7ae286-2252-4a20-bb02-c7cdbf699e7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "ERA-3AEB8661V"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2808e322-4cba-4b27-8cc9-0d03ebfef74c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/ERA-3AEB8661V.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5691cd8-d4fa-4b1b-9a7b-45ec96479ef5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0603 8.66Kohm 0.1% 25ppm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d784926-8cab-458c-8b68-e8fec45ee373")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.55"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00c39007-76e5-42f5-85bd-2bb74bbd846d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-3AEB8661V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61ed8c8a-5dec-4e7d-9b69-bfcc3683757b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=667-ERA-3AEB8661V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97119179-b768-4134-9c4a-de3b3ad02133")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbe55767-5a9b-4c09-a88c-83ebecdcf48a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-3AEB8661V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4485b053-6d7b-4cae-8d39-f5ca9c495008")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7aac3b5b-c7d8-4baf-bcab-67966757c8a2/65dd3176-365e-44a7-9d0f-88271e51a2ab")
+		(sheetname "/Cell Voltage Measurement/")
+		(sheetfile "voltage_measurement.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.3 -0.05)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "be6e9cb8-4b4f-46ea-8c93-35c3c5150db9")
+		)
+		(fp_line
+			(start -1.3 0.05)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a0e8ac79-d793-4f3d-92e4-37973357c66f")
+		)
+		(fp_arc
+			(start -1.3 -0.05)
+			(mid -1.25 0)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "153b3c62-ce10-49dd-8d45-b1084cce9080")
+		)
+		(fp_arc
+			(start -1.3 0.05)
+			(mid -1.35 0)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e9df041b-38f0-49c9-a521-af8fb1d479c1")
+		)
+		(fp_line
+			(start -1.525 -0.75)
+			(end 1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f86ebc53-9b02-49dc-aca0-729a7c5b6447")
+		)
+		(fp_line
+			(start -1.525 0.75)
+			(end -1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7c4a98a1-c7e3-438f-ba70-c3faaa013797")
+		)
+		(fp_line
+			(start 1.525 -0.75)
+			(end 1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "73419760-22b6-44ed-a6ef-ccc72a194c25")
+		)
+		(fp_line
+			(start 1.525 0.75)
+			(end -1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2d50f985-20c6-4507-bc22-0f61114f8763")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "12109cc3-796b-4538-ac10-ecc6e8f1b3fd")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "35c56705-1b6d-43c6-9442-21c9b7a3fdb5")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2611bd9b-99ed-4135-ad62-10bd65c8f4a5")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cc1bc0d9-f85a-4004-a098-b438e11c9d7d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "88e49f1d-fb90-4c4f-a6f1-83925a126382")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 12 "Net-(IC2-+IN)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "bd770a8d-19cc-4bf6-8070-df4b2e29ffba")
+		)
+		(pad "2" smd rect
+			(at 0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "f4245596-b4fb-47df-bcaa-f7c81b4bf156")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\ERA-3AEB103V.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:ERA3AEB101V"
+		(layer "F.Cu")
+		(uuid "c8953e31-c30c-4ec4-9246-68e44783105f")
+		(at 107.575 86.825)
+		(descr "ERA3A")
+		(tags "Resistor")
+		(property "Reference" "R3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "9f7ad880-399f-4a8e-9f0a-9c29b5b43469")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "ERA-3AEB103V"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "49832a94-101c-4f2a-950e-c68f5ea16b28")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8d880c4-e817-4a65-95d3-1e34544174cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0603 1/10W 10Kohms 0.1% 25ppm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5b86916b-61b2-44c1-ac2f-0c5feccdf24b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.55"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc0eb88f-9d89-4e31-a1f4-ecdf5354ba08")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-3AEB103V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1619085-8328-410f-9e99-c4d02b7c7a82")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB103V?qs=1VWA5LkbEaprA2zo9bMIGA%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08b56fea-ffec-4d2a-a42d-4bfe4392fee4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b8f0f27-f3a9-4375-bd8e-f601b2eabce2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-3AEB103V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8dbc54c7-4eab-4293-b09b-86d7fa3c3b2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7aac3b5b-c7d8-4baf-bcab-67966757c8a2/3d9b21de-8de5-4e86-9bf5-1f2392fb4465")
+		(sheetname "/Cell Voltage Measurement/")
+		(sheetfile "voltage_measurement.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.3 -0.05)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8c397706-0420-4c2c-ba8f-c24b8a6647f1")
+		)
+		(fp_line
+			(start -1.3 0.05)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c80208bf-13f5-498d-9db9-967ea9e9b991")
+		)
+		(fp_arc
+			(start -1.3 -0.05)
+			(mid -1.25 0)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d62b8bf0-f92a-4065-af9d-4c5b16ff3ce4")
+		)
+		(fp_arc
+			(start -1.3 0.05)
+			(mid -1.35 0)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a2652b84-1633-499b-8860-56a8dc7db71c")
+		)
+		(fp_line
+			(start -1.525 -0.75)
+			(end 1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "fba80d05-972c-4653-b9e3-df39c0f6ad55")
+		)
+		(fp_line
+			(start -1.525 0.75)
+			(end -1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7ef5e7ac-10b2-4809-aa19-41d27afb2b74")
+		)
+		(fp_line
+			(start 1.525 -0.75)
+			(end 1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "573109ba-2150-4624-857d-68e612216210")
+		)
+		(fp_line
+			(start 1.525 0.75)
+			(end -1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f5ca5191-0437-4067-aae4-f266b5ddd5fd")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "95c010b7-5933-402a-b5ff-e52151c68acb")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a9a8688d-0677-45bd-8af6-f0fb7a8e132c")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "40886054-91c9-4bef-a2d9-ed47c367d8b3")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0fff6674-1b4b-43ae-9abf-a53387c56270")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "a7cfc1d7-42b6-47b5-afb0-b57117042b10")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 6 "Net-(IC1-X_COM_IN{slash}OUT_)")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "3b5f302d-0b92-42f7-8621-0bad756171c4")
+		)
+		(pad "2" smd rect
+			(at 0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 12 "Net-(IC2-+IN)")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "e48249fd-e11f-490f-b499-ceb4250bd7bc")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\ERA-3AEB103V.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:ERA3AEB101V"
+		(layer "F.Cu")
+		(uuid "cbcae442-5a3c-4f4c-9f10-dc079b4c368c")
+		(at 107.575 84.275)
+		(descr "ERA3A")
+		(tags "Resistor")
+		(property "Reference" "R2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "3375db7f-b82a-4769-b9d8-fe9030f0c1d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "ERA-3AEB8661V"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2baca414-817b-4a01-afd7-66e804924916")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/ERA-3AEB8661V.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70437691-ccd5-4374-9213-5820d2223988")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0603 8.66Kohm 0.1% 25ppm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c9d76db-9152-4033-aed8-b708dbbd01b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.55"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d529928c-294a-4dd7-8e3f-fb768dcd93b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-3AEB8661V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1d6236d-16d0-48a3-adde-7a67b327f661")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=667-ERA-3AEB8661V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1709934-478a-4920-9500-dde7ac628a9b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e11f38e-113e-4218-af77-420e34f423a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-3AEB8661V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2b88ed1-0fad-42b6-8c24-45746a71d74e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7aac3b5b-c7d8-4baf-bcab-67966757c8a2/326a5bde-e64f-43f9-804c-d516ccb6be9c")
+		(sheetname "/Cell Voltage Measurement/")
+		(sheetfile "voltage_measurement.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.3 -0.05)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ca36878d-9e19-479c-a178-631ce003e7dc")
+		)
+		(fp_line
+			(start -1.3 0.05)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b6969561-b031-42b3-9387-0e26fa2d9584")
+		)
+		(fp_arc
+			(start -1.3 -0.05)
+			(mid -1.25 0)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7caf9852-4628-412e-9d53-ceea0e16e9bb")
+		)
+		(fp_arc
+			(start -1.3 0.05)
+			(mid -1.35 0)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d5203288-657a-4064-8421-c9c8922a8b26")
+		)
+		(fp_line
+			(start -1.525 -0.75)
+			(end 1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0caa8a06-566f-4af9-a301-b0caeac50afb")
+		)
+		(fp_line
+			(start -1.525 0.75)
+			(end -1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a5bcab68-3fff-4478-a61b-a85fcbbea72a")
+		)
+		(fp_line
+			(start 1.525 -0.75)
+			(end 1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "20cc9a2f-dc1d-491e-aada-a86c3857f152")
+		)
+		(fp_line
+			(start 1.525 0.75)
+			(end -1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "619c7b90-ffc0-4a69-a0b1-771a6c16c278")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "140ba81e-d2b5-4d0b-bb25-de41778573eb")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0887b634-f8ce-4bb9-b8dd-7348f7702c59")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c95d3810-2717-4989-9789-5fccf7e16cb2")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4ca92cfb-f167-4357-bfe8-2f3ddef498c3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b52d7e7f-6ba9-47dd-b00b-3df2a3ae0439")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 13 "/Cell Voltage Measurement/U_BT")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "b02ac421-bd55-4ba1-971c-4bb2b4bd752c")
+		)
+		(pad "2" smd rect
+			(at 0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 14 "Net-(IC2--IN)")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "b0918afe-a584-4ea4-83c3-11dcce84da99")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\ERA-3AEB103V.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:SOT95P280X145-6N"
+		(layer "F.Cu")
+		(uuid "ceb607b3-8d8f-474b-ae30-3322a3cbae28")
+		(at 97.25 75.55)
+		(descr "SOT-23-6")
+		(tags "Undefined or Miscellaneous")
+		(property "Reference" "U1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "4a6539f0-fc01-41cb-9216-2346867e797f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "INA181A2IDBVR"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "014844bc-9b8d-4cab-816b-73b74ab9a441")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/general/docs/suppproductinfo.tsp?distId=26&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fina181"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e09e405e-9d72-4f75-b2ab-278a91cc8626")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Current Sense Amplifiers 26V, Bidirectional, Low- or High-Side Voltage Output Current Sense Amplifier 6-SOT-23 -40 to 125"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f1a6ca4-6b55-4668-8839-4b46d6b2d525")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "1.45"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "036b31d8-8c55-4b9c-88e7-77466c0bb153")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "595-INA181A2IDBVR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "904a08aa-7bc8-458e-8ffb-4009b7bfcfda")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/INA181A2IDBVR?qs=5aG0NVq1C4wvxWxbAGEmKw%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f16cd679-17e2-45ce-ba17-db0078be0310")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02a4044f-3a42-4630-86fd-2f7bb71c6114")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "INA181A2IDBVR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdb85281-bea0-4723-9070-e9fd30aa39d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c5e7af28-fe85-4925-b131-d5c3aa06bdd9/3fa18268-16de-4d28-871e-2a47e1ac9b34")
+		(sheetname "/Current Sensing/")
+		(sheetfile "current_sensing.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.85 -1.6)
+			(end -0.65 -1.6)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7d4a97fa-c11a-4b7d-9cb7-ec641b403125")
+		)
+		(fp_line
+			(start -0.3 -1.45)
+			(end 0.3 -1.45)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "52da6a25-dcbe-4d86-b861-76c20d78d9c0")
+		)
+		(fp_line
+			(start -0.3 1.45)
+			(end -0.3 -1.45)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "03408df0-aafa-448a-83b8-28495b19c002")
+		)
+		(fp_line
+			(start 0.3 -1.45)
+			(end 0.3 1.45)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f705b5bc-e149-40dc-b4f2-63c2ae01d629")
+		)
+		(fp_line
+			(start 0.3 1.45)
+			(end -0.3 1.45)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7d8cc472-a412-45f2-b8b0-3025c4ee8a34")
+		)
+		(fp_line
+			(start -2.1 -1.775)
+			(end 2.1 -1.775)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "664e7680-d5b9-439f-af11-4611d29f7e2c")
+		)
+		(fp_line
+			(start -2.1 1.775)
+			(end -2.1 -1.775)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "54eff1bb-a78d-49f5-899d-23d07db2f2fa")
+		)
+		(fp_line
+			(start 2.1 -1.775)
+			(end 2.1 1.775)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6e32b94e-1fc6-4ae0-9a17-e736c1e4b38e")
+		)
+		(fp_line
+			(start 2.1 1.775)
+			(end -2.1 1.775)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6f4f7927-71db-4f69-8799-aef839ab0126")
+		)
+		(fp_line
+			(start -0.8 -1.45)
+			(end 0.8 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "220a2f00-d591-4cb1-a4c0-09779cc35680")
+		)
+		(fp_line
+			(start -0.8 -0.5)
+			(end 0.15 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "210ba847-1147-4a77-a5e6-ec7d405c1b04")
+		)
+		(fp_line
+			(start -0.8 1.45)
+			(end -0.8 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3c663a58-3b6a-47ca-8b77-40f5b8d59b61")
+		)
+		(fp_line
+			(start 0.8 -1.45)
+			(end 0.8 1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "af9789d9-ac53-463c-a646-c530e29cbb8e")
+		)
+		(fp_line
+			(start 0.8 1.45)
+			(end -0.8 1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ae48f454-01c3-4904-bc69-6a4fff36f3fe")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "4cfcc511-943b-443d-a3b8-394fc245de8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -1.25 -0.95 90)
+			(size 0.6 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 21 "/Current Sensing/U_Shunt")
+			(pinfunction "OUT")
+			(pintype "passive")
+			(uuid "8387330d-02ff-43e2-a0ff-0982cb8f3875")
+		)
+		(pad "2" smd rect
+			(at -1.25 0 90)
+			(size 0.6 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "GND")
+			(pintype "passive")
+			(uuid "331d57f8-8001-4be3-ade2-411d9cefcf01")
+		)
+		(pad "3" smd rect
+			(at -1.25 0.95 90)
+			(size 0.6 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 19 "/Current Sensing/I_in")
+			(pinfunction "IN+")
+			(pintype "passive")
+			(uuid "2a68b0d2-fcda-4df6-a9ef-d8abade93d86")
+		)
+		(pad "4" smd rect
+			(at 1.25 0.95 90)
+			(size 0.6 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 20 "/Current Sensing/I_out")
+			(pinfunction "IN-")
+			(pintype "passive")
+			(uuid "4bc221df-7aa5-43f6-89ed-d15e25b3c2e8")
+		)
+		(pad "5" smd rect
+			(at 1.25 0 90)
+			(size 0.6 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 18 "OP_Vout")
+			(pinfunction "REF")
+			(pintype "passive")
+			(uuid "5031b6a6-acbd-4bc3-b20a-ca4c73ff3501")
+		)
+		(pad "6" smd rect
+			(at 1.25 -0.95 90)
+			(size 0.6 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 16 "/Current Sensing/+3.3V")
+			(pinfunction "VS")
+			(pintype "passive")
+			(uuid "62877a6b-4a8c-43e7-9abf-3c7ba2ff4905")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\INA181A2IDBVR.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:C0603"
+		(layer "F.Cu")
+		(uuid "d0ee6494-80aa-46b5-b969-aaecf0dbd091")
+		(at 85.425 85.45)
+		(descr "C0603")
+		(tags "Capacitor")
+		(property "Reference" "C4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "363c40de-163c-45b2-a068-ad1d7fe8e9fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "C0603C104K4RACTU"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d72f8cda-0bfc-4e57-bd1b-f328fa66553a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1211e83e-47eb-4459-a20f-1db5c93a7e9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "SMD Comm X7R, Ceramic, 0.1 uF, 10%, 16 VDC, 40 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 3.5 % , 5 GOhms, 7.3 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e21737e-4d9b-4a06-b19d-620923776ad6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.87"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "913602af-1db9-4331-8bba-b884184a06fa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "80-C0603C104K4R"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7dbfd846-fee9-4c56-a8d7-6134ac7632f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C104K4RACTU?qs=l5k%252BbMnNDknCtKnMv1oEgA%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6367311-c8d8-43a9-a600-d809e851e830")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "KEMET"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ac4a9ea-e688-4f0d-b790-d44bc7e7e9c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C0603C104K4RACTU"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd4b0612-5d45-4aa5-84b9-96df9327317e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c5e7af28-fe85-4925-b131-d5c3aa06bdd9/c10b7c2f-f3ef-4980-ab3e-511a7752862f")
+		(sheetname "/Current Sensing/")
+		(sheetfile "current_sensing.kicad_sch")
+		(attr smd)
+		(fp_circle
+			(center -1.65 0)
+			(end -1.65 0.05)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "1d8d2501-fa54-4bb7-b3b6-2e0308421115")
+		)
+		(fp_line
+			(start -2.075 -1.4)
+			(end 2.075 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b6417a9e-a0f1-4ca4-9e6c-8e38f01c7924")
+		)
+		(fp_line
+			(start -2.075 1.4)
+			(end -2.075 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "656acddc-d86a-4739-9ab6-aed18189102e")
+		)
+		(fp_line
+			(start 2.075 -1.4)
+			(end 2.075 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "79603071-a58e-440e-8432-35f5bdcb742b")
+		)
+		(fp_line
+			(start 2.075 1.4)
+			(end -2.075 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "aca9bd2a-0335-4486-89c0-7a408e7e7c13")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7ed9e220-eebb-44c7-bcc9-42093ab02266")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7869a61d-06d0-401a-84d0-37b0bef4cbcf")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "891b0a8a-f6ce-4fcd-b916-3c4062afda7e")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "66ef1265-0d3c-4ca4-a251-5fb601d9f56f")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "06efad49-db04-495b-8490-2cf277ad241b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.8 0)
+			(size 0.95 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 16 "/Current Sensing/+3.3V")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "f142705b-4427-46ae-8722-85df5b3bc5d8")
+		)
+		(pad "2" smd rect
+			(at 0.8 0)
+			(size 0.95 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "c22184e8-4657-47ef-8b97-a5657f9870e7")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\C0603C104K4RACTU.stp"
+			(offset
+				(xyz -0.8699999917 -0.4799999821 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:SOT95P270X145-5N"
+		(layer "F.Cu")
+		(uuid "dcca9cbd-c9fc-47e8-9433-37536cef92a2")
+		(at 90.75 82)
+		(descr "(OT) [SOT-23]")
+		(tags "Integrated Circuit")
+		(property "Reference" "IC3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "c60c56cc-f704-42d2-9705-cb4226e521cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "MCP6001T-I_OT"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "95844944-a6a3-42e6-8c62-77dc04e327e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-34/DSA-675098.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5dd4a8a-6375-4e73-bb14-36624351975b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Single 1.8V Op Amp, 1MHz, I temp"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3dcf943b-79f9-4d36-8c58-525de567c584")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "1.45"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5bb8eace-b2ee-4bb7-b214-de10bc3f4493")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "579-MCP6001T-I/OT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69e21afe-0eee-4fc2-b750-8cfe315c01cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Microchip-Technology/MCP6001T-I-OT?qs=Q%2Fw7XRh99iki9dglS7IqJg%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59db82d9-d58b-41a5-9bd7-ce78ca11ba7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Microchip"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1823e90-cb6f-4eb3-9a2d-a55d19dc78a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "MCP6001T-I/OT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7ef8255-83f6-4d85-924a-3fc7bbd7407a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c5e7af28-fe85-4925-b131-d5c3aa06bdd9/49921f51-cb1c-45dd-bb6b-dd5d584b16f0")
+		(sheetname "/Current Sensing/")
+		(sheetfile "current_sensing.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.95 -1.5)
+			(end -0.55 -1.5)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a2b3a16f-aa8f-4428-a22c-6b72093ed70a")
+		)
+		(fp_line
+			(start -0.2 -1.45)
+			(end 0.2 -1.45)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ba3da215-9b84-4814-b415-2f713d8a6b6b")
+		)
+		(fp_line
+			(start -0.2 1.45)
+			(end -0.2 -1.45)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b39be872-117d-47be-9760-9087c05e8da3")
+		)
+		(fp_line
+			(start 0.2 -1.45)
+			(end 0.2 1.45)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "aacc75e7-1f53-4cf6-9e3e-ae5338f6fdd4")
+		)
+		(fp_line
+			(start 0.2 1.45)
+			(end -0.2 1.45)
+			(stroke
+				(width 0.2)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e08a6a06-a0eb-4cea-a498-afbd11c93245")
+		)
+		(fp_line
+			(start -2.2 -1.8)
+			(end 2.2 -1.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c3592efa-56cc-434b-9902-b7779a5ad0de")
+		)
+		(fp_line
+			(start -2.2 1.8)
+			(end -2.2 -1.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d7633b9f-4aaf-4d37-832c-77bbd8f4ae26")
+		)
+		(fp_line
+			(start 2.2 -1.8)
+			(end 2.2 1.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "cd117261-e29b-40e1-931e-88a1a68df0e9")
+		)
+		(fp_line
+			(start 2.2 1.8)
+			(end -2.2 1.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6e3fd15d-509d-4365-b117-bd78ad881293")
+		)
+		(fp_line
+			(start -0.775 -1.45)
+			(end 0.775 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3569d03f-d1c9-4373-b681-5135dc7d480f")
+		)
+		(fp_line
+			(start -0.775 -0.5)
+			(end 0.175 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "07740564-6ed1-428f-8b51-eaa28e9a1280")
+		)
+		(fp_line
+			(start -0.775 1.45)
+			(end -0.775 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "60f827b5-ccdc-424d-832c-1c020563881d")
+		)
+		(fp_line
+			(start 0.775 -1.45)
+			(end 0.775 1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "70321f2d-52d2-4818-a185-03ec6774f726")
+		)
+		(fp_line
+			(start 0.775 1.45)
+			(end -0.775 1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bc1fb04d-d612-47df-98a5-e8b575aba3f5")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "97af7492-19a9-44ed-b2c9-ab71e34d7e09")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -1.25 -0.95 90)
+			(size 0.6 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 18 "OP_Vout")
+			(pinfunction "VOUT")
+			(pintype "passive")
+			(uuid "88a9b6d0-7d8a-4aae-98d5-f3190aec9efa")
+		)
+		(pad "2" smd rect
+			(at -1.25 0 90)
+			(size 0.6 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 1 "GND")
+			(pinfunction "VSS")
+			(pintype "passive")
+			(uuid "4144bfba-fb28-4de4-ae69-a216b221b9da")
+		)
+		(pad "3" smd rect
+			(at -1.25 0.95 90)
+			(size 0.6 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 17 "Net-(IC3-VIN+)")
+			(pinfunction "VIN+")
+			(pintype "passive")
+			(uuid "20ce054d-cbc7-466c-8ab3-48f8859344a6")
+		)
+		(pad "4" smd rect
+			(at 1.25 0.95 90)
+			(size 0.6 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 18 "OP_Vout")
+			(pinfunction "VIN-")
+			(pintype "passive")
+			(uuid "9e8b288d-1095-4594-bf4d-1175d9bd591c")
+		)
+		(pad "5" smd rect
+			(at 1.25 -0.95 90)
+			(size 0.6 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 16 "/Current Sensing/+3.3V")
+			(pinfunction "VDD")
+			(pintype "passive")
+			(uuid "09b84a49-2621-44c8-98f8-eeadd14e8352")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\MCP6001T-I_OT.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "3rdparty:ERA3AEB101V"
+		(layer "F.Cu")
+		(uuid "e2433762-42b7-40e6-99fc-4ac90fdab08e")
+		(at 90.075 85.6)
+		(descr "ERA3A")
+		(tags "Resistor")
+		(property "Reference" "R6"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "9e25f400-e295-46a1-9280-5f81fcd6f59b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Value" "ERA-3AEB103V"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "99cc1184-e161-453b-8c71-5246cc5c07a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9912770b-3fba-46d5-b55c-e115438a82d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0603 1/10W 10Kohms 0.1% 25ppm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1e7f248-568a-4999-a052-272a0ad8f1b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Height" "0.55"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03c56737-f873-4e07-9fa1-530647a7ce73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-3AEB103V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23dd074d-1b20-481f-974b-5b5113a48411")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB103V?qs=1VWA5LkbEaprA2zo9bMIGA%3D%3D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e7e2e22-dd6a-4bf6-8987-51950208db7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0272031c-5a29-48f8-b112-e12a514f6a3f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-3AEB103V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c44a758-0a55-45fb-af5b-bbda6dd41009")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c5e7af28-fe85-4925-b131-d5c3aa06bdd9/04110573-1aea-4a79-87ac-5e47f10efcb6")
+		(sheetname "/Current Sensing/")
+		(sheetfile "current_sensing.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -1.3 -0.05)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f268a0bc-0e64-4552-8fa1-ca546bd0d8ad")
+		)
+		(fp_line
+			(start -1.3 0.05)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8068a338-739d-45d4-ab24-46805e5544b9")
+		)
+		(fp_arc
+			(start -1.3 -0.05)
+			(mid -1.25 0)
+			(end -1.3 0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "751cef62-b976-4ddf-b2f0-5c81aeb4ae56")
+		)
+		(fp_arc
+			(start -1.3 0.05)
+			(mid -1.35 0)
+			(end -1.3 -0.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a57423b3-903b-40a7-93e9-1147a5af2d87")
+		)
+		(fp_line
+			(start -1.525 -0.75)
+			(end 1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "cfd949bf-7eb0-4856-af8d-44b412fb6480")
+		)
+		(fp_line
+			(start -1.525 0.75)
+			(end -1.525 -0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bedeb852-150e-4097-81b2-beedb314d3eb")
+		)
+		(fp_line
+			(start 1.525 -0.75)
+			(end 1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5f3a6e6a-7267-452f-973c-86035e775d5d")
+		)
+		(fp_line
+			(start 1.525 0.75)
+			(end -1.525 0.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "055ec5f2-9393-444c-bb3f-c1386aeec306")
+		)
+		(fp_line
+			(start -0.8 -0.4)
+			(end 0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5a1758d7-b2bf-4f1d-9129-189343e433e5")
+		)
+		(fp_line
+			(start -0.8 0.4)
+			(end -0.8 -0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b16a9f50-b92e-425e-a238-f38aaa1cc2c1")
+		)
+		(fp_line
+			(start 0.8 -0.4)
+			(end 0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a38d8d33-327d-44f9-9dae-da5bddeea0b0")
+		)
+		(fp_line
+			(start 0.8 0.4)
+			(end -0.8 0.4)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3aebc15f-3277-4f4b-87ae-67e5a1752624")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0ca8c881-4910-487d-8629-5f873973d9c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 16 "/Current Sensing/+3.3V")
+			(pinfunction "1")
+			(pintype "passive")
+			(uuid "6668ebc7-33f3-4597-b9cc-deb9a646cc99")
+		)
+		(pad "2" smd rect
+			(at 0.725 0)
+			(size 0.65 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net 17 "Net-(IC3-VIN+)")
+			(pinfunction "2")
+			(pintype "passive")
+			(uuid "10c09343-196c-4541-b56e-1e1529ec3471")
+		)
+		(embedded_fonts no)
+		(model "C:\\Users\\lauri\\Documents\\KiCad\\9.0\\3rdparty\\SamacSys_Parts.3dshapes\\ERA-3AEB103V.stp"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(embedded_fonts no)
 )
