@@ -1265,7 +1265,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 104.14) (xy 222.25 104.14)
+			(xy 189.23 110.49) (xy 222.25 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1465,7 +1465,17 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 104.14) (xy 158.75 104.14)
+			(xy 198.12 95.25) (xy 198.12 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bf1a713-ddbc-4dd4-a2ce-9c6d361e1f16")
+	)
+	(wire
+		(pts
+			(xy 171.45 110.49) (xy 158.75 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1515,7 +1525,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 104.14) (xy 158.75 80.01)
+			(xy 158.75 110.49) (xy 158.75 80.01)
 		)
 		(stroke
 			(width 0)
@@ -1595,7 +1605,7 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 104.14) (xy 222.25 74.93)
+			(xy 222.25 110.49) (xy 222.25 74.93)
 		)
 		(stroke
 			(width 0)
@@ -1981,7 +1991,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:ERA-3AEB8661V")
-		(at 190.5 104.14 180)
+		(at 189.23 110.49 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1990,7 +2000,7 @@
 		(fields_autoplaced yes)
 		(uuid "326a5bde-e64f-43f9-804c-d516ccb6be9c")
 		(property "Reference" "R2"
-			(at 181.61 97.79 0)
+			(at 180.34 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1998,7 +2008,7 @@
 			)
 		)
 		(property "Value" "ERA-3AEB8661V"
-			(at 181.61 100.33 0)
+			(at 180.34 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2006,7 +2016,7 @@
 			)
 		)
 		(property "Footprint" "ERA3AEB101V"
-			(at 176.53 7.95 0)
+			(at 175.26 14.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2016,7 +2026,7 @@
 			)
 		)
 		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/ERA-3AEB8661V.pdf"
-			(at 176.53 -92.05 0)
+			(at 175.26 -85.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2026,7 +2036,7 @@
 			)
 		)
 		(property "Description" "Thin Film Resistors - SMD 0603 8.66Kohm 0.1% 25ppm"
-			(at 190.5 104.14 0)
+			(at 189.23 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2035,7 +2045,7 @@
 			)
 		)
 		(property "Height" "0.55"
-			(at 176.53 -292.05 0)
+			(at 175.26 -285.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2045,7 +2055,7 @@
 			)
 		)
 		(property "Mouser Part Number" "667-ERA-3AEB8661V"
-			(at 176.53 -392.05 0)
+			(at 175.26 -385.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2055,7 +2065,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=667-ERA-3AEB8661V"
-			(at 176.53 -492.05 0)
+			(at 175.26 -485.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2065,7 +2075,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Panasonic"
-			(at 176.53 -592.05 0)
+			(at 175.26 -585.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2075,7 +2085,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "ERA-3AEB8661V"
-			(at 176.53 -692.05 0)
+			(at 175.26 -685.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2214,6 +2224,72 @@
 			(project ""
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c/7aac3b5b-c7d8-4baf-bcab-67966757c8a2"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 198.12 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c57b825-f0ea-40a4-8cee-081d611d461a")
+		(property "Reference" "#PWR015"
+			(at 198.12 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 198.12 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 198.12 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 198.12 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "47f17533-230e-410e-8d47-122107bc4957")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/7aac3b5b-c7d8-4baf-bcab-67966757c8a2"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
