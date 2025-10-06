@@ -2143,6 +2143,12 @@
 		)
 		(uuid "71576bec-ad22-4335-9b00-041f82dc3a20")
 	)
+	(junction
+		(at 241.3 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6c70fd1-8580-4760-8523-9e31f62e3b82")
+	)
 	(no_connect
 		(at 212.09 38.1)
 		(uuid "073b8566-1d54-4a30-bdb3-56cd6afaeeef")
@@ -2183,6 +2189,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 152.4) (xy 184.15 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d9a8cd8-0cd9-4856-94e4-4ba7894fa536")
+	)
+	(wire
+		(pts
 			(xy 40.64 110.49) (xy 45.72 110.49)
 		)
 		(stroke
@@ -2203,6 +2219,56 @@
 	)
 	(wire
 		(pts
+			(xy 224.79 123.19) (xy 248.92 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1647babb-518d-45b2-9646-36e4b075d0c3")
+	)
+	(wire
+		(pts
+			(xy 241.3 125.73) (xy 241.3 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "222f66bc-c883-411d-841a-3a39835ea056")
+	)
+	(wire
+		(pts
+			(xy 248.92 125.73) (xy 241.3 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f8a34c8-8e7e-4b47-85fd-04cee3ea0380")
+	)
+	(wire
+		(pts
+			(xy 228.6 128.27) (xy 228.6 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fe66880-b20a-4bc4-8aec-4a3f4c978a3a")
+	)
+	(wire
+		(pts
+			(xy 248.92 130.81) (xy 241.3 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37904e7d-2ac6-4a1f-aa92-8651318fd1cc")
+	)
+	(wire
+		(pts
 			(xy 87.63 142.24) (xy 101.6 142.24)
 		)
 		(stroke
@@ -2210,6 +2276,16 @@
 			(type default)
 		)
 		(uuid "4381dd46-981c-4dc5-9659-31a822b56d02")
+	)
+	(wire
+		(pts
+			(xy 215.9 140.97) (xy 224.79 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5140e950-0c55-4c53-8c9f-42f2578fd04d")
 	)
 	(wire
 		(pts
@@ -2281,6 +2357,46 @@
 		)
 		(uuid "b2cce5a2-4274-4418-a61c-3901e14c7046")
 	)
+	(wire
+		(pts
+			(xy 224.79 140.97) (xy 224.79 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b864fd87-a364-4e79-a039-d4f248c8364b")
+	)
+	(wire
+		(pts
+			(xy 248.92 128.27) (xy 228.6 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbcac0bd-8249-43ae-b362-5d8967722ed7")
+	)
+	(wire
+		(pts
+			(xy 241.3 130.81) (xy 241.3 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e91422be-59d6-4cc2-81fc-a5f9e9693a98")
+	)
+	(wire
+		(pts
+			(xy 228.6 149.86) (xy 215.9 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea60dfbe-39be-4c2b-ad94-c3313e9b61e5")
+	)
 	(global_label "+3.3V"
 		(shape input)
 		(at 59.69 139.7 180)
@@ -2294,6 +2410,28 @@
 		(uuid "59bd6a4d-8c12-40ae-be19-96e0478f4553")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 51.02 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+3.3V"
+		(shape input)
+		(at 177.8 152.4 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9fcda873-f569-4cfe-8dca-83bf37714a00")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 169.13 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3043,6 +3181,72 @@
 			(project "BMS"
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
 					(reference "+B1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 241.3 135.89 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4176b44a-a6ce-428c-807a-d487ebec1202")
+		(property "Reference" "#PWR018"
+			(at 241.3 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 241.3 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b03399fe-bb87-4873-930b-7764a803e28c")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -3841,7 +4045,7 @@
 		)
 	)
 	(sheet
-		(at 67.31 45.72)
+		(at 184.15 135.89)
 		(size 31.75 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3856,8 +4060,8 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "9f79b198-b595-496c-8ad7-13247c03a313")
-		(property "Sheetname" "Temperature Measurment"
-			(at 67.31 45.0084 0)
+		(property "Sheetname" "Temperature Measurement"
+			(at 184.15 135.1784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3866,7 +4070,7 @@
 			)
 		)
 		(property "Sheetfile" "Temperature_Measurment.kicad_sch"
-			(at 67.31 65.3546 0)
+			(at 184.15 155.5246 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3875,8 +4079,28 @@
 			)
 		)
 		(pin "T2" output
-			(at 99.06 59.69 0)
+			(at 184.15 146.05 180)
 			(uuid "bfac196f-27e3-4568-8e82-03e0d891bc2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "T1" output
+			(at 184.15 139.7 180)
+			(uuid "8a36bf85-6eef-4407-b547-8f81188dbd11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NTC2 +" input
+			(at 215.9 149.86 0)
+			(uuid "eb788c9d-5afc-4ea0-9817-2b02b752960a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3884,14 +4108,24 @@
 				(justify right)
 			)
 		)
-		(pin "T1" output
-			(at 99.06 52.07 0)
-			(uuid "8a36bf85-6eef-4407-b547-8f81188dbd11")
+		(pin "NTC1 +" input
+			(at 215.9 140.97 0)
+			(uuid "3522e07f-2341-46ea-aeb1-e295887f49d7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "3.3V" input
+			(at 184.15 152.4 180)
+			(uuid "9f4ada1a-d1bf-4b0a-8af6-241601e7cc8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
