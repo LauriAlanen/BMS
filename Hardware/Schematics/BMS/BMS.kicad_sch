@@ -1139,6 +1139,68 @@
 		)
 	)
 	(sheet
+		(at 123.19 44.45)
+		(size 31.75 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9f79b198-b595-496c-8ad7-13247c03a313")
+		(property "Sheetname" "Temperature Measurment"
+			(at 123.19 43.7384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Temperature_Measurment.kicad_sch"
+			(at 123.19 64.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Temp" input
+			(at 123.19 49.53 180)
+			(uuid "ab977f52-8a5c-4a57-bd75-e10e671abe4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Meas" output
+			(at 154.94 53.34 0)
+			(uuid "3fd59e32-e09c-4fe4-8090-9b8b94e5d792")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 247.65 53.34)
 		(size 10.16 22.86)
 		(exclude_from_sim no)

@@ -621,6 +621,10 @@
     [
       "c5e7af28-fe85-4925-b131-d5c3aa06bdd9",
       "Current Sensing"
+    ],
+    [
+      "9f79b198-b595-496c-8ad7-13247c03a313",
+      "Temperature Measurment"
     ]
   ],
   "text_variables": {}
