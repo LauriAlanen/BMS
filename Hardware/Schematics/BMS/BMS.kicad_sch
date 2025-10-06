@@ -1139,6 +1139,48 @@
 		)
 	)
 	(sheet
+		(at 27.94 82.55)
+		(size 29.21 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "966a859b-002a-440a-b8ee-efd5b3d2354d")
+		(property "Sheetname" "Mosfet drive"
+			(at 27.94 81.8384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mosfet_drive.kicad_sch"
+			(at 27.94 100.9146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 123.19 44.45)
 		(size 31.75 19.05)
 		(exclude_from_sim no)

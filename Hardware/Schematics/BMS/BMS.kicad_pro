@@ -625,6 +625,10 @@
     [
       "9f79b198-b595-496c-8ad7-13247c03a313",
       "Temperature Measurment"
+    ],
+    [
+      "966a859b-002a-440a-b8ee-efd5b3d2354d",
+      "Mosfet drive"
     ]
   ],
   "text_variables": {}
