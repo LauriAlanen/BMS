@@ -5,6 +5,804 @@
 	(uuid "419e227f-1037-42a3-a903-ce4762720c8c")
 	(paper "A4")
 	(lib_symbols
+		(symbol "929975-01-19-RK_1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J4"
+				(at 11.43 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "929975-01-19-RK"
+				(at 11.43 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "9299750119RK"
+				(at 19.05 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://multimedia.3m.com/mws/media/22500O/3mtm-boardmount-skt-100-100x-100strt-sldr-tails-ts0815.pdf"
+				(at 19.05 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Headers & Wire Housings 19 CON STR BRDMNT SKT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "8.514"
+				(at 19.05 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "517-929975-01-19-RK"
+				(at 19.05 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/3M-Electronic-Solutions-Division/929975-01-19-RK?qs=4V84emjyG35dDcoWs1tGVw%3D%3D"
+				(at 19.05 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "3M"
+				(at 19.05 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "929975-01-19-RK"
+				(at 19.05 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "929975-01-19-RK_1_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 17.78 -48.26)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "PC10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "PC12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "BOOT0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "PA13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 0)
+					(length 5.08)
+					(name "PA14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -20.32 0)
+					(length 5.08)
+					(name "PA15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -25.4 0)
+					(length 5.08)
+					(name "PB7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -27.94 0)
+					(length 5.08)
+					(name "PC13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 0)
+					(length 5.08)
+					(name "PC14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -33.02 0)
+					(length 5.08)
+					(name "PC15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -35.56 0)
+					(length 5.08)
+					(name "PH0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -38.1 0)
+					(length 5.08)
+					(name "PH1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -40.64 0)
+					(length 5.08)
+					(name "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -43.18 0)
+					(length 5.08)
+					(name "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -45.72 0)
+					(length 5.08)
+					(name "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 0 180)
+					(length 5.08)
+					(name "PC11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -2.54 180)
+					(length 5.08)
+					(name "PD2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -5.08 180)
+					(length 5.08)
+					(name "E5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -7.62 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -10.16 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -12.7 180)
+					(length 5.08)
+					(name "IOREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -15.24 180)
+					(length 5.08)
+					(name "RESET"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -17.78 180)
+					(length 5.08)
+					(name "+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -20.32 180)
+					(length 5.08)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -22.86 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -25.4 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -27.94 180)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -30.48 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -33.02 180)
+					(length 5.08)
+					(name "PA0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -35.56 180)
+					(length 5.08)
+					(name "PA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -38.1 180)
+					(length 5.08)
+					(name "PA4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -40.64 180)
+					(length 5.08)
+					(name "PB0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -43.18 180)
+					(length 5.08)
+					(name "PC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -45.72 180)
+					(length 5.08)
+					(name "PC0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x01_Pin"
 			(pin_names
 				(offset 1.016)
@@ -117,6 +915,804 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SamacSys_Parts:929975-01-19-RK"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J5"
+				(at 11.43 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "929975-01-19-RK"
+				(at 11.43 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "9299750119RK"
+				(at 19.05 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://multimedia.3m.com/mws/media/22500O/3mtm-boardmount-skt-100-100x-100strt-sldr-tails-ts0815.pdf"
+				(at 19.05 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Headers & Wire Housings 19 CON STR BRDMNT SKT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "8.514"
+				(at 19.05 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "517-929975-01-19-RK"
+				(at 19.05 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/3M-Electronic-Solutions-Division/929975-01-19-RK?qs=4V84emjyG35dDcoWs1tGVw%3D%3D"
+				(at 19.05 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "3M"
+				(at 19.05 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "929975-01-19-RK"
+				(at 19.05 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "929975-01-19-RK_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 17.78 -48.26)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "PC9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "PB8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "PB9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "AVDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -12.7 0)
+					(length 5.08)
+					(name "PA5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 0)
+					(length 5.08)
+					(name "PA6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 0)
+					(length 5.08)
+					(name "PA7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -20.32 0)
+					(length 5.08)
+					(name "PB6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -22.86 0)
+					(length 5.08)
+					(name "PC7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -25.4 0)
+					(length 5.08)
+					(name "PA9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -27.94 0)
+					(length 5.08)
+					(name "PA8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -30.48 0)
+					(length 5.08)
+					(name "PB10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -33.02 0)
+					(length 5.08)
+					(name "PB4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -35.56 0)
+					(length 5.08)
+					(name "PB5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -38.1 0)
+					(length 5.08)
+					(name "PB3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -40.64 0)
+					(length 5.08)
+					(name "PA10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -43.18 0)
+					(length 5.08)
+					(name "PA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -45.72 0)
+					(length 5.08)
+					(name "PA3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 0 180)
+					(length 5.08)
+					(name "PC8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -2.54 180)
+					(length 5.08)
+					(name "PC6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -5.08 180)
+					(length 5.08)
+					(name "PC5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -7.62 180)
+					(length 5.08)
+					(name "U5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -10.16 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -12.7 180)
+					(length 5.08)
+					(name "PA12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -15.24 180)
+					(length 5.08)
+					(name "PA11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -17.78 180)
+					(length 5.08)
+					(name "PB12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -20.32 180)
+					(length 5.08)
+					(name "PB11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -22.86 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -25.4 180)
+					(length 5.08)
+					(name "PB2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -27.94 180)
+					(length 5.08)
+					(name "PB1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -30.48 180)
+					(length 5.08)
+					(name "PB15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -33.02 180)
+					(length 5.08)
+					(name "PB14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -35.56 180)
+					(length 5.08)
+					(name "PB13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -38.1 180)
+					(length 5.08)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -40.64 180)
+					(length 5.08)
+					(name "PC4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -43.18 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 22.86 -45.72 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -423,10 +2019,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 172.72 17.78)
+		(end 279.4 82.55)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid dc901c78-7160-4914-b72f-9fba50a242ea)
+	)
+	(text "Morpho Connector (Shield)"
+		(exclude_from_sim no)
+		(at 185.166 16.002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "71576bec-ad22-4335-9b00-041f82dc3a20")
+	)
+	(no_connect
+		(at 212.09 38.1)
+		(uuid "073b8566-1d54-4a30-bdb3-56cd6afaeeef")
+	)
+	(no_connect
+		(at 260.35 71.12)
+		(uuid "3f2355cf-81a9-44d6-8389-8432ba0e1425")
+	)
+	(no_connect
+		(at 212.09 58.42)
+		(uuid "4ea1d9bf-6b1b-46d4-94db-37564c7e597c")
+	)
+	(no_connect
+		(at 189.23 40.64)
+		(uuid "a1589f61-35c5-4a39-b601-23fc0a268dc7")
+	)
+	(no_connect
+		(at 260.35 38.1)
+		(uuid "a7060092-21a9-45a3-9a4d-fb4392d1cdf2")
+	)
+	(no_connect
+		(at 189.23 38.1)
+		(uuid "d4f706e3-f375-4d91-8310-d4ff578ad2e0")
+	)
+	(no_connect
+		(at 260.35 73.66)
+		(uuid "e36c01e9-b380-444a-91ea-565a15de7e42")
 	)
 	(wire
 		(pts
-			(xy 219.71 97.79) (xy 248.92 97.79)
+			(xy 219.71 115.57) (xy 248.92 115.57)
 		)
 		(stroke
 			(width 0)
@@ -466,7 +2213,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 92.71) (xy 248.92 92.71)
+			(xy 219.71 110.49) (xy 248.92 110.49)
 		)
 		(stroke
 			(width 0)
@@ -476,7 +2223,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 90.17) (xy 248.92 90.17)
+			(xy 219.71 107.95) (xy 248.92 107.95)
 		)
 		(stroke
 			(width 0)
@@ -506,7 +2253,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 95.25) (xy 248.92 95.25)
+			(xy 219.71 113.03) (xy 248.92 113.03)
 		)
 		(stroke
 			(width 0)
@@ -516,7 +2263,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 100.33) (xy 248.92 100.33)
+			(xy 219.71 118.11) (xy 248.92 118.11)
 		)
 		(stroke
 			(width 0)
@@ -575,6 +2322,664 @@
 				)
 				(justify left)
 				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_name "929975-01-19-RK_1")
+		(lib_id "SamacSys_Parts:929975-01-19-RK")
+		(at 189.23 27.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02856575-fd5c-48bc-94d9-7b6ad7463c8e")
+		(property "Reference" "J4"
+			(at 200.66 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "929975-01-19-RK"
+			(at 200.66 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "9299750119RK"
+			(at 208.28 122.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://multimedia.3m.com/mws/media/22500O/3mtm-boardmount-skt-100-100x-100strt-sldr-tails-ts0815.pdf"
+			(at 208.28 222.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Headers & Wire Housings 19 CON STR BRDMNT SKT"
+			(at 189.23 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "8.514"
+			(at 208.28 422.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "517-929975-01-19-RK"
+			(at 208.28 522.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/3M-Electronic-Solutions-Division/929975-01-19-RK?qs=4V84emjyG35dDcoWs1tGVw%3D%3D"
+			(at 208.28 622.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "3M"
+			(at 208.28 722.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "929975-01-19-RK"
+			(at 208.28 822.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "11"
+			(uuid "62b32edc-166a-4918-90c2-63e57b13cb1f")
+		)
+		(pin "13"
+			(uuid "eb65b7c2-857b-4bb2-9e4e-15316f145530")
+		)
+		(pin "3"
+			(uuid "f4b604b3-1c69-430d-a7a9-5d883cdac69c")
+		)
+		(pin "21"
+			(uuid "f6cadac1-50c9-46a7-bb3b-b0cb10e01757")
+		)
+		(pin "23"
+			(uuid "fa8188b6-dbab-4ace-8766-11eb297de6a8")
+		)
+		(pin "7"
+			(uuid "03b5f438-e154-48e0-97dd-0e1733230c6d")
+		)
+		(pin "15"
+			(uuid "5059564f-0f94-468e-95cd-4e41fbdf0e5f")
+		)
+		(pin "1"
+			(uuid "661c300b-ee31-424d-a850-229d47c978b1")
+		)
+		(pin "5"
+			(uuid "6721fe26-cc39-4962-bf7a-f9f123729215")
+		)
+		(pin "9"
+			(uuid "88733084-4eb1-4555-92b9-c7a5da5406a8")
+		)
+		(pin "17"
+			(uuid "aff82cb5-d9b6-452e-84e9-f28ef209393e")
+		)
+		(pin "19"
+			(uuid "372ec78c-87b9-4b50-8d26-8a21c3194f8a")
+		)
+		(pin "25"
+			(uuid "21bf87ad-a8e9-44ca-a4c4-b3352d3e0f0d")
+		)
+		(pin "27"
+			(uuid "27ab4c07-ff73-4120-be4f-4686090b905b")
+		)
+		(pin "29"
+			(uuid "0f6ed784-933c-47f4-82e4-d987fc02eefb")
+		)
+		(pin "31"
+			(uuid "4240a5fe-e829-49a8-93e0-b57d24d24760")
+		)
+		(pin "33"
+			(uuid "282a3d05-1f07-45a0-a469-3c3999c9dc8b")
+		)
+		(pin "35"
+			(uuid "40632e18-8f75-4386-b5fe-5f63d4f54424")
+		)
+		(pin "37"
+			(uuid "9ef39470-5adf-4e32-97ad-f51edc4caf2e")
+		)
+		(pin "2"
+			(uuid "5515555b-865e-4757-95eb-38256dbe19ab")
+		)
+		(pin "4"
+			(uuid "278edba2-1445-41cb-be87-7e0375d7ca07")
+		)
+		(pin "6"
+			(uuid "216afd1a-15d3-4692-b36b-f5169704f0f0")
+		)
+		(pin "8"
+			(uuid "0fcb223d-2767-48a0-8f13-a64e87c3257a")
+		)
+		(pin "10"
+			(uuid "cdaf8a60-7f65-4c2e-a1f1-9d1aaaa321d2")
+		)
+		(pin "12"
+			(uuid "90bb8c2a-d782-4592-9777-be0948f7edc0")
+		)
+		(pin "22"
+			(uuid "17793a3f-26c8-40ac-bd11-674fb9db253e")
+		)
+		(pin "26"
+			(uuid "24237bd1-be0b-4f14-bda2-211a7ea252aa")
+		)
+		(pin "30"
+			(uuid "851ce8c5-cbff-4266-b8cd-46357fa37e0d")
+		)
+		(pin "20"
+			(uuid "4df6d453-ab6e-42d7-a190-74b7bcbc0f0e")
+		)
+		(pin "34"
+			(uuid "07f44cf1-7b46-46a8-862c-68dfa39afea8")
+		)
+		(pin "24"
+			(uuid "2f2db471-db91-4546-8915-d22d4d54a21b")
+		)
+		(pin "14"
+			(uuid "4ea13426-2f9f-432f-bb9e-518e7e4e46ef")
+		)
+		(pin "36"
+			(uuid "21393261-6634-4a47-929f-2bd74dd1ff20")
+		)
+		(pin "16"
+			(uuid "4dd778fb-bfd4-4cde-abcc-177545cb8566")
+		)
+		(pin "18"
+			(uuid "8e9fa689-8aa5-48a3-903c-0a41e6d0768e")
+		)
+		(pin "28"
+			(uuid "94d592de-cd62-4946-817c-c5523d8074a2")
+		)
+		(pin "38"
+			(uuid "8aa3e897-6ddf-431f-af1c-e215f5f07036")
+		)
+		(pin "32"
+			(uuid "74abbb22-cbe0-4bc3-a549-f41328fd0ea0")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 212.09 35.56 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1d070bf8-3bac-403e-b722-9eae369aa5c3")
+		(property "Reference" "#PWR01"
+			(at 218.44 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 35.5599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 212.09 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 212.09 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b6bb3c5e-52ab-483c-af81-0cbc96da37c3")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 212.09 50.8 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "36951214-2e2d-4929-b430-e6c0d05e9e8f")
+		(property "Reference" "#PWR022"
+			(at 218.44 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 50.7999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 212.09 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 212.09 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "57229787-bd4d-41f2-9a8f-78616fe9dc29")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 260.35 66.04 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "377ecfd2-cacb-4624-a0d5-a718e53b1385")
+		(property "Reference" "#PWR027"
+			(at 266.7 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 264.16 66.0399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 260.35 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 260.35 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a38a99cc-fe32-4869-92e7-29e9c980ba1a")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:929975-01-19-RK")
+		(at 237.49 27.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40f2c02e-375e-4a70-97da-1caa37614f0e")
+		(property "Reference" "J5"
+			(at 248.92 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "929975-01-19-RK"
+			(at 248.92 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "9299750119RK"
+			(at 256.54 122.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://multimedia.3m.com/mws/media/22500O/3mtm-boardmount-skt-100-100x-100strt-sldr-tails-ts0815.pdf"
+			(at 256.54 222.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Headers & Wire Housings 19 CON STR BRDMNT SKT"
+			(at 237.49 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "8.514"
+			(at 256.54 422.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "517-929975-01-19-RK"
+			(at 256.54 522.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/3M-Electronic-Solutions-Division/929975-01-19-RK?qs=4V84emjyG35dDcoWs1tGVw%3D%3D"
+			(at 256.54 622.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "3M"
+			(at 256.54 722.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "929975-01-19-RK"
+			(at 256.54 822.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "11"
+			(uuid "d807001f-a543-4c66-84d8-3362ca908724")
+		)
+		(pin "13"
+			(uuid "31afb303-eddc-4afc-8a94-f5350865e341")
+		)
+		(pin "3"
+			(uuid "744f3b4f-f69c-4e90-ace9-ffef3a7e5d40")
+		)
+		(pin "21"
+			(uuid "89605b63-bb23-474b-98dc-e26240888b92")
+		)
+		(pin "23"
+			(uuid "7604104f-72d9-43c3-ac99-5a4a0f8a9c6d")
+		)
+		(pin "7"
+			(uuid "fa15865e-240b-4221-9e66-60241f997770")
+		)
+		(pin "15"
+			(uuid "d762f61d-1da9-4da1-9b4a-314d980fb13b")
+		)
+		(pin "1"
+			(uuid "ca7e2dd2-eea1-44b8-aeee-d7c1ad4aa5db")
+		)
+		(pin "5"
+			(uuid "387f1062-b055-4d17-bfbe-1a9f3df9bc75")
+		)
+		(pin "9"
+			(uuid "aa4d2b57-584b-499d-81d5-c9c06d090e90")
+		)
+		(pin "17"
+			(uuid "fb3ec122-e6c8-4dd7-8a5c-3b135af7e6e0")
+		)
+		(pin "19"
+			(uuid "8333f03b-c157-4e20-b9e4-7c1692f14824")
+		)
+		(pin "25"
+			(uuid "5c9f8a48-da2f-4070-8b2d-2c3657068a70")
+		)
+		(pin "27"
+			(uuid "617df5eb-4b9d-487f-a882-cb439e2b2fec")
+		)
+		(pin "29"
+			(uuid "258d9d65-9788-4ba0-9ddc-e0fe17dc04f1")
+		)
+		(pin "31"
+			(uuid "98604a25-b1b3-4cdb-b82c-0a94046886ee")
+		)
+		(pin "33"
+			(uuid "90fad98f-d2a7-40d6-a14f-c78b9deb601c")
+		)
+		(pin "35"
+			(uuid "b1c3126c-d9ac-4fa8-993c-7ffb07356aa1")
+		)
+		(pin "37"
+			(uuid "d641eaa2-8598-4fbe-9c01-7f38689b55f2")
+		)
+		(pin "2"
+			(uuid "57c3bdcb-1921-4a6a-927e-0686945d407b")
+		)
+		(pin "4"
+			(uuid "e875f100-6b04-4f0f-965e-1b3d838cdf3a")
+		)
+		(pin "6"
+			(uuid "eb79e04a-7180-4e37-a4c0-1e65b5e3102b")
+		)
+		(pin "8"
+			(uuid "e6570c0d-d9ee-4b38-a4e4-eb242be874cd")
+		)
+		(pin "10"
+			(uuid "46ad275f-50c1-4397-98c4-04542379b308")
+		)
+		(pin "12"
+			(uuid "116058cb-036c-4df9-a06b-151af69d9b3b")
+		)
+		(pin "22"
+			(uuid "e379a923-9b59-4c1e-b381-e6dab14aeaa3")
+		)
+		(pin "26"
+			(uuid "cc317cd9-121e-4969-9bc7-9f7ea28eccec")
+		)
+		(pin "30"
+			(uuid "781f9b65-d69c-42e9-8fcc-024412898468")
+		)
+		(pin "20"
+			(uuid "0d737169-cc10-4f48-aead-29f25ea2dcc1")
+		)
+		(pin "34"
+			(uuid "64937c20-92f7-4154-aeae-3f7d987f60e7")
+		)
+		(pin "24"
+			(uuid "1c671736-d426-4dd8-89fe-3b204a8fc242")
+		)
+		(pin "14"
+			(uuid "dc22adda-fd90-4246-a504-b60aeecf74f3")
+		)
+		(pin "36"
+			(uuid "fe8da262-1351-477c-b038-41f559cb85b1")
+		)
+		(pin "16"
+			(uuid "2b760ce8-c4f8-4b27-82e7-0354ee2c499e")
+		)
+		(pin "18"
+			(uuid "5cdfed8f-8215-48ad-8403-d2ab8709ab7d")
+		)
+		(pin "28"
+			(uuid "170ba67b-0374-4a18-9931-ffe52ef302af")
+		)
+		(pin "38"
+			(uuid "95577a64-3d96-4c00-b887-8de7076f9975")
+		)
+		(pin "32"
+			(uuid "726bdc2b-d06c-4bc9-bfcb-13c9fdcb7ddb")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "J5")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -644,6 +3049,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 237.49 38.1 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c81b981-8ca7-4b05-8ae2-905805b39fe1")
+		(property "Reference" "#PWR026"
+			(at 231.14 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 38.0999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 237.49 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3df8a9cb-260b-4523-9978-e889e3388b7a")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
 		(at 40.64 110.49 0)
 		(unit 1)
@@ -703,6 +3175,73 @@
 			(project "BMS"
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
 					(reference "-B1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 212.09 53.34 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aeaaa8b1-3522-49fe-8b4b-b5733f913c93")
+		(property "Reference" "#PWR023"
+			(at 218.44 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 53.3399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 212.09 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 212.09 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "566277ed-cf85-4b29-9d25-bdda528806c2")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -838,8 +3377,142 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 189.23 50.8 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ceab0298-a732-4771-b525-f13cb6d12894")
+		(property "Reference" "#PWR024"
+			(at 182.88 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 185.42 50.7999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 189.23 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1761f627-f4d6-42da-b74b-33554c8d1372")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 260.35 50.8 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4d373ab-a4ba-4462-80f1-0007fe57a2c7")
+		(property "Reference" "#PWR025"
+			(at 266.7 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 264.16 50.7999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 260.35 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 260.35 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f5ecb8dc-5d59-499d-8fb2-53796523d81c")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SamacSys_Parts:TB001-500-10BE")
-		(at 248.92 90.17 0)
+		(at 248.92 107.95 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -848,7 +3521,7 @@
 		(fields_autoplaced yes)
 		(uuid "fe9a94ae-bde6-44e7-872a-bf9a848f57c0")
 		(property "Reference" "J3"
-			(at 265.43 100.3299 0)
+			(at 265.43 118.1099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -857,7 +3530,7 @@
 			)
 		)
 		(property "Value" "TB001-500-10BE"
-			(at 265.43 102.8699 0)
+			(at 265.43 120.6499 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -866,7 +3539,7 @@
 			)
 		)
 		(property "Footprint" "SHDR10W100P0X500_1X10_5000X900X1250P"
-			(at 265.43 185.09 0)
+			(at 265.43 202.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -876,7 +3549,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.sameskydevices.com/product/resource/supplyframepdf/tb001-500.pdf"
-			(at 265.43 285.09 0)
+			(at 265.43 302.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -886,7 +3559,7 @@
 			)
 		)
 		(property "Description" "2~24 Poles, Screw Type, Horizontal, 5.0 Pitch, 22~12 (AWG), Terminal Block Connector"
-			(at 248.92 90.17 0)
+			(at 248.92 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -895,7 +3568,7 @@
 			)
 		)
 		(property "Height" "12.5"
-			(at 265.43 485.09 0)
+			(at 265.43 502.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -905,7 +3578,7 @@
 			)
 		)
 		(property "Mouser Part Number" "490-TB001-500-10BE"
-			(at 265.43 585.09 0)
+			(at 265.43 602.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -915,7 +3588,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Same-Sky/TB001-500-10BE?qs=vLWxofP3U2zH1ZAwWBP5mg%3D%3D"
-			(at 265.43 685.09 0)
+			(at 265.43 702.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -925,7 +3598,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Same Sky"
-			(at 265.43 785.09 0)
+			(at 265.43 802.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -935,7 +3608,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "TB001-500-10BE"
-			(at 265.43 885.09 0)
+			(at 265.43 902.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -984,7 +3657,7 @@
 		)
 	)
 	(sheet
-		(at 180.34 86.36)
+		(at 180.34 104.14)
 		(size 39.37 21.59)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1000,7 +3673,7 @@
 		)
 		(uuid "7aac3b5b-c7d8-4baf-bcab-67966757c8a2")
 		(property "Sheetname" "Cell Voltage Measurement"
-			(at 180.34 85.6484 0)
+			(at 180.34 103.4284 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1009,7 +3682,7 @@
 			)
 		)
 		(property "Sheetfile" "voltage_measurement.kicad_sch"
-			(at 180.34 108.5346 0)
+			(at 180.34 126.3146 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1018,7 +3691,7 @@
 			)
 		)
 		(pin "BIT_0" input
-			(at 180.34 93.98 180)
+			(at 180.34 111.76 180)
 			(uuid "b2e5e17c-2c14-44a6-9462-496f65020c16")
 			(effects
 				(font
@@ -1028,7 +3701,7 @@
 			)
 		)
 		(pin "+5v" input
-			(at 180.34 101.6 180)
+			(at 180.34 119.38 180)
 			(uuid "d7a9e245-753f-492d-af8d-d3c53c295455")
 			(effects
 				(font
@@ -1038,7 +3711,7 @@
 			)
 		)
 		(pin "U_BT" input
-			(at 180.34 90.17 180)
+			(at 180.34 107.95 180)
 			(uuid "38e0f217-1a86-4f0d-ab0b-f9992b8e21f7")
 			(effects
 				(font
@@ -1048,7 +3721,7 @@
 			)
 		)
 		(pin "BIT_1" input
-			(at 180.34 97.79 180)
+			(at 180.34 115.57 180)
 			(uuid "464b3aa1-bb02-4f6e-b419-3a1fc30085cd")
 			(effects
 				(font
@@ -1058,7 +3731,7 @@
 			)
 		)
 		(pin "MUX2" input
-			(at 219.71 95.25 0)
+			(at 219.71 113.03 0)
 			(uuid "31b74d65-c32f-4f76-a227-8aabb4453ca3")
 			(effects
 				(font
@@ -1068,7 +3741,7 @@
 			)
 		)
 		(pin "MUX3" input
-			(at 219.71 97.79 0)
+			(at 219.71 115.57 0)
 			(uuid "25dc39ee-6eb5-44dc-bbff-6da9df585876")
 			(effects
 				(font
@@ -1078,7 +3751,7 @@
 			)
 		)
 		(pin "MUX0" input
-			(at 219.71 90.17 0)
+			(at 219.71 107.95 0)
 			(uuid "a424b151-bde8-4cce-a797-d5905583f530")
 			(effects
 				(font
@@ -1088,7 +3761,7 @@
 			)
 		)
 		(pin "MUX4" input
-			(at 219.71 100.33 0)
+			(at 219.71 118.11 0)
 			(uuid "1be7b629-2e18-475f-8f7a-d6ccfa91f640")
 			(effects
 				(font
@@ -1098,7 +3771,7 @@
 			)
 		)
 		(pin "MUX1" input
-			(at 219.71 92.71 0)
+			(at 219.71 110.49 0)
 			(uuid "7dda333f-4c09-4431-86b8-7e35077b5be8")
 			(effects
 				(font
@@ -1108,7 +3781,7 @@
 			)
 		)
 		(pin "INH" input
-			(at 180.34 105.41 180)
+			(at 180.34 123.19 180)
 			(uuid "85e9b81d-a39f-4366-b27d-6c1e398b32af")
 			(effects
 				(font
