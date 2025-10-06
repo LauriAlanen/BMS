@@ -1214,19 +1214,19 @@
 				(justify left top)
 			)
 		)
-		(pin "Temp" input
-			(at 123.19 49.53 180)
-			(uuid "ab977f52-8a5c-4a57-bd75-e10e671abe4e")
+		(pin "T2" output
+			(at 154.94 58.42 0)
+			(uuid "bfac196f-27e3-4568-8e82-03e0d891bc2f")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(pin "Meas" output
-			(at 154.94 53.34 0)
-			(uuid "3fd59e32-e09c-4fe4-8090-9b8b94e5d792")
+		(pin "T1" output
+			(at 154.94 50.8 0)
+			(uuid "8a36bf85-6eef-4407-b547-8f81188dbd11")
 			(effects
 				(font
 					(size 1.27 1.27)
