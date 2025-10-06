@@ -662,6 +662,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SamacSys_Parts:ERA-3AEB472V"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 13.97 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "ERA-3AEB472V"
+				(at 13.97 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "ERA3AEB101V"
+				(at 13.97 -96.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+				(at 13.97 -196.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Metal Thin Film Chip Resistor, 0603, 0.1W"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "0.55"
+				(at 13.97 -396.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "667-ERA-3AEB472V"
+				(at 13.97 -496.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB472V?qs=1VWA5LkbEaqNFnF6JmW5eg%3D%3D"
+				(at 13.97 -596.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Panasonic"
+				(at 13.97 -696.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "ERA-3AEB472V"
+				(at 13.97 -796.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "ERA-3AEB472V_1_1"
+				(rectangle
+					(start 5.08 1.27)
+					(end 12.7 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "SamacSys_Parts:INA2181A2QDGSRQ1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1527,8 +1682,8 @@
 		)
 	)
 	(rectangle
-		(start 172.72 106.68)
-		(end 257.81 146.05)
+		(start 173.99 85.09)
+		(end 265.43 154.94)
 		(stroke
 			(width 0)
 			(type default)
@@ -1551,8 +1706,8 @@
 		(uuid 4d221e7e-3169-44a3-b20e-e45b4b9b3c7c)
 	)
 	(rectangle
-		(start 173.99 85.09)
-		(end 259.08 100.33)
+		(start 38.1 113.03)
+		(end 106.68 128.27)
 		(stroke
 			(width 0)
 			(type default)
@@ -1564,7 +1719,7 @@
 	)
 	(rectangle
 		(start 173.99 25.4)
-		(end 259.08 76.2)
+		(end 265.43 76.2)
 		(stroke
 			(width 0)
 			(type default)
@@ -1596,7 +1751,7 @@
 	)
 	(text "Short-Circuit Protection (SCP), Rated at 22A"
 		(exclude_from_sim no)
-		(at 195.326 104.394 0)
+		(at 194.818 82.296 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1606,23 +1761,13 @@
 	)
 	(text "Shunt 3mOhm\n"
 		(exclude_from_sim no)
-		(at 180.594 83.566 0)
+		(at 44.704 111.506 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 		(uuid "8f4b1dff-3bc7-4177-898d-c9049c49e28f")
-	)
-	(text "Muista pull-up outputtiin!\n"
-		(exclude_from_sim no)
-		(at 255.778 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "fcf8d2e3-1917-4cc9-8213-bac7ba446f15")
 	)
 	(junction
 		(at 46.99 71.12)
@@ -1643,7 +1788,7 @@
 		(uuid "40e76878-171b-49f1-a29b-7d9c40cf7595")
 	)
 	(junction
-		(at 229.87 119.38)
+		(at 229.87 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ac45131-b8f3-4df9-ab03-a72c922c28bf")
@@ -1659,6 +1804,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac5713df-2a49-40f7-8815-c527d27f9b82")
+	)
+	(junction
+		(at 229.87 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c55c888c-2bbf-45ab-b37f-d4637a226ed0")
 	)
 	(junction
 		(at 114.3 66.04)
@@ -1678,7 +1829,17 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 116.84) (xy 199.39 116.84)
+			(xy 229.87 101.6) (xy 229.87 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0128f90b-0f3a-4aee-8cdf-200871497e5e")
+	)
+	(wire
+		(pts
+			(xy 193.04 120.65) (xy 199.39 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1698,7 +1859,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 138.43) (xy 229.87 135.89)
+			(xy 229.87 142.24) (xy 229.87 139.7)
 		)
 		(stroke
 			(width 0)
@@ -1738,6 +1899,16 @@
 	)
 	(wire
 		(pts
+			(xy 229.87 120.65) (xy 245.11 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1754ecd3-9fdc-4735-8c31-337a0afdf425")
+	)
+	(wire
+		(pts
 			(xy 227.33 59.69) (xy 233.68 59.69)
 		)
 		(stroke
@@ -1758,7 +1929,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 123.19) (xy 229.87 119.38)
+			(xy 229.87 127) (xy 229.87 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1898,7 +2069,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 116.84) (xy 232.41 116.84)
+			(xy 227.33 120.65) (xy 229.87 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1908,7 +2079,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 119.38) (xy 232.41 119.38)
+			(xy 229.87 123.19) (xy 245.11 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1938,7 +2109,7 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 93.98) (xy 226.06 93.98)
+			(xy 80.01 121.92) (xy 85.09 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1968,7 +2139,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 119.38) (xy 199.39 119.38)
+			(xy 194.31 123.19) (xy 199.39 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2078,7 +2249,7 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 93.98) (xy 203.2 93.98)
+			(xy 58.42 121.92) (xy 62.23 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2088,7 +2259,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 119.38) (xy 229.87 119.38)
+			(xy 227.33 123.19) (xy 229.87 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2098,7 +2269,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 121.92) (xy 199.39 121.92)
+			(xy 193.04 125.73) (xy 199.39 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2128,7 +2299,7 @@
 	)
 	(global_label "U_Shunt_OC"
 		(shape output)
-		(at 193.04 116.84 180)
+		(at 193.04 120.65 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2138,7 +2309,7 @@
 		)
 		(uuid "23d8817d-f674-4b1c-a222-5108cc45f796")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 178.8064 116.84 0)
+			(at 178.8064 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2172,7 +2343,7 @@
 	)
 	(global_label "OP_REF_3V"
 		(shape output)
-		(at 193.04 121.92 180)
+		(at 193.04 125.73 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2182,7 +2353,7 @@
 		)
 		(uuid "5c56034e-73de-4233-b970-c0bfd48f4a08")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.7134 121.92 0)
+			(at 179.7134 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2269,6 +2440,17 @@
 		)
 		(uuid "158aaca0-6a18-44d4-a1cd-0cf609d2cdc6")
 	)
+	(hierarchical_label "+3.3V"
+		(shape input)
+		(at 229.87 101.6 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "330ce955-dd7f-48c3-b89d-60221f337f5a")
+	)
 	(hierarchical_label "I_in"
 		(shape input)
 		(at 193.04 62.23 180)
@@ -2282,7 +2464,7 @@
 	)
 	(hierarchical_label "I_out"
 		(shape output)
-		(at 226.06 93.98 0)
+		(at 85.09 121.92 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2293,7 +2475,7 @@
 	)
 	(hierarchical_label "I_in"
 		(shape input)
-		(at 199.39 93.98 180)
+		(at 58.42 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2359,7 +2541,7 @@
 	)
 	(hierarchical_label "+3.3V"
 		(shape input)
-		(at 232.41 119.38 0)
+		(at 245.11 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2370,7 +2552,7 @@
 	)
 	(hierarchical_label "SC_TRIP"
 		(shape input)
-		(at 232.41 116.84 0)
+		(at 245.11 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2707,8 +2889,130 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:ERA-3AEB472V")
+		(at 229.87 120.65 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ab17a84-cc56-4343-8045-31325d3ec950")
+		(property "Reference" "R12"
+			(at 232.41 110.4899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "ERA-3AEB472V"
+			(at 232.41 113.0299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ERA3AEB101V"
+			(at 326.06 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at 426.06 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Metal Thin Film Chip Resistor, 0603, 0.1W"
+			(at 229.87 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.55"
+			(at 626.06 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-3AEB472V"
+			(at 726.06 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB472V?qs=1VWA5LkbEaqNFnF6JmW5eg%3D%3D"
+			(at 826.06 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 926.06 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-3AEB472V"
+			(at 1026.06 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1bc5ad20-ebf9-4304-901a-ef6a328ea2db")
+		)
+		(pin "1"
+			(uuid "7a3ac499-d7b7-4985-8444-05cdcebdaf18")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/c5e7af28-fe85-4925-b131-d5c3aa06bdd9"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SamacSys_Parts:CSNL2512FT3L00")
-		(at 203.2 93.98 0)
+		(at 62.23 121.92 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2717,7 +3021,7 @@
 		(fields_autoplaced yes)
 		(uuid "1eeda4e1-6634-4230-a638-e2460ebbfbc2")
 		(property "Reference" "R5"
-			(at 212.09 87.63 0)
+			(at 71.12 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2725,7 +3029,7 @@
 			)
 		)
 		(property "Value" "CSNL2512FT3L00"
-			(at 212.09 90.17 0)
+			(at 71.12 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2733,7 +3037,7 @@
 			)
 		)
 		(property "Footprint" "CSNL2512FT3L00"
-			(at 217.17 190.17 0)
+			(at 76.2 218.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2743,7 +3047,7 @@
 			)
 		)
 		(property "Datasheet" "https://cs.seielect.com/catalog/SEI-CSNL.pdf"
-			(at 217.17 290.17 0)
+			(at 76.2 318.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2753,7 +3057,7 @@
 			)
 		)
 		(property "Description" "RES SHUNT, 2512, 0.003 ohm, 1%, 2W"
-			(at 203.2 93.98 0)
+			(at 62.23 121.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2762,7 +3066,7 @@
 			)
 		)
 		(property "Height" "0.75"
-			(at 217.17 490.17 0)
+			(at 76.2 518.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2772,7 +3076,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 217.17 590.17 0)
+			(at 76.2 618.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2782,7 +3086,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 217.17 690.17 0)
+			(at 76.2 718.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2792,7 +3096,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Stackpole Electronics, Inc."
-			(at 217.17 790.17 0)
+			(at 76.2 818.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2802,7 +3106,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "CSNL2512FT3L00"
-			(at 217.17 890.17 0)
+			(at 76.2 918.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2947,7 +3251,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:LMV331ILT")
-		(at 199.39 116.84 0)
+		(at 199.39 120.65 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2955,7 +3259,7 @@
 		(dnp no)
 		(uuid "257ed364-3fa1-4754-861b-1a1b7a61a0ce")
 		(property "Reference" "IC4"
-			(at 213.36 109.22 0)
+			(at 213.36 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2963,7 +3267,7 @@
 			)
 		)
 		(property "Value" "LMV331ILT"
-			(at 213.36 111.76 0)
+			(at 213.36 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2971,7 +3275,7 @@
 			)
 		)
 		(property "Footprint" "SOT95P280X145-5N"
-			(at 223.52 211.76 0)
+			(at 223.52 215.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2981,7 +3285,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 311.76 0)
+			(at 223.52 315.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2991,7 +3295,7 @@
 			)
 		)
 		(property "Description" "STMICROELECTRONICS - LMV331ILT - COMPARATOR, MICROPWR, 5"
-			(at 199.39 116.84 0)
+			(at 199.39 120.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3000,7 +3304,7 @@
 			)
 		)
 		(property "Height" "1.45"
-			(at 223.52 511.76 0)
+			(at 223.52 515.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3010,7 +3314,7 @@
 			)
 		)
 		(property "Mouser Part Number" "511-LMV331ILT"
-			(at 223.52 611.76 0)
+			(at 223.52 615.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3020,7 +3324,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/STMicroelectronics/LMV331ILT?qs=SAP8%252B8699SAkQDtq%2FuXtsA%3D%3D"
-			(at 223.52 711.76 0)
+			(at 223.52 715.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3030,7 +3334,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "STMicroelectronics"
-			(at 223.52 811.76 0)
+			(at 223.52 815.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3040,7 +3344,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "LMV331ILT"
-			(at 223.52 911.76 0)
+			(at 223.52 915.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3667,7 +3971,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 229.87 138.43 0)
+		(at 229.87 142.24 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3676,7 +3980,7 @@
 		(fields_autoplaced yes)
 		(uuid "b7cf28e5-2616-4c15-82b1-20c1f7f7ecbd")
 		(property "Reference" "#PWR013"
-			(at 229.87 144.78 0)
+			(at 229.87 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3685,7 +3989,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 229.87 143.51 0)
+			(at 229.87 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3693,7 +3997,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 138.43 0)
+			(at 229.87 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3702,7 +4006,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 138.43 0)
+			(at 229.87 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3711,7 +4015,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 229.87 138.43 0)
+			(at 229.87 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4120,7 +4424,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:C0603C104K4RACTU")
-		(at 229.87 123.19 270)
+		(at 229.87 127 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4129,7 +4433,7 @@
 		(fields_autoplaced yes)
 		(uuid "e138beb1-dd56-4bea-bd69-c368bdfb99a6")
 		(property "Reference" "C5"
-			(at 226.06 130.8101 90)
+			(at 226.06 134.6201 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4138,7 +4442,7 @@
 			)
 		)
 		(property "Value" "C0603C104K4RACTU"
-			(at 226.06 128.2701 90)
+			(at 226.06 132.0801 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4147,7 +4451,7 @@
 			)
 		)
 		(property "Footprint" "C0603"
-			(at 133.68 132.08 0)
+			(at 133.68 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4157,7 +4461,7 @@
 			)
 		)
 		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
-			(at 33.68 132.08 0)
+			(at 33.68 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4167,7 +4471,7 @@
 			)
 		)
 		(property "Description" "SMD Comm X7R, Ceramic, 0.1 uF, 10%, 16 VDC, 40 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 3.5 % , 5 GOhms, 7.3 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
-			(at 229.87 123.19 0)
+			(at 229.87 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4176,7 +4480,7 @@
 			)
 		)
 		(property "Height" "0.87"
-			(at -166.32 132.08 0)
+			(at -166.32 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4186,7 +4490,7 @@
 			)
 		)
 		(property "Mouser Part Number" "80-C0603C104K4R"
-			(at -266.32 132.08 0)
+			(at -266.32 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4196,7 +4500,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C104K4RACTU?qs=l5k%252BbMnNDknCtKnMv1oEgA%3D%3D"
-			(at -366.32 132.08 0)
+			(at -366.32 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4206,7 +4510,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "KEMET"
-			(at -466.32 132.08 0)
+			(at -466.32 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4216,7 +4520,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "C0603C104K4RACTU"
-			(at -566.32 132.08 0)
+			(at -566.32 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4308,7 +4612,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 194.31 119.38 270)
+		(at 194.31 123.19 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4317,7 +4621,7 @@
 		(fields_autoplaced yes)
 		(uuid "ef998cc6-4340-4b64-ba4b-ad9b45d80147")
 		(property "Reference" "#PWR014"
-			(at 187.96 119.38 0)
+			(at 187.96 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4326,7 +4630,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 190.5 119.3799 90)
+			(at 190.5 123.1899 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4335,7 +4639,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 119.38 0)
+			(at 194.31 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4344,7 +4648,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 119.38 0)
+			(at 194.31 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4353,7 +4657,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 194.31 119.38 0)
+			(at 194.31 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
