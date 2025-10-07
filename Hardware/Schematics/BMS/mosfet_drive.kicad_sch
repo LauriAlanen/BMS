@@ -5,4 +5,37 @@
 	(uuid "20cfbf3a-1cf2-45c2-ba19-7746696e7547")
 	(paper "A4")
 	(lib_symbols)
+	(hierarchical_label "5V Gate"
+		(shape input)
+		(at 64.77 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "092d8435-c6d1-4863-a5c0-9ed8ae3b43e2")
+	)
+	(hierarchical_label "Drain from battery"
+		(shape input)
+		(at 58.42 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8fe6ee06-32be-4f22-94b3-6355e24516d7")
+	)
+	(hierarchical_label "Ground"
+		(shape output)
+		(at 175.26 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c6f5c271-3061-420b-9509-946970b4bc33")
+	)
 )
