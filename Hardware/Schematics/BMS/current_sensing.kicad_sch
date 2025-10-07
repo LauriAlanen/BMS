@@ -2363,8 +2363,8 @@
 			)
 		)
 	)
-	(global_label "OP_REF"
-		(shape output)
+	(global_label "OP_REF_1_65V"
+		(shape input)
 		(at 193.04 67.31 180)
 		(fields_autoplaced yes)
 		(effects
@@ -2373,9 +2373,9 @@
 			)
 			(justify right)
 		)
-		(uuid "98fead2d-86d2-40a1-8cfd-76ab15acd4f3")
+		(uuid "6e27ad76-e034-49fd-af68-3dfc453f8853")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 182.9791 67.31 0)
+			(at 176.3268 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
