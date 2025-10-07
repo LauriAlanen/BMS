@@ -1685,7 +1685,7 @@
 		(uuid "03c58348-cea1-47ba-93fb-336b6d68ef62")
 	)
 	(hierarchical_label "U_BT"
-		(shape input)
+		(shape output)
 		(at 228.6 74.93 0)
 		(effects
 			(font
