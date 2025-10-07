@@ -1723,6 +1723,621 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SamacSys_Parts:BSS138"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 11.43 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "BSS138"
+				(at 11.43 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "SOT95P240X120-3N"
+				(at 11.43 -98.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+				(at 11.43 -198.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Compact industry standard SOT-23 surface mount package.; 0.22 A, 50 V. RDS(ON) = 3.5  @ VGS = 10 V. RDS(ON) = 6.0  @ VGS = 4.5 V; Rugged and Reliable.; High density cell design for extremely low RDS(ON)."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "1.2"
+				(at 11.43 -398.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "512-BSS138"
+				(at 11.43 -498.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/BSS138?qs=HK%252BeIG1iaahCeqBvjB4arg%3D%3D"
+				(at 11.43 -598.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "onsemi"
+				(at 11.43 -698.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "BSS138"
+				(at 11.43 -798.73 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "BSS138_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 5.588) (xy 5.842 4.572)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 2.54) (xy 6.858 3.048) (xy 6.858 2.032) (xy 5.842 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 2.032) (xy 5.842 3.048)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 -0.508) (xy 5.842 0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 6.35 2.54)
+					(radius 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 5.842 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 5.842 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 2.54) (xy 7.62 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 10.16 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SamacSys_Parts:ERA-1AEB102C"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 13.97 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "ERA-1AEB102C"
+				(at 13.97 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "ERA1A_(0201)"
+				(at 13.97 -96.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+				(at 13.97 -196.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "0.26"
+				(at 13.97 -396.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "667-ERA-1AEB102C"
+				(at 13.97 -496.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
+				(at 13.97 -596.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Panasonic"
+				(at 13.97 -696.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "ERA-1AEB102C"
+				(at 13.97 -796.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "ERA-1AEB102C_1_1"
+				(rectangle
+					(start 5.08 1.27)
+					(end 12.7 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SamacSys_Parts:ERA-3AEB103V"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 13.97 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "ERA-3AEB103V"
+				(at 13.97 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "ERA3AEB101V"
+				(at 13.97 -96.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+				(at 13.97 -196.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Thin Film Resistors - SMD 0603 1/10W 10Kohms 0.1% 25ppm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "0.55"
+				(at 13.97 -396.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "667-ERA-3AEB103V"
+				(at 13.97 -496.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB103V?qs=1VWA5LkbEaprA2zo9bMIGA%3D%3D"
+				(at 13.97 -596.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Panasonic"
+				(at 13.97 -696.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "ERA-3AEB103V"
+				(at 13.97 -796.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "ERA-3AEB103V_1_1"
+				(rectangle
+					(start 5.08 1.27)
+					(end 12.7 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "SamacSys_Parts:TB001-500-10BE"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2122,7 +2737,7 @@
 		)
 	)
 	(rectangle
-		(start 172.72 17.78)
+		(start 154.94 17.78)
 		(end 279.4 82.55)
 		(stroke
 			(width 0)
@@ -2135,7 +2750,7 @@
 	)
 	(text "Morpho Connector (Shield)"
 		(exclude_from_sim no)
-		(at 185.166 16.002 0)
+		(at 167.386 15.24 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2143,39 +2758,71 @@
 		)
 		(uuid "71576bec-ad22-4335-9b00-041f82dc3a20")
 	)
+	(text "Kesken\n"
+		(exclude_from_sim no)
+		(at 50.292 44.704 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8ed6aa77-5801-477e-9941-4abc0b9a5201")
+	)
 	(junction
 		(at 241.3 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6c70fd1-8580-4760-8523-9e31f62e3b82")
 	)
+	(junction
+		(at 66.04 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c315149e-6473-43f5-871e-a21152839d36")
+	)
+	(junction
+		(at 77.47 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cacd5145-1cf2-46ff-89d8-dc42104f3a6e")
+	)
 	(no_connect
-		(at 212.09 38.1)
+		(at 195.58 38.1)
 		(uuid "073b8566-1d54-4a30-bdb3-56cd6afaeeef")
 	)
 	(no_connect
-		(at 260.35 71.12)
+		(at 261.62 71.12)
 		(uuid "3f2355cf-81a9-44d6-8389-8432ba0e1425")
 	)
 	(no_connect
-		(at 212.09 58.42)
+		(at 195.58 58.42)
 		(uuid "4ea1d9bf-6b1b-46d4-94db-37564c7e597c")
 	)
 	(no_connect
-		(at 189.23 40.64)
+		(at 172.72 40.64)
 		(uuid "a1589f61-35c5-4a39-b601-23fc0a268dc7")
 	)
 	(no_connect
-		(at 260.35 38.1)
+		(at 261.62 38.1)
 		(uuid "a7060092-21a9-45a3-9a4d-fb4392d1cdf2")
 	)
 	(no_connect
-		(at 189.23 38.1)
+		(at 172.72 38.1)
 		(uuid "d4f706e3-f375-4d91-8310-d4ff578ad2e0")
 	)
 	(no_connect
-		(at 260.35 73.66)
+		(at 261.62 73.66)
 		(uuid "e36c01e9-b380-444a-91ea-565a15de7e42")
+	)
+	(wire
+		(pts
+			(xy 173.99 138.43) (xy 180.34 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05b9978d-6be8-4d53-af14-489291d53cad")
 	)
 	(wire
 		(pts
@@ -2189,23 +2836,33 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 152.4) (xy 180.34 152.4)
+			(xy 173.99 110.49) (xy 180.34 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "077027d3-5fe6-49f8-a1f0-802396b9a466")
+	)
+	(wire
+		(pts
+			(xy 265.43 50.8) (xy 261.62 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b73ded3-dcb9-4be4-abbc-fb603c1b21bf")
+	)
+	(wire
+		(pts
+			(xy 173.99 143.51) (xy 180.34 143.51)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "0d9a8cd8-0cd9-4856-94e4-4ba7894fa536")
-	)
-	(wire
-		(pts
-			(xy 40.64 110.49) (xy 45.72 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12959756-0b51-4456-9947-56baac62f8c3")
 	)
 	(wire
 		(pts
@@ -2219,6 +2876,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 50.8) (xy 238.76 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15ce6859-1ffa-4299-b028-972d85fbceda")
+	)
+	(wire
+		(pts
 			(xy 224.79 123.19) (xy 248.92 123.19)
 		)
 		(stroke
@@ -2226,6 +2893,36 @@
 			(type default)
 		)
 		(uuid "1647babb-518d-45b2-9646-36e4b075d0c3")
+	)
+	(wire
+		(pts
+			(xy 173.99 140.97) (xy 180.34 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1671a528-d797-493a-ae33-4f5fe7fe2157")
+	)
+	(wire
+		(pts
+			(xy 66.04 58.42) (xy 69.85 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e7ecc0a-f739-471d-917d-8a372711d3ab")
+	)
+	(wire
+		(pts
+			(xy 173.99 107.95) (xy 180.34 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20c6f2bd-97b8-4cf4-81a0-480966b28d8a")
 	)
 	(wire
 		(pts
@@ -2239,6 +2936,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 48.26) (xy 200.66 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d9ea605-9d74-48e3-bd4f-f0289b91e442")
+	)
+	(wire
+		(pts
 			(xy 248.92 125.73) (xy 241.3 125.73)
 		)
 		(stroke
@@ -2249,7 +2956,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 128.27) (xy 228.6 149.86)
+			(xy 228.6 128.27) (xy 228.6 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2269,6 +2976,26 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 110.49) (xy 60.96 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aab9469-a6c4-4660-9a25-1a2519fb8184")
+	)
+	(wire
+		(pts
+			(xy 195.58 45.72) (xy 200.66 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c0534ab-5276-4b7f-822d-354a518d1068")
+	)
+	(wire
+		(pts
 			(xy 87.63 142.24) (xy 101.6 142.24)
 		)
 		(stroke
@@ -2279,13 +3006,53 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 140.97) (xy 224.79 140.97)
+			(xy 199.39 53.34) (xy 195.58 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4784dad7-ae94-4bdb-b067-2c9ede2f04d6")
+	)
+	(wire
+		(pts
+			(xy 212.09 138.43) (xy 224.79 138.43)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5140e950-0c55-4c53-8c9f-42f2578fd04d")
+	)
+	(wire
+		(pts
+			(xy 233.68 38.1) (xy 238.76 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "573d5437-a5ad-49d0-98a4-d230f2f4aa85")
+	)
+	(wire
+		(pts
+			(xy 59.69 58.42) (xy 66.04 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6616ca75-fd1b-4679-9d15-dfa417f82c69")
+	)
+	(wire
+		(pts
+			(xy 195.58 66.04) (xy 200.66 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "677beab8-ae51-426e-8f3d-8bc6ad81bf31")
 	)
 	(wire
 		(pts
@@ -2299,6 +3066,36 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 35.56) (xy 195.58 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68923e6c-55b5-4ddf-b118-cc318f03575a")
+	)
+	(wire
+		(pts
+			(xy 90.17 110.49) (xy 101.6 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c643352-61c7-410d-b230-71722dc642e6")
+	)
+	(wire
+		(pts
+			(xy 66.04 80.01) (xy 77.47 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "730dcfd1-dd9a-4fa6-9a03-5d2926ac4fb4")
+	)
+	(wire
+		(pts
 			(xy 219.71 107.95) (xy 248.92 107.95)
 		)
 		(stroke
@@ -2306,6 +3103,16 @@
 			(type default)
 		)
 		(uuid "7a4a84ea-cfb4-4f1c-8537-078b615b10ee")
+	)
+	(wire
+		(pts
+			(xy 77.47 80.01) (xy 77.47 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7aaeac47-caef-4648-be74-1976106e4aad")
 	)
 	(wire
 		(pts
@@ -2329,6 +3136,16 @@
 	)
 	(wire
 		(pts
+			(xy 195.58 68.58) (xy 200.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a889904-e865-44eb-b2a7-1e0d8316f831")
+	)
+	(wire
+		(pts
 			(xy 219.71 113.03) (xy 248.92 113.03)
 		)
 		(stroke
@@ -2336,6 +3153,56 @@
 			(type default)
 		)
 		(uuid "8c78939f-7400-41aa-866e-221f3bab18b9")
+	)
+	(wire
+		(pts
+			(xy 265.43 66.04) (xy 261.62 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dfa7239-81a5-4aa1-9ef4-68ccbde73ba4")
+	)
+	(wire
+		(pts
+			(xy 233.68 53.34) (xy 238.76 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f3bab64-3e92-48fd-9555-ee8b364138b4")
+	)
+	(wire
+		(pts
+			(xy 168.91 50.8) (xy 172.72 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90e5785d-8a44-4f2c-8b8a-7d3223024177")
+	)
+	(wire
+		(pts
+			(xy 195.58 60.96) (xy 200.66 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fc2508e-4e2d-4d7b-a2d0-d41bbbdea3a7")
+	)
+	(wire
+		(pts
+			(xy 199.39 50.8) (xy 195.58 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a402e0dd-441b-4906-832d-e3e0541d6908")
 	)
 	(wire
 		(pts
@@ -2349,6 +3216,26 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 101.6) (xy 210.82 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7bffa0e-f844-406e-bbe0-5d77682e31b8")
+	)
+	(wire
+		(pts
+			(xy 66.04 62.23) (xy 66.04 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a877dd2d-ceb4-4ae8-8fd1-5112f8ef4a5c")
+	)
+	(wire
+		(pts
 			(xy 64.77 139.7) (xy 59.69 139.7)
 		)
 		(stroke
@@ -2359,13 +3246,53 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 140.97) (xy 224.79 123.19)
+			(xy 224.79 138.43) (xy 224.79 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b864fd87-a364-4e79-a039-d4f248c8364b")
+	)
+	(wire
+		(pts
+			(xy 195.58 63.5) (xy 200.66 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcfc2815-cc43-4aff-a777-c21b4badb5d8")
+	)
+	(wire
+		(pts
+			(xy 173.99 113.03) (xy 180.34 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be53c751-e780-4bea-a871-7e028c5dc563")
+	)
+	(wire
+		(pts
+			(xy 233.68 55.88) (xy 238.76 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c191f27c-7d3e-4fdf-9f72-f2b0cc3addf7")
+	)
+	(wire
+		(pts
+			(xy 77.47 80.01) (xy 77.47 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4684627-76bc-434e-8375-c5f71360d684")
 	)
 	(wire
 		(pts
@@ -2389,13 +3316,87 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 149.86) (xy 212.09 149.86)
+			(xy 228.6 140.97) (xy 212.09 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ea60dfbe-39be-4c2b-ad94-c3313e9b61e5")
+	)
+	(wire
+		(pts
+			(xy 173.99 115.57) (xy 180.34 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff307cac-934a-47cd-83ad-64e57a6dd816")
+	)
+	(global_label "U_Shunt"
+		(shape input)
+		(at 200.66 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "051b7ef0-2f7b-4555-abe6-b82fe9f26cf5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 211.3255 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape input)
+		(at 173.99 113.03 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "434d0ce1-ecb3-4aa6-a1e4-73c027502027")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.1343 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "INH"
+		(shape output)
+		(at 173.99 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "547f9bfd-84c1-4d8e-99fa-493cd6409cdb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(global_label "+3.3V"
 		(shape input)
@@ -2419,9 +3420,131 @@
 			)
 		)
 	)
+	(global_label "T1"
+		(shape input)
+		(at 200.66 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "694a631e-97b6-4ac3-bcb2-f9aa480735fe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200.66 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BIT_1"
+		(shape output)
+		(at 173.99 110.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7b1c8f59-ac4a-4f86-960a-822185ecb5c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "T2"
+		(shape input)
+		(at 200.66 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8a97b5d8-216f-4aeb-b99a-dfa311a51c86")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200.66 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "T2"
+		(shape output)
+		(at 173.99 140.97 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "918f5896-7b3a-4bcf-9bff-2f46838eebb3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BIT_0"
+		(shape output)
+		(at 173.99 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "930db01c-7c92-4e34-95a7-13396a6bcc89")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "U_BT"
+		(shape input)
+		(at 200.66 63.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "97038610-e10c-4ada-95be-ef0bd6d65715")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 208.1809 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "+3.3V"
 		(shape input)
-		(at 173.99 152.4 180)
+		(at 173.99 143.51 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2431,12 +3554,74 @@
 		)
 		(uuid "9fcda873-f569-4cfe-8dca-83bf37714a00")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.32 152.4 0)
+			(at 165.32 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+5V"
+		(shape output)
+		(at 200.66 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a73ac52a-10f6-49c4-9ef5-a16e8a131e6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 207.5157 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BIT_0"
+		(shape input)
+		(at 233.68 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b208809a-6778-4a55-bddf-c3ebc4b5a054")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.68 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "INH"
+		(shape input)
+		(at 233.68 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b575cfda-6b6b-429d-8fd4-2811cf9a4ad6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.68 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -2463,10 +3648,94 @@
 			)
 		)
 	)
+	(global_label "U_BT"
+		(shape output)
+		(at 210.82 101.6 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ea3badf5-f5d0-40c6-8e82-5301d45c19b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 210.82 94.0791 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "T1"
+		(shape output)
+		(at 173.99 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f06e984b-0597-4d5c-9798-d041926c07b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BIT_1"
+		(shape input)
+		(at 233.68 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f26f1334-8180-43d6-9c94-0c52d018d13d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.68 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+3.3V"
+		(shape output)
+		(at 200.66 45.72 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f6c66a05-1d0f-46c2-94de-f229af0db339")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.33 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(symbol
 		(lib_name "929975-01-19-RK_1")
 		(lib_id "SamacSys_Parts:929975-01-19-RK")
-		(at 189.23 27.94 0)
+		(at 172.72 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2475,7 +3744,7 @@
 		(fields_autoplaced yes)
 		(uuid "02856575-fd5c-48bc-94d9-7b6ad7463c8e")
 		(property "Reference" "J4"
-			(at 200.66 20.32 0)
+			(at 184.15 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2483,7 +3752,7 @@
 			)
 		)
 		(property "Value" "929975-01-19-RK"
-			(at 200.66 22.86 0)
+			(at 184.15 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2491,7 +3760,7 @@
 			)
 		)
 		(property "Footprint" "9299750119RK"
-			(at 208.28 122.86 0)
+			(at 191.77 122.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2501,7 +3770,7 @@
 			)
 		)
 		(property "Datasheet" "http://multimedia.3m.com/mws/media/22500O/3mtm-boardmount-skt-100-100x-100strt-sldr-tails-ts0815.pdf"
-			(at 208.28 222.86 0)
+			(at 191.77 222.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2511,7 +3780,7 @@
 			)
 		)
 		(property "Description" "Headers & Wire Housings 19 CON STR BRDMNT SKT"
-			(at 189.23 27.94 0)
+			(at 172.72 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2520,7 +3789,7 @@
 			)
 		)
 		(property "Height" "8.514"
-			(at 208.28 422.86 0)
+			(at 191.77 422.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2530,7 +3799,7 @@
 			)
 		)
 		(property "Mouser Part Number" "517-929975-01-19-RK"
-			(at 208.28 522.86 0)
+			(at 191.77 522.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2540,7 +3809,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/3M-Electronic-Solutions-Division/929975-01-19-RK?qs=4V84emjyG35dDcoWs1tGVw%3D%3D"
-			(at 208.28 622.86 0)
+			(at 191.77 622.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2550,7 +3819,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "3M"
-			(at 208.28 722.86 0)
+			(at 191.77 722.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2560,7 +3829,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "929975-01-19-RK"
-			(at 208.28 822.86 0)
+			(at 191.77 822.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2694,7 +3963,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 212.09 35.56 90)
+		(at 199.39 35.56 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2703,7 +3972,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d070bf8-3bac-403e-b722-9eae369aa5c3")
 		(property "Reference" "#PWR01"
-			(at 218.44 35.56 0)
+			(at 205.74 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2712,7 +3981,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.9 35.5599 90)
+			(at 203.2 35.5599 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2721,7 +3990,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 35.56 0)
+			(at 199.39 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2730,7 +3999,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 35.56 0)
+			(at 199.39 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2739,7 +4008,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 212.09 35.56 0)
+			(at 199.39 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2761,7 +4030,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 212.09 50.8 90)
+		(at 199.39 50.8 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2770,7 +4039,7 @@
 		(fields_autoplaced yes)
 		(uuid "36951214-2e2d-4929-b430-e6c0d05e9e8f")
 		(property "Reference" "#PWR022"
-			(at 218.44 50.8 0)
+			(at 205.74 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2779,7 +4048,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.9 50.7999 90)
+			(at 203.2 50.7999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2788,7 +4057,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 50.8 0)
+			(at 199.39 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2797,7 +4066,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 50.8 0)
+			(at 199.39 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2806,7 +4075,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 212.09 50.8 0)
+			(at 199.39 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2827,8 +4096,127 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:ERA-3AEB103V")
+		(at 66.04 62.23 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "36f51744-65ee-4398-ba8e-ce2dcf2f592a")
+		(property "Reference" "R14"
+			(at 68.58 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ERA-3AEB103V"
+			(at 62.484 71.374 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ERA3AEB101V"
+			(at -30.15 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at -130.15 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0603 1/10W 10Kohms 0.1% 25ppm"
+			(at 66.04 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.55"
+			(at -330.15 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-3AEB103V"
+			(at -430.15 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB103V?qs=1VWA5LkbEaprA2zo9bMIGA%3D%3D"
+			(at -530.15 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at -630.15 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-3AEB103V"
+			(at -730.15 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "dd234012-b626-4e31-9535-bd49782a24d2")
+		)
+		(pin "1"
+			(uuid "82e38185-55c8-43ec-b3f7-98d4eb8df59d")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 260.35 66.04 90)
+		(at 265.43 66.04 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2837,7 +4225,7 @@
 		(fields_autoplaced yes)
 		(uuid "377ecfd2-cacb-4624-a0d5-a718e53b1385")
 		(property "Reference" "#PWR027"
-			(at 266.7 66.04 0)
+			(at 271.78 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2846,7 +4234,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 264.16 66.0399 90)
+			(at 269.24 66.0399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2855,7 +4243,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 66.04 0)
+			(at 265.43 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2864,7 +4252,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 66.04 0)
+			(at 265.43 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2873,7 +4261,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 260.35 66.04 0)
+			(at 265.43 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2895,7 +4283,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:929975-01-19-RK")
-		(at 237.49 27.94 0)
+		(at 238.76 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2904,7 +4292,7 @@
 		(fields_autoplaced yes)
 		(uuid "40f2c02e-375e-4a70-97da-1caa37614f0e")
 		(property "Reference" "J5"
-			(at 248.92 20.32 0)
+			(at 250.19 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2912,7 +4300,7 @@
 			)
 		)
 		(property "Value" "929975-01-19-RK"
-			(at 248.92 22.86 0)
+			(at 250.19 22.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2920,7 +4308,7 @@
 			)
 		)
 		(property "Footprint" "9299750119RK"
-			(at 256.54 122.86 0)
+			(at 257.81 122.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2930,7 +4318,7 @@
 			)
 		)
 		(property "Datasheet" "http://multimedia.3m.com/mws/media/22500O/3mtm-boardmount-skt-100-100x-100strt-sldr-tails-ts0815.pdf"
-			(at 256.54 222.86 0)
+			(at 257.81 222.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2940,7 +4328,7 @@
 			)
 		)
 		(property "Description" "Headers & Wire Housings 19 CON STR BRDMNT SKT"
-			(at 237.49 27.94 0)
+			(at 238.76 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2949,7 +4337,7 @@
 			)
 		)
 		(property "Height" "8.514"
-			(at 256.54 422.86 0)
+			(at 257.81 422.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2959,7 +4347,7 @@
 			)
 		)
 		(property "Mouser Part Number" "517-929975-01-19-RK"
-			(at 256.54 522.86 0)
+			(at 257.81 522.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2969,7 +4357,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/3M-Electronic-Solutions-Division/929975-01-19-RK?qs=4V84emjyG35dDcoWs1tGVw%3D%3D"
-			(at 256.54 622.86 0)
+			(at 257.81 622.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2979,7 +4367,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "3M"
-			(at 256.54 722.86 0)
+			(at 257.81 722.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2989,7 +4377,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "929975-01-19-RK"
-			(at 256.54 822.86 0)
+			(at 257.81 822.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3254,16 +4642,16 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 237.49 38.1 270)
+		(at 77.47 83.82 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5c81b981-8ca7-4b05-8ae2-905805b39fe1")
-		(property "Reference" "#PWR026"
-			(at 231.14 38.1 0)
+		(uuid "44344a5b-0a44-4e51-9f37-82be1d4c9528")
+		(property "Reference" "#PWR016"
+			(at 77.47 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3272,16 +4660,15 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 233.68 38.0999 90)
+			(at 77.47 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 38.1 0)
+			(at 77.47 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3290,7 +4677,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 38.1 0)
+			(at 77.47 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3299,7 +4686,74 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 237.49 38.1 0)
+			(at 77.47 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2e98b06f-4584-43ad-94d5-c0429ae3f53b")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 233.68 38.1 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c81b981-8ca7-4b05-8ae2-905805b39fe1")
+		(property "Reference" "#PWR026"
+			(at 227.33 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 229.87 38.0999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 233.68 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3386,7 +4840,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 212.09 53.34 90)
+		(at 199.39 53.34 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3395,7 +4849,7 @@
 		(fields_autoplaced yes)
 		(uuid "aeaaa8b1-3522-49fe-8b4b-b5733f913c93")
 		(property "Reference" "#PWR023"
-			(at 218.44 53.34 0)
+			(at 205.74 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3404,7 +4858,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 215.9 53.3399 90)
+			(at 203.2 53.3399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3413,7 +4867,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 212.09 53.34 0)
+			(at 199.39 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3422,7 +4876,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 212.09 53.34 0)
+			(at 199.39 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3431,7 +4885,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 212.09 53.34 0)
+			(at 199.39 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3517,7 +4971,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 106.68 109.22 180)
+		(at 106.68 110.49 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3526,7 +4980,7 @@
 		(fields_autoplaced yes)
 		(uuid "c707565e-81d0-4c7e-b26f-7cbddebccdec")
 		(property "Reference" "-P1"
-			(at 106.045 114.3 0)
+			(at 106.045 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3534,7 +4988,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 106.045 111.76 0)
+			(at 106.045 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3542,7 +4996,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_4x8mm"
-			(at 106.68 109.22 0)
+			(at 106.68 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3551,7 +5005,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 106.68 109.22 0)
+			(at 106.68 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3560,7 +5014,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 106.68 109.22 0)
+			(at 106.68 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3582,7 +5036,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 189.23 50.8 270)
+		(at 168.91 50.8 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3591,7 +5045,7 @@
 		(fields_autoplaced yes)
 		(uuid "ceab0298-a732-4771-b525-f13cb6d12894")
 		(property "Reference" "#PWR024"
-			(at 182.88 50.8 0)
+			(at 162.56 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3600,7 +5054,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 185.42 50.7999 90)
+			(at 165.1 50.7999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3609,7 +5063,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 50.8 0)
+			(at 168.91 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3618,7 +5072,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 50.8 0)
+			(at 168.91 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3627,7 +5081,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 189.23 50.8 0)
+			(at 168.91 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3648,8 +5102,253 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:ERA-1AEB102C")
+		(at 59.69 58.42 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "da243f63-1bb1-4f57-b75c-89a2cf56f406")
+		(property "Reference" "R13"
+			(at 50.8 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ERA-1AEB102C"
+			(at 50.8 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ERA1A_(0201)"
+			(at 45.72 -37.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at 45.72 -137.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
+			(at 59.69 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.26"
+			(at 45.72 -337.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-1AEB102C"
+			(at 45.72 -437.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
+			(at 45.72 -537.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 45.72 -637.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-1AEB102C"
+			(at 45.72 -737.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2961c51f-3a58-4f50-8c94-2d7b853f1a23")
+		)
+		(pin "2"
+			(uuid "f28fdaf5-6646-48ef-9ad7-c43d986c54ae")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:BSS138")
+		(at 69.85 58.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3ad2da4-7ac1-402c-a909-eeed09f3e2cc")
+		(property "Reference" "Q5"
+			(at 81.28 54.6099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BSS138"
+			(at 81.28 57.1499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SOT95P240X120-3N"
+			(at 81.28 157.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+			(at 81.28 257.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Compact industry standard SOT-23 surface mount package.; 0.22 A, 50 V. RDS(ON) = 3.5  @ VGS = 10 V. RDS(ON) = 6.0  @ VGS = 4.5 V; Rugged and Reliable.; High density cell design for extremely low RDS(ON)."
+			(at 69.85 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.2"
+			(at 81.28 457.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "512-BSS138"
+			(at 81.28 557.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/BSS138?qs=HK%252BeIG1iaahCeqBvjB4arg%3D%3D"
+			(at 81.28 657.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "onsemi"
+			(at 81.28 757.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "BSS138"
+			(at 81.28 857.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a256137a-e163-466e-9a58-44621ae6b088")
+		)
+		(pin "2"
+			(uuid "b35135d0-b61c-4bb8-aba5-d7bed5251a06")
+		)
+		(pin "3"
+			(uuid "a7e8a061-7e6a-4b26-b83a-4507d20bc55b")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 260.35 50.8 90)
+		(at 265.43 50.8 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3658,7 +5357,7 @@
 		(fields_autoplaced yes)
 		(uuid "f4d373ab-a4ba-4462-80f1-0007fe57a2c7")
 		(property "Reference" "#PWR025"
-			(at 266.7 50.8 0)
+			(at 271.78 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3667,7 +5366,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 264.16 50.7999 90)
+			(at 269.24 50.7999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3676,7 +5375,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 50.8 0)
+			(at 265.43 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3685,7 +5384,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 50.8 0)
+			(at 265.43 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3694,7 +5393,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 260.35 50.8 0)
+			(at 265.43 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3862,7 +5561,7 @@
 	)
 	(sheet
 		(at 180.34 104.14)
-		(size 39.37 21.59)
+		(size 39.37 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -3886,7 +5585,7 @@
 			)
 		)
 		(property "Sheetfile" "voltage_measurement.kicad_sch"
-			(at 180.34 126.3146 0)
+			(at 180.34 121.2346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3895,7 +5594,7 @@
 			)
 		)
 		(pin "BIT_0" input
-			(at 180.34 111.76 180)
+			(at 180.34 107.95 180)
 			(uuid "b2e5e17c-2c14-44a6-9462-496f65020c16")
 			(effects
 				(font
@@ -3905,7 +5604,7 @@
 			)
 		)
 		(pin "+5v" input
-			(at 180.34 119.38 180)
+			(at 180.34 113.03 180)
 			(uuid "d7a9e245-753f-492d-af8d-d3c53c295455")
 			(effects
 				(font
@@ -3914,18 +5613,8 @@
 				(justify left)
 			)
 		)
-		(pin "U_BT" input
-			(at 180.34 107.95 180)
-			(uuid "38e0f217-1a86-4f0d-ab0b-f9992b8e21f7")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "BIT_1" input
-			(at 180.34 115.57 180)
+			(at 180.34 110.49 180)
 			(uuid "464b3aa1-bb02-4f6e-b419-3a1fc30085cd")
 			(effects
 				(font
@@ -3985,13 +5674,23 @@
 			)
 		)
 		(pin "INH" input
-			(at 180.34 123.19 180)
+			(at 180.34 115.57 180)
 			(uuid "85e9b81d-a39f-4366-b27d-6c1e398b32af")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "U_BT" output
+			(at 210.82 104.14 90)
+			(uuid "ab28b508-c25a-4ed4-8abb-4c48be85ed3b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -4003,8 +5702,8 @@
 		)
 	)
 	(sheet
-		(at 64.77 102.87)
-		(size 29.21 17.78)
+		(at 60.96 106.68)
+		(size 29.21 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -4019,7 +5718,7 @@
 		)
 		(uuid "966a859b-002a-440a-b8ee-efd5b3d2354d")
 		(property "Sheetname" "Low Side Mosfet Drive"
-			(at 64.77 102.1584 0)
+			(at 60.96 105.9684 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4028,12 +5727,52 @@
 			)
 		)
 		(property "Sheetfile" "mosfet_drive.kicad_sch"
-			(at 64.77 121.2346 0)
+			(at 60.96 118.6946 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "G_DSG" input
+			(at 60.96 113.03 180)
+			(uuid "d6895c4a-355c-45d2-87ca-8795b1435ad9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "B-" input
+			(at 60.96 110.49 180)
+			(uuid "085cf20f-3dd0-400c-8c4f-4f0ddcaba266")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "P-" input
+			(at 90.17 110.49 0)
+			(uuid "1e7c6ec0-ccd9-4306-8520-1d1f3c628f3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "G_CHG" input
+			(at 60.96 115.57 180)
+			(uuid "e19032ce-39e7-4bea-b5f5-a8cceee8414e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -4046,7 +5785,7 @@
 	)
 	(sheet
 		(at 180.34 135.89)
-		(size 31.75 19.05)
+		(size 31.75 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -4070,7 +5809,7 @@
 			)
 		)
 		(property "Sheetfile" "Temperature_Measurment.kicad_sch"
-			(at 180.34 155.5246 0)
+			(at 180.34 146.6346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4079,7 +5818,7 @@
 			)
 		)
 		(pin "T2" output
-			(at 180.34 146.05 180)
+			(at 180.34 140.97 180)
 			(uuid "bfac196f-27e3-4568-8e82-03e0d891bc2f")
 			(effects
 				(font
@@ -4089,7 +5828,7 @@
 			)
 		)
 		(pin "T1" output
-			(at 180.34 139.7 180)
+			(at 180.34 138.43 180)
 			(uuid "8a36bf85-6eef-4407-b547-8f81188dbd11")
 			(effects
 				(font
@@ -4099,7 +5838,7 @@
 			)
 		)
 		(pin "NTC2 +" input
-			(at 212.09 149.86 0)
+			(at 212.09 140.97 0)
 			(uuid "eb788c9d-5afc-4ea0-9817-2b02b752960a")
 			(effects
 				(font
@@ -4109,7 +5848,7 @@
 			)
 		)
 		(pin "NTC1 +" input
-			(at 212.09 140.97 0)
+			(at 212.09 138.43 0)
 			(uuid "3522e07f-2341-46ea-aeb1-e295887f49d7")
 			(effects
 				(font
@@ -4119,7 +5858,7 @@
 			)
 		)
 		(pin "3.3V" input
-			(at 180.34 152.4 180)
+			(at 180.34 143.51 180)
 			(uuid "9f4ada1a-d1bf-4b0a-8af6-241601e7cc8e")
 			(effects
 				(font
