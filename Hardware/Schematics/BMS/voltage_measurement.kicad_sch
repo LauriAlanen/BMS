@@ -1216,6 +1216,107 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 158.75 80.01)
@@ -1224,22 +1325,28 @@
 		(uuid "06a53fa8-431f-452e-8d19-462c9737d2a5")
 	)
 	(junction
+		(at 50.8 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f065db3-c928-4921-917c-1dbd414e1afd")
+	)
+	(junction
 		(at 158.75 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5f559e16-cb91-4061-af3e-b7fa0ddd622b")
 	)
 	(junction
+		(at 50.8 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6650f692-d143-400b-8226-d59764c6a143")
+	)
+	(junction
 		(at 222.25 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7456ed0a-c39c-4759-99cf-82f0d689b531")
-	)
-	(junction
-		(at 50.8 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bd7ea386-2768-425a-8cb1-67b39928d0bf")
 	)
 	(junction
 		(at 198.12 77.47)
@@ -1265,7 +1372,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 110.49) (xy 222.25 110.49)
+			(xy 190.5 110.49) (xy 222.25 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1425,6 +1532,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 85.09) (xy 50.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "505889c1-8c19-4cdd-a6db-ab8c11ad1b2d")
+	)
+	(wire
+		(pts
 			(xy 158.75 74.93) (xy 168.91 74.93)
 		)
 		(stroke
@@ -1455,16 +1572,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 87.63) (xy 50.8 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64c48821-b96e-4045-a2c6-5a67d6b795e3")
-	)
-	(wire
-		(pts
 			(xy 198.12 95.25) (xy 198.12 97.79)
 		)
 		(stroke
@@ -1475,7 +1582,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 110.49) (xy 158.75 110.49)
+			(xy 172.72 110.49) (xy 158.75 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1991,7 +2098,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:ERA-3AEB8661V")
-		(at 189.23 110.49 180)
+		(at 190.5 110.49 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2000,7 +2107,7 @@
 		(fields_autoplaced yes)
 		(uuid "326a5bde-e64f-43f9-804c-d516ccb6be9c")
 		(property "Reference" "R2"
-			(at 180.34 104.14 0)
+			(at 181.61 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2008,7 +2115,7 @@
 			)
 		)
 		(property "Value" "ERA-3AEB8661V"
-			(at 180.34 106.68 0)
+			(at 181.61 106.68 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2016,7 +2123,7 @@
 			)
 		)
 		(property "Footprint" "ERA3AEB101V"
-			(at 175.26 14.3 0)
+			(at 176.53 14.3 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2026,7 +2133,7 @@
 			)
 		)
 		(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/ERA-3AEB8661V.pdf"
-			(at 175.26 -85.7 0)
+			(at 176.53 -85.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2036,7 +2143,7 @@
 			)
 		)
 		(property "Description" "Thin Film Resistors - SMD 0603 8.66Kohm 0.1% 25ppm"
-			(at 189.23 110.49 0)
+			(at 190.5 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2045,7 +2152,7 @@
 			)
 		)
 		(property "Height" "0.55"
-			(at 175.26 -285.7 0)
+			(at 176.53 -285.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2055,7 +2162,7 @@
 			)
 		)
 		(property "Mouser Part Number" "667-ERA-3AEB8661V"
-			(at 175.26 -385.7 0)
+			(at 176.53 -385.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2065,7 +2172,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.com/Search/Refine.aspx?Keyword=667-ERA-3AEB8661V"
-			(at 175.26 -485.7 0)
+			(at 176.53 -485.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2075,7 +2182,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Panasonic"
-			(at 175.26 -585.7 0)
+			(at 176.53 -585.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2085,7 +2192,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "ERA-3AEB8661V"
-			(at 175.26 -685.7 0)
+			(at 176.53 -685.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2540,6 +2647,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 50.8 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8fcc5b5d-a32f-49f1-8a32-23e2f66a94b4")
+		(property "Reference" "#PWR01"
+			(at 50.8 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 50.8 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "78173084-bb04-421f-83ab-054446605b97")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/7aac3b5b-c7d8-4baf-bcab-67966757c8a2"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SamacSys_Parts:C0603C104K4RACTU")
 		(at 198.12 95.25 90)
 		(unit 1)
@@ -2656,72 +2829,6 @@
 			(project "BMS"
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c/7aac3b5b-c7d8-4baf-bcab-67966757c8a2"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 50.8 87.63 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "aa0adcbe-b60c-43a9-81d8-a9381a1916b9")
-		(property "Reference" "#PWR02"
-			(at 50.8 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5f1c5617-a3c8-40e2-98b3-a8b36ca801f0")
-		)
-		(instances
-			(project ""
-				(path "/419e227f-1037-42a3-a903-ce4762720c8c/7aac3b5b-c7d8-4baf-bcab-67966757c8a2"
-					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -2983,6 +3090,73 @@
 			(project ""
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c/7aac3b5b-c7d8-4baf-bcab-67966757c8a2"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 50.8 82.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2913f0b-2b29-4352-a726-a38d290ebb61")
+		(property "Reference" "#FLG01"
+			(at 48.895 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 46.99 82.5499 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 50.8 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dbe00089-239e-47d3-b1ef-7f3e5369d437")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/7aac3b5b-c7d8-4baf-bcab-67966757c8a2"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)

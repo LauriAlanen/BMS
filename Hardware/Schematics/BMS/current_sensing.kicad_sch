@@ -2551,7 +2551,7 @@
 		(uuid "cd9d044d-3375-46bc-969d-4642439f706a")
 	)
 	(hierarchical_label "SC_TRIP"
-		(shape input)
+		(shape output)
 		(at 245.11 120.65 0)
 		(effects
 			(font

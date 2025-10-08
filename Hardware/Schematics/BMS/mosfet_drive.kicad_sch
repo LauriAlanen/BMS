@@ -1535,7 +1535,7 @@
 		)
 		(uuid "f764d003-6cf5-450b-a581-10d065e537a0")
 	)
-	(hierarchical_label "OC_TRIP"
+	(hierarchical_label "SC_TRIP"
 		(shape input)
 		(at 134.62 24.13 90)
 		(effects
