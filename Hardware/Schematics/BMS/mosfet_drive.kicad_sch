@@ -5,6 +5,404 @@
 	(uuid "20cfbf3a-1cf2-45c2-ba19-7746696e7547")
 	(paper "A4")
 	(lib_symbols
+		(symbol "SamacSys_Parts:74LVC1G08GW,125"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "IC"
+				(at 21.59 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "74LVC1G08GW,125"
+				(at 21.59 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "SOT65P210X110-5N"
+				(at 21.59 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74LVC1G08.pdf"
+				(at 21.59 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "74LVC1G08GW,125, Logic Gate 2 Input AND, LVC, 32mA 1.65 to 5.5V 5-Pin TSSOP"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "1.1"
+				(at 21.59 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "771-74LVC1G08GW-G"
+				(at 21.59 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Nexperia/74LVC1G08GW125?qs=me8TqzrmIYVtW9TtT8QUhw%3D%3D"
+				(at 21.59 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "Nexperia"
+				(at 21.59 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "74LVC1G08GW,125"
+				(at 21.59 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "74LVC1G08GW,125_1_1"
+				(rectangle
+					(start 5.08 2.54)
+					(end 20.32 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 0 180)
+					(length 5.08)
+					(name "Y"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 25.4 -2.54 180)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SamacSys_Parts:C0603C104K4RACTU"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 8.89 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "C0603C104K4RACTU"
+				(at 8.89 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "C0603"
+				(at 8.89 -96.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+				(at 8.89 -196.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "SMD Comm X7R, Ceramic, 0.1 uF, 10%, 16 VDC, 40 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 3.5 % , 5 GOhms, 7.3 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "0.87"
+				(at 8.89 -396.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "80-C0603C104K4R"
+				(at 8.89 -496.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C104K4RACTU?qs=l5k%252BbMnNDknCtKnMv1oEgA%3D%3D"
+				(at 8.89 -596.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "KEMET"
+				(at 8.89 -696.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "C0603C104K4RACTU"
+				(at 8.89 -796.19 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "C0603C104K4RACTU_1_1"
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 5.588 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.588 2.54) (xy 5.588 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.112 2.54) (xy 7.112 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.112 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "SamacSys_Parts:ERA-1AEB102C"
 			(pin_names
 				(hide yes)
@@ -568,80 +966,98 @@
 		)
 	)
 	(junction
-		(at 128.27 109.22)
+		(at 120.65 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "37bc8449-fe89-4548-8baa-7e375e267cdf")
 	)
 	(junction
-		(at 189.23 63.5)
+		(at 181.61 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3f33296e-c239-4d59-a098-99d90ebc606c")
 	)
 	(junction
-		(at 144.78 85.09)
+		(at 137.16 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4fd7215d-f670-4b6e-a5e7-a2132ca3d637")
 	)
 	(junction
-		(at 111.76 85.09)
+		(at 104.14 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5500b09b-5ef2-4c8e-ac4f-74763ea2601c")
 	)
 	(junction
-		(at 71.12 93.98)
+		(at 63.5 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "64eed72c-3693-43bc-b23d-8decbfdeef9a")
 	)
 	(junction
-		(at 189.23 93.98)
+		(at 181.61 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d495b8e-426a-47e6-9a21-a2a9721569c0")
 	)
 	(junction
-		(at 173.99 93.98)
+		(at 166.37 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71e15845-d626-4054-8192-ecc736f9b3f6")
 	)
 	(junction
-		(at 111.76 62.23)
+		(at 134.62 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72098c8f-da81-4502-980d-51b6ebff47ef")
+	)
+	(junction
+		(at 104.14 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b3e22b3-9c48-4513-8418-2dbb589b4956")
 	)
 	(junction
-		(at 128.27 93.98)
+		(at 137.16 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a93e892e-d0b0-45a9-a239-57e5556fd874")
+	)
+	(junction
+		(at 137.16 119.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b9671836-00cf-40d2-b55d-f6a9d55c0f2a")
+	)
+	(junction
+		(at 120.65 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d19171cc-60a8-4948-99f3-43be13839bd5")
 	)
 	(junction
-		(at 144.78 63.5)
+		(at 134.62 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f23cb607-a20e-4dc5-87df-0b2b90017ce0")
+		(uuid "e1b422f3-7503-461e-bdcf-079d5683ac30")
 	)
 	(junction
-		(at 71.12 62.23)
+		(at 63.5 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f658e7ac-f151-437a-bc3e-fe722a287a17")
 	)
 	(junction
-		(at 86.36 93.98)
+		(at 78.74 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f70015b8-7b68-4b28-93ff-a3d1b2692413")
 	)
 	(wire
 		(pts
-			(xy 189.23 63.5) (xy 205.74 63.5)
+			(xy 181.61 119.38) (xy 198.12 119.38)
 		)
 		(stroke
 			(width 0)
@@ -651,7 +1067,17 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 109.22) (xy 86.36 109.22)
+			(xy 132.08 49.53) (xy 132.08 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04dec3cc-d05a-481c-97b9-74747d875e2b")
+	)
+	(wire
+		(pts
+			(xy 86.36 165.1) (xy 78.74 165.1)
 		)
 		(stroke
 			(width 0)
@@ -661,7 +1087,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 85.09) (xy 158.75 101.6)
+			(xy 151.13 140.97) (xy 151.13 157.48)
 		)
 		(stroke
 			(width 0)
@@ -671,7 +1097,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 85.09) (xy 111.76 85.09)
+			(xy 91.44 140.97) (xy 104.14 140.97)
 		)
 		(stroke
 			(width 0)
@@ -681,7 +1107,17 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 93.98) (xy 128.27 109.22)
+			(xy 129.54 85.09) (xy 134.62 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "212e709e-77ae-43d7-9138-c8d0c513ae36")
+	)
+	(wire
+		(pts
+			(xy 120.65 149.86) (xy 120.65 165.1)
 		)
 		(stroke
 			(width 0)
@@ -691,7 +1127,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 63.5) (xy 189.23 93.98)
+			(xy 181.61 119.38) (xy 181.61 149.86)
 		)
 		(stroke
 			(width 0)
@@ -701,7 +1137,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 85.09) (xy 99.06 101.6)
+			(xy 91.44 140.97) (xy 91.44 157.48)
 		)
 		(stroke
 			(width 0)
@@ -711,7 +1147,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 83.82) (xy 111.76 85.09)
+			(xy 134.62 24.13) (xy 134.62 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31d90060-b0e9-40d0-aa4f-abb9c6199111")
+	)
+	(wire
+		(pts
+			(xy 104.14 139.7) (xy 104.14 140.97)
 		)
 		(stroke
 			(width 0)
@@ -721,7 +1167,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 93.98) (xy 86.36 93.98)
+			(xy 63.5 149.86) (xy 78.74 149.86)
 		)
 		(stroke
 			(width 0)
@@ -731,7 +1177,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 62.23) (xy 71.12 93.98)
+			(xy 63.5 118.11) (xy 63.5 149.86)
 		)
 		(stroke
 			(width 0)
@@ -741,7 +1187,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 85.09) (xy 144.78 86.36)
+			(xy 137.16 140.97) (xy 137.16 142.24)
 		)
 		(stroke
 			(width 0)
@@ -751,7 +1197,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 93.98) (xy 189.23 93.98)
+			(xy 166.37 149.86) (xy 181.61 149.86)
 		)
 		(stroke
 			(width 0)
@@ -761,7 +1207,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 63.5) (xy 185.42 63.5)
+			(xy 181.61 119.38) (xy 177.8 119.38)
 		)
 		(stroke
 			(width 0)
@@ -771,7 +1217,17 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 62.23) (xy 71.12 62.23)
+			(xy 134.62 85.09) (xy 134.62 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60a7a830-7f5d-4283-b395-8fec87b09ac6")
+	)
+	(wire
+		(pts
+			(xy 50.8 118.11) (xy 63.5 118.11)
 		)
 		(stroke
 			(width 0)
@@ -781,7 +1237,17 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 93.98) (xy 173.99 109.22)
+			(xy 111.76 34.29) (xy 104.14 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65c5fd3f-f6b7-4acf-8b13-53a70587341a")
+	)
+	(wire
+		(pts
+			(xy 166.37 149.86) (xy 166.37 165.1)
 		)
 		(stroke
 			(width 0)
@@ -791,7 +1257,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 109.22) (xy 148.59 109.22)
+			(xy 120.65 165.1) (xy 140.97 165.1)
 		)
 		(stroke
 			(width 0)
@@ -801,7 +1267,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 93.98) (xy 86.36 109.22)
+			(xy 78.74 149.86) (xy 78.74 165.1)
 		)
 		(stroke
 			(width 0)
@@ -811,7 +1277,17 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 85.09) (xy 144.78 85.09)
+			(xy 137.16 34.29) (xy 137.16 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dcfaa36-d8d1-46a4-99fc-5d6f6cabe722")
+	)
+	(wire
+		(pts
+			(xy 151.13 140.97) (xy 137.16 140.97)
 		)
 		(stroke
 			(width 0)
@@ -821,7 +1297,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 44.45) (xy 111.76 62.23)
+			(xy 104.14 106.68) (xy 104.14 118.11)
 		)
 		(stroke
 			(width 0)
@@ -831,7 +1307,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 93.98) (xy 106.68 93.98)
+			(xy 78.74 149.86) (xy 99.06 149.86)
 		)
 		(stroke
 			(width 0)
@@ -841,7 +1317,27 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 62.23) (xy 111.76 66.04)
+			(xy 134.62 34.29) (xy 129.54 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82ecd927-a99e-4fe9-b62d-39f96147ea74")
+	)
+	(wire
+		(pts
+			(xy 134.62 92.71) (xy 134.62 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83c4f793-3db2-44f1-9af0-4020d68df8b4")
+	)
+	(wire
+		(pts
+			(xy 104.14 118.11) (xy 104.14 121.92)
 		)
 		(stroke
 			(width 0)
@@ -851,7 +1347,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 93.98) (xy 204.47 93.98)
+			(xy 181.61 149.86) (xy 196.85 149.86)
 		)
 		(stroke
 			(width 0)
@@ -861,7 +1357,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 62.23) (xy 111.76 62.23)
+			(xy 83.82 118.11) (xy 104.14 118.11)
 		)
 		(stroke
 			(width 0)
@@ -871,7 +1367,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 109.22) (xy 173.99 109.22)
+			(xy 156.21 165.1) (xy 166.37 165.1)
 		)
 		(stroke
 			(width 0)
@@ -881,7 +1377,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 83.82) (xy 144.78 85.09)
+			(xy 137.16 139.7) (xy 137.16 140.97)
 		)
 		(stroke
 			(width 0)
@@ -891,7 +1387,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 62.23) (xy 71.12 62.23)
+			(xy 66.04 118.11) (xy 63.5 118.11)
 		)
 		(stroke
 			(width 0)
@@ -901,7 +1397,17 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 93.98) (xy 128.27 93.98)
+			(xy 160.02 34.29) (xy 167.64 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a73eeb73-3bb5-480d-8b7f-e0b7dfda0538")
+	)
+	(wire
+		(pts
+			(xy 114.3 149.86) (xy 120.65 149.86)
 		)
 		(stroke
 			(width 0)
@@ -911,7 +1417,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 93.98) (xy 173.99 93.98)
+			(xy 142.24 149.86) (xy 166.37 149.86)
 		)
 		(stroke
 			(width 0)
@@ -921,17 +1427,17 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 44.45) (xy 144.78 63.5)
+			(xy 137.16 34.29) (xy 142.24 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b22b9aa8-a305-4e56-bb5d-12fce4deda9f")
+		(uuid "afd6fd7e-ad03-4976-893a-11d7406c8a63")
 	)
 	(wire
 		(pts
-			(xy 128.27 93.98) (xy 134.62 93.98)
+			(xy 120.65 149.86) (xy 127 149.86)
 		)
 		(stroke
 			(width 0)
@@ -941,7 +1447,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 85.09) (xy 111.76 86.36)
+			(xy 137.16 24.13) (xy 137.16 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b38873d9-cfdc-42c3-997a-60ba5870bffb")
+	)
+	(wire
+		(pts
+			(xy 104.14 140.97) (xy 104.14 142.24)
 		)
 		(stroke
 			(width 0)
@@ -951,7 +1467,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 93.98) (xy 71.12 93.98)
+			(xy 50.8 149.86) (xy 63.5 149.86)
 		)
 		(stroke
 			(width 0)
@@ -961,7 +1477,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 109.22) (xy 128.27 109.22)
+			(xy 101.6 165.1) (xy 120.65 165.1)
 		)
 		(stroke
 			(width 0)
@@ -971,7 +1487,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 63.5) (xy 144.78 66.04)
+			(xy 137.16 119.38) (xy 137.16 121.92)
 		)
 		(stroke
 			(width 0)
@@ -981,7 +1497,17 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 63.5) (xy 167.64 63.5)
+			(xy 137.16 76.2) (xy 137.16 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4d4feb7-ef72-415a-a398-d9565308412f")
+	)
+	(wire
+		(pts
+			(xy 137.16 119.38) (xy 160.02 119.38)
 		)
 		(stroke
 			(width 0)
@@ -989,9 +1515,40 @@
 		)
 		(uuid "eaada886-cd9a-4324-b3da-a292ff623584")
 	)
+	(wire
+		(pts
+			(xy 134.62 34.29) (xy 134.62 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f52067a1-9b38-449b-a7c2-a4f733f0cdff")
+	)
+	(wire
+		(pts
+			(xy 113.03 85.09) (xy 116.84 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f764d003-6cf5-450b-a581-10d065e537a0")
+	)
+	(hierarchical_label "OC_TRIP"
+		(shape input)
+		(at 134.62 24.13 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4eacd995-22d5-4146-8282-d16d81543a17")
+	)
 	(hierarchical_label "B-"
 		(shape input)
-		(at 58.42 93.98 180)
+		(at 50.8 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1002,7 +1559,7 @@
 	)
 	(hierarchical_label "G_CHG"
 		(shape input)
-		(at 111.76 44.45 90)
+		(at 104.14 106.68 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1011,9 +1568,20 @@
 		)
 		(uuid "acf0b4bc-c891-4e13-aaa0-0edc9ee0eedb")
 	)
+	(hierarchical_label "+3.3V"
+		(shape input)
+		(at 134.62 92.71 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e0a5266d-46a2-4957-bcfb-58c2e3521539")
+	)
 	(hierarchical_label "G_DSG"
 		(shape input)
-		(at 144.78 44.45 90)
+		(at 137.16 24.13 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1024,7 +1592,7 @@
 	)
 	(hierarchical_label "P-"
 		(shape input)
-		(at 204.47 93.98 0)
+		(at 196.85 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1035,16 +1603,16 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:ERA-1AEB102C")
-		(at 91.44 62.23 180)
+		(at 160.02 34.29 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "41407c4d-ab00-4b27-838e-f8cc5e1cc550")
-		(property "Reference" "R17"
-			(at 82.55 55.88 0)
+		(uuid "3513d1e5-1a00-47cc-b305-3bcb9f8a7d1a")
+		(property "Reference" "R13"
+			(at 151.13 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1052,7 +1620,7 @@
 			)
 		)
 		(property "Value" "ERA-1AEB102C"
-			(at 82.55 58.42 0)
+			(at 151.13 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1060,7 +1628,7 @@
 			)
 		)
 		(property "Footprint" "ERA1A_(0201)"
-			(at 77.47 -33.96 0)
+			(at 146.05 -61.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1070,7 +1638,7 @@
 			)
 		)
 		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
-			(at 77.47 -133.96 0)
+			(at 146.05 -161.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1080,7 +1648,7 @@
 			)
 		)
 		(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
-			(at 91.44 62.23 0)
+			(at 160.02 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1089,7 +1657,7 @@
 			)
 		)
 		(property "Height" "0.26"
-			(at 77.47 -333.96 0)
+			(at 146.05 -361.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1099,7 +1667,7 @@
 			)
 		)
 		(property "Mouser Part Number" "667-ERA-1AEB102C"
-			(at 77.47 -433.96 0)
+			(at 146.05 -461.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1109,7 +1677,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
-			(at 77.47 -533.96 0)
+			(at 146.05 -561.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1119,7 +1687,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Panasonic"
-			(at 77.47 -633.96 0)
+			(at 146.05 -661.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1129,7 +1697,247 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "ERA-1AEB102C"
-			(at 77.47 -733.96 0)
+			(at 146.05 -761.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "128ff32e-14d8-4bde-8787-c764303760ed")
+		)
+		(pin "2"
+			(uuid "c6f47c70-12dd-49cd-8c66-48eea16dcef1")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/966a859b-002a-440a-b8ee-efd5b3d2354d"
+					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:C0603C104K4RACTU")
+		(at 116.84 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f32aa48-87ca-47be-8d74-1a21d467c1a7")
+		(property "Reference" "C8"
+			(at 123.19 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "C0603C104K4RACTU"
+			(at 123.19 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "C0603"
+			(at 125.73 181.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+			(at 125.73 281.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "SMD Comm X7R, Ceramic, 0.1 uF, 10%, 16 VDC, 40 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 3.5 % , 5 GOhms, 7.3 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
+			(at 116.84 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.87"
+			(at 125.73 481.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "80-C0603C104K4R"
+			(at 125.73 581.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C104K4RACTU?qs=l5k%252BbMnNDknCtKnMv1oEgA%3D%3D"
+			(at 125.73 681.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "KEMET"
+			(at 125.73 781.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C0603C104K4RACTU"
+			(at 125.73 881.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "976a030b-b01a-456c-ab12-7d6deeee4e8a")
+		)
+		(pin "1"
+			(uuid "5cde743a-c701-45cb-b148-9148984b571a")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/966a859b-002a-440a-b8ee-efd5b3d2354d"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:ERA-1AEB102C")
+		(at 83.82 118.11 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "41407c4d-ab00-4b27-838e-f8cc5e1cc550")
+		(property "Reference" "R17"
+			(at 74.93 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ERA-1AEB102C"
+			(at 74.93 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ERA1A_(0201)"
+			(at 69.85 21.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at 69.85 -78.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
+			(at 83.82 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.26"
+			(at 69.85 -278.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-1AEB102C"
+			(at 69.85 -378.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
+			(at 69.85 -478.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 69.85 -578.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-1AEB102C"
+			(at 69.85 -678.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1155,7 +1963,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:ERA-1AEB102C")
-		(at 185.42 63.5 180)
+		(at 177.8 119.38 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1164,7 +1972,7 @@
 		(fields_autoplaced yes)
 		(uuid "4468c74b-f5dc-4e58-9ac8-8a107776b7c8")
 		(property "Reference" "R18"
-			(at 176.53 57.15 0)
+			(at 168.91 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1172,7 +1980,7 @@
 			)
 		)
 		(property "Value" "ERA-1AEB102C"
-			(at 176.53 59.69 0)
+			(at 168.91 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1180,7 +1988,7 @@
 			)
 		)
 		(property "Footprint" "ERA1A_(0201)"
-			(at 171.45 -32.69 0)
+			(at 163.83 23.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1190,7 +1998,7 @@
 			)
 		)
 		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
-			(at 171.45 -132.69 0)
+			(at 163.83 -76.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1200,7 +2008,7 @@
 			)
 		)
 		(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
-			(at 185.42 63.5 0)
+			(at 177.8 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1209,7 +2017,7 @@
 			)
 		)
 		(property "Height" "0.26"
-			(at 171.45 -332.69 0)
+			(at 163.83 -276.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1219,7 +2027,7 @@
 			)
 		)
 		(property "Mouser Part Number" "667-ERA-1AEB102C"
-			(at 171.45 -432.69 0)
+			(at 163.83 -376.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1229,7 +2037,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
-			(at 171.45 -532.69 0)
+			(at 163.83 -476.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1239,7 +2047,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Panasonic"
-			(at 171.45 -632.69 0)
+			(at 163.83 -576.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1249,7 +2057,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "ERA-1AEB102C"
-			(at 171.45 -732.69 0)
+			(at 163.83 -676.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1274,8 +2082,139 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:74LVC1G08GW,125")
+		(at 137.16 50.8 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "57cf6794-4cd1-408c-b2d4-db1d4ee9dc76")
+		(property "Reference" "IC6"
+			(at 140.97 62.2299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74LVC1G08GW,125"
+			(at 140.97 64.7699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SOT65P210X110-5N"
+			(at 42.24 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74LVC1G08.pdf"
+			(at -57.76 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "74LVC1G08GW,125, Logic Gate 2 Input AND, LVC, 32mA 1.65 to 5.5V 5-Pin TSSOP"
+			(at 137.16 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.1"
+			(at -257.76 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "771-74LVC1G08GW-G"
+			(at -357.76 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Nexperia/74LVC1G08GW125?qs=me8TqzrmIYVtW9TtT8QUhw%3D%3D"
+			(at -457.76 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Nexperia"
+			(at -557.76 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "74LVC1G08GW,125"
+			(at -657.76 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "1de715f9-c9fa-477e-b2d6-2a66231e36c3")
+		)
+		(pin "4"
+			(uuid "fc878bc4-527f-4b71-9a75-663380b34d9e")
+		)
+		(pin "1"
+			(uuid "4ba1563d-4f3b-4bd0-897b-57468eb18392")
+		)
+		(pin "2"
+			(uuid "12b83966-8738-4e71-88f9-a00a7fa027f3")
+		)
+		(pin "3"
+			(uuid "41bfc0d4-92c3-4b7b-8363-2725610db068")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/966a859b-002a-440a-b8ee-efd5b3d2354d"
+					(reference "IC6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SamacSys_Parts:IPD031N06L3GATMA1")
-		(at 144.78 86.36 90)
+		(at 137.16 142.24 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1284,7 +2223,7 @@
 		(dnp no)
 		(uuid "70f46f8c-b875-4b7c-84bc-245503c4714c")
 		(property "Reference" "DFET1"
-			(at 142.24 99.06 90)
+			(at 134.62 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1292,7 +2231,7 @@
 			)
 		)
 		(property "Value" "IPD031N06L3GATMA1"
-			(at 142.24 101.6 90)
+			(at 134.62 157.48 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1300,7 +2239,7 @@
 			)
 		)
 		(property "Footprint" "IPD031N06L3GATMA1"
-			(at 243.51 97.79 0)
+			(at 235.89 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1310,7 +2249,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/dk/DKDS-30/599831.pdf"
-			(at 343.51 97.79 0)
+			(at 335.89 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1320,7 +2259,7 @@
 			)
 		)
 		(property "Description" "MOSFET N-Ch 60V 100A DPAK-2 OptiMOS 3"
-			(at 144.78 86.36 0)
+			(at 137.16 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1329,7 +2268,7 @@
 			)
 		)
 		(property "Height" "2.563"
-			(at 543.51 97.79 0)
+			(at 535.89 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1339,7 +2278,7 @@
 			)
 		)
 		(property "Mouser Part Number" "726-IPD031N06L3GATMA"
-			(at 643.51 97.79 0)
+			(at 635.89 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1349,7 +2288,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IPD031N06L3GATMA1?qs=OwbwYO03UsJYrPy01%2FpZig%3D%3D"
-			(at 743.51 97.79 0)
+			(at 735.89 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1359,7 +2298,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Infineon"
-			(at 843.51 97.79 0)
+			(at 835.89 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1369,7 +2308,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "IPD031N06L3GATMA1"
-			(at 943.51 97.79 0)
+			(at 935.89 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1397,8 +2336,74 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 132.08 49.53 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "71ece891-985c-44dc-9106-648add5294ed")
+		(property "Reference" "#PWR016"
+			(at 132.08 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 132.08 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "63a378b4-8212-4c6d-9d41-a905e027df7c")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/966a859b-002a-440a-b8ee-efd5b3d2354d"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SamacSys_Parts:IPD031N06L3GATMA1")
-		(at 111.76 86.36 270)
+		(at 104.14 142.24 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1407,7 +2412,7 @@
 		(fields_autoplaced yes)
 		(uuid "83171110-2490-4ec9-9ec5-dd6bf3dac2ba")
 		(property "Reference" "CFET1"
-			(at 114.3 99.06 90)
+			(at 106.68 154.94 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1415,7 +2420,7 @@
 			)
 		)
 		(property "Value" "IPD031N06L3GATMA1"
-			(at 114.3 101.6 90)
+			(at 106.68 157.48 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1423,7 +2428,7 @@
 			)
 		)
 		(property "Footprint" "IPD031N06L3GATMA1"
-			(at 13.03 97.79 0)
+			(at 5.41 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1433,7 +2438,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/dk/DKDS-30/599831.pdf"
-			(at -86.97 97.79 0)
+			(at -94.59 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1443,7 +2448,7 @@
 			)
 		)
 		(property "Description" "MOSFET N-Ch 60V 100A DPAK-2 OptiMOS 3"
-			(at 111.76 86.36 0)
+			(at 104.14 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1452,7 +2457,7 @@
 			)
 		)
 		(property "Height" "2.563"
-			(at -286.97 97.79 0)
+			(at -294.59 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1462,7 +2467,7 @@
 			)
 		)
 		(property "Mouser Part Number" "726-IPD031N06L3GATMA"
-			(at -386.97 97.79 0)
+			(at -394.59 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1472,7 +2477,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IPD031N06L3GATMA1?qs=OwbwYO03UsJYrPy01%2FpZig%3D%3D"
-			(at -486.97 97.79 0)
+			(at -494.59 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1482,7 +2487,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Infineon"
-			(at -586.97 97.79 0)
+			(at -594.59 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1492,7 +2497,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "IPD031N06L3GATMA1"
-			(at -686.97 97.79 0)
+			(at -694.59 153.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1521,7 +2526,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:IPD031N06L3GATMA1")
-		(at 158.75 101.6 90)
+		(at 151.13 157.48 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -1530,7 +2535,7 @@
 		(dnp no)
 		(uuid "acaab840-efd6-49aa-96d3-f1dd559e99a0")
 		(property "Reference" "DFET2"
-			(at 156.21 114.3 90)
+			(at 148.59 170.18 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1538,7 +2543,7 @@
 			)
 		)
 		(property "Value" "IPD031N06L3GATMA1"
-			(at 156.21 116.84 90)
+			(at 148.59 172.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1546,7 +2551,7 @@
 			)
 		)
 		(property "Footprint" "IPD031N06L3GATMA1"
-			(at 257.48 113.03 0)
+			(at 249.86 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1556,7 +2561,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/dk/DKDS-30/599831.pdf"
-			(at 357.48 113.03 0)
+			(at 349.86 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1566,7 +2571,7 @@
 			)
 		)
 		(property "Description" "MOSFET N-Ch 60V 100A DPAK-2 OptiMOS 3"
-			(at 158.75 101.6 0)
+			(at 151.13 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1575,7 +2580,7 @@
 			)
 		)
 		(property "Height" "2.563"
-			(at 557.48 113.03 0)
+			(at 549.86 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1585,7 +2590,7 @@
 			)
 		)
 		(property "Mouser Part Number" "726-IPD031N06L3GATMA"
-			(at 657.48 113.03 0)
+			(at 649.86 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1595,7 +2600,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IPD031N06L3GATMA1?qs=OwbwYO03UsJYrPy01%2FpZig%3D%3D"
-			(at 757.48 113.03 0)
+			(at 749.86 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1605,7 +2610,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Infineon"
-			(at 857.48 113.03 0)
+			(at 849.86 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1615,7 +2620,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "IPD031N06L3GATMA1"
-			(at 957.48 113.03 0)
+			(at 949.86 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1644,7 +2649,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 63.5 90)
+		(at 198.12 119.38 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1653,7 +2658,7 @@
 		(fields_autoplaced yes)
 		(uuid "b19badef-feb5-493d-b6cf-51efa7486abc")
 		(property "Reference" "#PWR019"
-			(at 212.09 63.5 0)
+			(at 204.47 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1662,7 +2667,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 209.55 63.4999 90)
+			(at 201.93 119.3799 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1671,7 +2676,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 63.5 0)
+			(at 198.12 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1680,7 +2685,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 63.5 0)
+			(at 198.12 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1689,7 +2694,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 63.5 0)
+			(at 198.12 119.38 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1710,8 +2715,75 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 167.64 34.29 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9ee2521-337b-4f62-8d7e-88f0b7d1b971")
+		(property "Reference" "#PWR028"
+			(at 173.99 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 171.45 34.2899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 167.64 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "767a2926-08a0-417c-937e-ba5469e2c3cc")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/966a859b-002a-440a-b8ee-efd5b3d2354d"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SamacSys_Parts:ERA-1AEB102C")
-		(at 111.76 83.82 90)
+		(at 104.14 139.7 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1719,7 +2791,7 @@
 		(dnp no)
 		(uuid "c950dd21-24b1-46ee-abd5-755c5a130e6d")
 		(property "Reference" "R15"
-			(at 114.3 73.6599 90)
+			(at 106.68 129.5399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1728,7 +2800,7 @@
 			)
 		)
 		(property "Value" "ERA-1AEB102C"
-			(at 108.712 67.31 0)
+			(at 101.092 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1737,7 +2809,7 @@
 			)
 		)
 		(property "Footprint" "ERA1A_(0201)"
-			(at 207.95 69.85 0)
+			(at 200.33 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1747,7 +2819,7 @@
 			)
 		)
 		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
-			(at 307.95 69.85 0)
+			(at 300.33 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1757,7 +2829,7 @@
 			)
 		)
 		(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
-			(at 111.76 83.82 0)
+			(at 104.14 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1766,7 +2838,7 @@
 			)
 		)
 		(property "Height" "0.26"
-			(at 507.95 69.85 0)
+			(at 500.33 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1776,7 +2848,7 @@
 			)
 		)
 		(property "Mouser Part Number" "667-ERA-1AEB102C"
-			(at 607.95 69.85 0)
+			(at 600.33 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1786,7 +2858,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
-			(at 707.95 69.85 0)
+			(at 700.33 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1796,7 +2868,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Panasonic"
-			(at 807.95 69.85 0)
+			(at 800.33 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1806,7 +2878,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "ERA-1AEB102C"
-			(at 907.95 69.85 0)
+			(at 900.33 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1831,8 +2903,75 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 104.14 34.29 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d5471407-a422-4e7d-8c72-fc3c67c84173")
+		(property "Reference" "#PWR029"
+			(at 97.79 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 100.33 34.2901 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b384feb7-1f2b-48ad-bd1e-ded1cea94064")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/966a859b-002a-440a-b8ee-efd5b3d2354d"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SamacSys_Parts:ERA-1AEB102C")
-		(at 144.78 83.82 90)
+		(at 137.16 139.7 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1840,7 +2979,7 @@
 		(dnp no)
 		(uuid "d7c1a2ee-e8bc-4e14-a1e0-56a72dc1c276")
 		(property "Reference" "R16"
-			(at 147.32 73.6599 90)
+			(at 139.7 129.5399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1849,7 +2988,7 @@
 			)
 		)
 		(property "Value" "ERA-1AEB102C"
-			(at 141.224 68.834 0)
+			(at 133.604 124.714 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1858,7 +2997,7 @@
 			)
 		)
 		(property "Footprint" "ERA1A_(0201)"
-			(at 240.97 69.85 0)
+			(at 233.35 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1868,7 +3007,7 @@
 			)
 		)
 		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
-			(at 340.97 69.85 0)
+			(at 333.35 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1878,7 +3017,7 @@
 			)
 		)
 		(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
-			(at 144.78 83.82 0)
+			(at 137.16 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1887,7 +3026,7 @@
 			)
 		)
 		(property "Height" "0.26"
-			(at 540.97 69.85 0)
+			(at 533.35 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1897,7 +3036,7 @@
 			)
 		)
 		(property "Mouser Part Number" "667-ERA-1AEB102C"
-			(at 640.97 69.85 0)
+			(at 633.35 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1907,7 +3046,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
-			(at 740.97 69.85 0)
+			(at 733.35 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1917,7 +3056,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Panasonic"
-			(at 840.97 69.85 0)
+			(at 833.35 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1927,7 +3066,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "ERA-1AEB102C"
-			(at 940.97 69.85 0)
+			(at 933.35 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1952,8 +3091,75 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 113.03 85.09 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dac369cb-eb65-4a12-a4ec-502601a50cd1")
+		(property "Reference" "#PWR030"
+			(at 106.68 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 85.0899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 113.03 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 113.03 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "85fae4fe-9956-4e0f-a010-a5c633c82315")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/966a859b-002a-440a-b8ee-efd5b3d2354d"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SamacSys_Parts:IPD031N06L3GATMA1")
-		(at 99.06 101.6 270)
+		(at 91.44 157.48 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1962,7 +3168,7 @@
 		(fields_autoplaced yes)
 		(uuid "e47ad7e0-6827-4f00-ad4b-38e25dc77dce")
 		(property "Reference" "CFET2"
-			(at 101.6 114.3 90)
+			(at 93.98 170.18 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1970,7 +3176,7 @@
 			)
 		)
 		(property "Value" "IPD031N06L3GATMA1"
-			(at 101.6 116.84 90)
+			(at 93.98 172.72 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1978,7 +3184,7 @@
 			)
 		)
 		(property "Footprint" "IPD031N06L3GATMA1"
-			(at 0.33 113.03 0)
+			(at -7.29 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1988,7 +3194,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/dk/DKDS-30/599831.pdf"
-			(at -99.67 113.03 0)
+			(at -107.29 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1998,7 +3204,7 @@
 			)
 		)
 		(property "Description" "MOSFET N-Ch 60V 100A DPAK-2 OptiMOS 3"
-			(at 99.06 101.6 0)
+			(at 91.44 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2007,7 +3213,7 @@
 			)
 		)
 		(property "Height" "2.563"
-			(at -299.67 113.03 0)
+			(at -307.29 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2017,7 +3223,7 @@
 			)
 		)
 		(property "Mouser Part Number" "726-IPD031N06L3GATMA"
-			(at -399.67 113.03 0)
+			(at -407.29 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2027,7 +3233,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/IPD031N06L3GATMA1?qs=OwbwYO03UsJYrPy01%2FpZig%3D%3D"
-			(at -499.67 113.03 0)
+			(at -507.29 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2037,7 +3243,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Infineon"
-			(at -599.67 113.03 0)
+			(at -607.29 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2047,7 +3253,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "IPD031N06L3GATMA1"
-			(at -699.67 113.03 0)
+			(at -707.29 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2075,8 +3281,128 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:ERA-1AEB102C")
+		(at 111.76 34.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec2ac75c-303e-465d-a468-eb05a0448f5f")
+		(property "Reference" "R14"
+			(at 120.65 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ERA-1AEB102C"
+			(at 120.65 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ERA1A_(0201)"
+			(at 125.73 130.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at 125.73 230.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
+			(at 111.76 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.26"
+			(at 125.73 430.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-1AEB102C"
+			(at 125.73 530.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
+			(at 125.73 630.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 125.73 730.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-1AEB102C"
+			(at 125.73 830.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a605821f-ad3e-4a9c-84f0-37363f4759c5")
+		)
+		(pin "2"
+			(uuid "9cd86648-5355-468a-8b22-d77fb1b9fb57")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/966a859b-002a-440a-b8ee-efd5b3d2354d"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
-		(at 58.42 62.23 270)
+		(at 50.8 118.11 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2085,7 +3411,7 @@
 		(fields_autoplaced yes)
 		(uuid "fcd9ab02-7cdb-4bf1-b1d1-b99b6de63fe3")
 		(property "Reference" "#PWR017"
-			(at 52.07 62.23 0)
+			(at 44.45 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2094,7 +3420,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 54.61 62.2299 90)
+			(at 46.99 118.1099 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2103,7 +3429,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 62.23 0)
+			(at 50.8 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2112,7 +3438,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 62.23 0)
+			(at 50.8 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2121,7 +3447,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 62.23 0)
+			(at 50.8 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)

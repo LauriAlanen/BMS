@@ -1723,621 +1723,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SamacSys_Parts:BSS138"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "Q"
-				(at 11.43 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "BSS138"
-				(at 11.43 1.27 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "SOT95P240X120-3N"
-				(at 11.43 -98.73 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-				(at 11.43 -198.73 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Description" "Compact industry standard SOT-23 surface mount package.; 0.22 A, 50 V. RDS(ON) = 3.5  @ VGS = 10 V. RDS(ON) = 6.0  @ VGS = 4.5 V; Rugged and Reliable.; High density cell design for extremely low RDS(ON)."
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Height" "1.2"
-				(at 11.43 -398.73 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Part Number" "512-BSS138"
-				(at 11.43 -498.73 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/BSS138?qs=HK%252BeIG1iaahCeqBvjB4arg%3D%3D"
-				(at 11.43 -598.73 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Name" "onsemi"
-				(at 11.43 -698.73 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Part_Number" "BSS138"
-				(at 11.43 -798.73 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(symbol "BSS138_1_1"
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 5.08) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 5.588) (xy 5.842 4.572)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 2.54) (xy 6.858 3.048) (xy 6.858 2.032) (xy 5.842 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 2.032) (xy 5.842 3.048)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 -0.508) (xy 5.842 0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 6.35 2.54)
-					(radius 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 5.842 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 5.842 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 7.62 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 10.16 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "SamacSys_Parts:ERA-1AEB102C"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 13.97 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "ERA-1AEB102C"
-				(at 13.97 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "ERA1A_(0201)"
-				(at 13.97 -96.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
-				(at 13.97 -196.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Height" "0.26"
-				(at 13.97 -396.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Part Number" "667-ERA-1AEB102C"
-				(at 13.97 -496.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
-				(at 13.97 -596.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Name" "Panasonic"
-				(at 13.97 -696.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Part_Number" "ERA-1AEB102C"
-				(at 13.97 -796.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(symbol "ERA-1AEB102C_1_1"
-				(rectangle
-					(start 5.08 1.27)
-					(end 12.7 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 0 180)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "SamacSys_Parts:ERA-3AEB103V"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "R"
-				(at 13.97 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "ERA-3AEB103V"
-				(at 13.97 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "ERA3AEB101V"
-				(at 13.97 -96.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
-				(at 13.97 -196.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Description" "Thin Film Resistors - SMD 0603 1/10W 10Kohms 0.1% 25ppm"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Height" "0.55"
-				(at 13.97 -396.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Part Number" "667-ERA-3AEB103V"
-				(at 13.97 -496.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB103V?qs=1VWA5LkbEaprA2zo9bMIGA%3D%3D"
-				(at 13.97 -596.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Name" "Panasonic"
-				(at 13.97 -696.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Part_Number" "ERA-3AEB103V"
-				(at 13.97 -796.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(symbol "ERA-3AEB103V_1_1"
-				(rectangle
-					(start 5.08 1.27)
-					(end 12.7 -1.27)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 0 180)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "SamacSys_Parts:TB001-500-10BE"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2750,7 +2135,7 @@
 	)
 	(text "Morpho Connector (Shield)"
 		(exclude_from_sim no)
-		(at 167.386 15.24 0)
+		(at 167.64 16.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2758,33 +2143,11 @@
 		)
 		(uuid "71576bec-ad22-4335-9b00-041f82dc3a20")
 	)
-	(text "Kesken\n"
-		(exclude_from_sim no)
-		(at 50.292 44.704 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "8ed6aa77-5801-477e-9941-4abc0b9a5201")
-	)
 	(junction
 		(at 241.3 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6c70fd1-8580-4760-8523-9e31f62e3b82")
-	)
-	(junction
-		(at 66.04 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c315149e-6473-43f5-871e-a21152839d36")
-	)
-	(junction
-		(at 77.47 80.01)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cacd5145-1cf2-46ff-89d8-dc42104f3a6e")
 	)
 	(no_connect
 		(at 195.58 38.1)
@@ -2866,7 +2229,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 139.7) (xy 87.63 139.7)
+			(xy 88.9 144.78) (xy 83.82 144.78)
 		)
 		(stroke
 			(width 0)
@@ -2903,16 +2266,6 @@
 			(type default)
 		)
 		(uuid "1671a528-d797-493a-ae33-4f5fe7fe2157")
-	)
-	(wire
-		(pts
-			(xy 66.04 58.42) (xy 69.85 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e7ecc0a-f739-471d-917d-8a372711d3ab")
 	)
 	(wire
 		(pts
@@ -2996,7 +2349,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 142.24) (xy 101.6 142.24)
+			(xy 83.82 147.32) (xy 97.79 147.32)
 		)
 		(stroke
 			(width 0)
@@ -3036,13 +2389,13 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 58.42) (xy 66.04 58.42)
+			(xy 45.72 120.65) (xy 60.96 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6616ca75-fd1b-4679-9d15-dfa417f82c69")
+		(uuid "5b876a9d-a6c8-451b-8faa-f90bca6f0008")
 	)
 	(wire
 		(pts
@@ -3086,16 +2439,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 80.01) (xy 77.47 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "730dcfd1-dd9a-4fa6-9a03-5d2926ac4fb4")
-	)
-	(wire
-		(pts
 			(xy 219.71 107.95) (xy 248.92 107.95)
 		)
 		(stroke
@@ -3106,17 +2449,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 80.01) (xy 77.47 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7aaeac47-caef-4648-be74-1976106e4aad")
-	)
-	(wire
-		(pts
-			(xy 45.72 142.24) (xy 64.77 142.24)
+			(xy 41.91 147.32) (xy 60.96 147.32)
 		)
 		(stroke
 			(width 0)
@@ -3126,7 +2459,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 135.89) (xy 92.71 139.7)
+			(xy 88.9 140.97) (xy 88.9 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3143,6 +2476,16 @@
 			(type default)
 		)
 		(uuid "8a889904-e865-44eb-b2a7-1e0d8316f831")
+	)
+	(wire
+		(pts
+			(xy 167.64 58.42) (xy 172.72 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c3fd749-733d-4b30-a5af-42b7914040e6")
 	)
 	(wire
 		(pts
@@ -3226,17 +2569,27 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 62.23) (xy 66.04 58.42)
+			(xy 45.72 113.03) (xy 60.96 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a877dd2d-ceb4-4ae8-8fd1-5112f8ef4a5c")
+		(uuid "ac37eec8-a1f0-4766-ade0-5d85cd0d6372")
 	)
 	(wire
 		(pts
-			(xy 64.77 139.7) (xy 59.69 139.7)
+			(xy 45.72 118.11) (xy 60.96 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ace28c4f-efbd-494f-abf8-83efc4f80d68")
+	)
+	(wire
+		(pts
+			(xy 60.96 144.78) (xy 55.88 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3286,13 +2639,13 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 80.01) (xy 77.47 83.82)
+			(xy 45.72 115.57) (xy 60.96 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c4684627-76bc-434e-8375-c5f71360d684")
+		(uuid "ca7e4443-3698-4fe2-8c6b-7fdb47bdadc5")
 	)
 	(wire
 		(pts
@@ -3326,6 +2679,16 @@
 	)
 	(wire
 		(pts
+			(xy 167.64 55.88) (xy 172.72 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe0938d5-fb18-49a2-8ff9-acf2b5454f0e")
+	)
+	(wire
+		(pts
 			(xy 173.99 115.57) (xy 180.34 115.57)
 		)
 		(stroke
@@ -3352,6 +2715,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "G_CHG"
+		(shape input)
+		(at 167.64 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "05af05b2-0605-43ad-a212-cacaa342d70f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -3400,7 +2783,7 @@
 	)
 	(global_label "+3.3V"
 		(shape input)
-		(at 59.69 139.7 180)
+		(at 55.88 144.78 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3410,7 +2793,7 @@
 		)
 		(uuid "59bd6a4d-8c12-40ae-be19-96e0478f4553")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 51.02 139.7 0)
+			(at 47.21 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3432,6 +2815,26 @@
 		(uuid "694a631e-97b6-4ac3-bcb2-f9aa480735fe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 200.66 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "OC_TRIP"
+		(shape input)
+		(at 45.72 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7aa697ba-9bde-405d-a8a0-59a92216e212")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 118.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3564,6 +2967,26 @@
 			)
 		)
 	)
+	(global_label "G_CHG"
+		(shape input)
+		(at 45.72 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a395e42f-2328-490b-9526-e6ab2bbfce8c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "+5V"
 		(shape output)
 		(at 200.66 48.26 0)
@@ -3582,6 +3005,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+3.3V"
+		(shape input)
+		(at 45.72 120.65 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b04e3708-ffbc-49e5-8026-fb863c2c8484")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 37.05 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -3628,7 +3073,7 @@
 	)
 	(global_label "U_Shunt"
 		(shape output)
-		(at 92.71 135.89 90)
+		(at 88.9 140.97 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3638,12 +3083,52 @@
 		)
 		(uuid "b98c3806-878c-4712-8ad1-77662a355c5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.71 125.2245 90)
+			(at 88.9 130.3045 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "G_DSG"
+		(shape input)
+		(at 45.72 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c773e5d7-0037-41f8-bd87-da0288774f92")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "G_DSG"
+		(shape input)
+		(at 167.64 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d7f36e76-3563-4f91-a1dc-97aacf11ebac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.64 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -4096,125 +3581,6 @@
 		)
 	)
 	(symbol
-		(lib_id "SamacSys_Parts:ERA-3AEB103V")
-		(at 66.04 62.23 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "36f51744-65ee-4398-ba8e-ce2dcf2f592a")
-		(property "Reference" "R14"
-			(at 68.58 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ERA-3AEB103V"
-			(at 62.484 71.374 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ERA3AEB101V"
-			(at -30.15 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
-			(at -130.15 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Thin Film Resistors - SMD 0603 1/10W 10Kohms 0.1% 25ppm"
-			(at 66.04 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.55"
-			(at -330.15 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "667-ERA-3AEB103V"
-			(at -430.15 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB103V?qs=1VWA5LkbEaprA2zo9bMIGA%3D%3D"
-			(at -530.15 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Panasonic"
-			(at -630.15 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "ERA-3AEB103V"
-			(at -730.15 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "dd234012-b626-4e31-9535-bd49782a24d2")
-		)
-		(pin "1"
-			(uuid "82e38185-55c8-43ec-b3f7-98d4eb8df59d")
-		)
-		(instances
-			(project "BMS"
-				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 265.43 66.04 90)
 		(unit 1)
@@ -4511,7 +3877,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 40.64 142.24 0)
+		(at 36.83 147.32 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4520,7 +3886,7 @@
 		(fields_autoplaced yes)
 		(uuid "416aac47-d52b-496e-9c3d-2b5de290ac79")
 		(property "Reference" "+B1"
-			(at 41.275 137.16 0)
+			(at 37.465 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4528,7 +3894,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 41.275 139.7 0)
+			(at 37.465 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4536,7 +3902,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_4x8mm"
-			(at 40.64 142.24 0)
+			(at 36.83 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4545,7 +3911,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 40.64 142.24 0)
+			(at 36.83 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4554,7 +3920,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 40.64 142.24 0)
+			(at 36.83 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4635,72 +4001,6 @@
 			(project "BMS"
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
 					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 77.47 83.82 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "44344a5b-0a44-4e51-9f37-82be1d4c9528")
-		(property "Reference" "#PWR016"
-			(at 77.47 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 77.47 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 77.47 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 77.47 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2e98b06f-4584-43ad-94d5-c0429ae3f53b")
-		)
-		(instances
-			(project ""
-				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
-					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -4907,7 +4207,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
-		(at 106.68 142.24 180)
+		(at 102.87 147.32 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4915,7 +4215,7 @@
 		(dnp no)
 		(uuid "ba204ab5-7c4f-492f-8835-f16f8d21ec3b")
 		(property "Reference" "+P1"
-			(at 106.045 147.32 0)
+			(at 102.235 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4923,7 +4223,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 106.045 144.78 0)
+			(at 102.235 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4931,7 +4231,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_4x8mm"
-			(at 106.68 142.24 0)
+			(at 102.87 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4940,7 +4240,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 106.68 142.24 0)
+			(at 102.87 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4949,7 +4249,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 106.68 142.24 0)
+			(at 102.87 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5096,251 +4396,6 @@
 			(project "BMS"
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
 					(reference "#PWR024")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SamacSys_Parts:ERA-1AEB102C")
-		(at 59.69 58.42 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "da243f63-1bb1-4f57-b75c-89a2cf56f406")
-		(property "Reference" "R13"
-			(at 50.8 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "ERA-1AEB102C"
-			(at 50.8 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "ERA1A_(0201)"
-			(at 45.72 -37.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
-			(at 45.72 -137.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
-			(at 59.69 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.26"
-			(at 45.72 -337.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "667-ERA-1AEB102C"
-			(at 45.72 -437.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
-			(at 45.72 -537.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Panasonic"
-			(at 45.72 -637.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "ERA-1AEB102C"
-			(at 45.72 -737.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "2961c51f-3a58-4f50-8c94-2d7b853f1a23")
-		)
-		(pin "2"
-			(uuid "f28fdaf5-6646-48ef-9ad7-c43d986c54ae")
-		)
-		(instances
-			(project "BMS"
-				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
-					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SamacSys_Parts:BSS138")
-		(at 69.85 58.42 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f3ad2da4-7ac1-402c-a909-eeed09f3e2cc")
-		(property "Reference" "Q5"
-			(at 81.28 54.6099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BSS138"
-			(at 81.28 57.1499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SOT95P240X120-3N"
-			(at 81.28 157.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 81.28 257.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Compact industry standard SOT-23 surface mount package.; 0.22 A, 50 V. RDS(ON) = 3.5  @ VGS = 10 V. RDS(ON) = 6.0  @ VGS = 4.5 V; Rugged and Reliable.; High density cell design for extremely low RDS(ON)."
-			(at 69.85 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "1.2"
-			(at 81.28 457.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "512-BSS138"
-			(at 81.28 557.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/BSS138?qs=HK%252BeIG1iaahCeqBvjB4arg%3D%3D"
-			(at 81.28 657.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "onsemi"
-			(at 81.28 757.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "BSS138"
-			(at 81.28 857.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a256137a-e163-466e-9a58-44621ae6b088")
-		)
-		(pin "2"
-			(uuid "b35135d0-b61c-4bb8-aba5-d7bed5251a06")
-		)
-		(pin "3"
-			(uuid "a7e8a061-7e6a-4b26-b83a-4507d20bc55b")
-		)
-		(instances
-			(project ""
-				(path "/419e227f-1037-42a3-a903-ce4762720c8c"
-					(reference "Q5")
 					(unit 1)
 				)
 			)
@@ -5703,7 +4758,7 @@
 	)
 	(sheet
 		(at 60.96 106.68)
-		(size 29.21 11.43)
+		(size 29.21 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -5727,7 +4782,7 @@
 			)
 		)
 		(property "Sheetfile" "mosfet_drive.kicad_sch"
-			(at 60.96 118.6946 0)
+			(at 60.96 123.7746 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5768,6 +4823,26 @@
 		(pin "G_CHG" input
 			(at 60.96 115.57 180)
 			(uuid "e19032ce-39e7-4bea-b5f5-a8cceee8414e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+3.3V" input
+			(at 60.96 120.65 180)
+			(uuid "33c646e1-7e28-4f8d-ae6a-6a0214631282")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "OC_TRIP" input
+			(at 60.96 118.11 180)
+			(uuid "250ef3a5-895d-4c68-ad22-48352666d8bb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5876,7 +4951,7 @@
 		)
 	)
 	(sheet
-		(at 64.77 135.89)
+		(at 60.96 140.97)
 		(size 22.86 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5892,7 +4967,7 @@
 		)
 		(uuid "c5e7af28-fe85-4925-b131-d5c3aa06bdd9")
 		(property "Sheetname" "High Side Current Sensing"
-			(at 64.77 135.1784 0)
+			(at 60.96 140.2584 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5901,7 +4976,7 @@
 			)
 		)
 		(property "Sheetfile" "current_sensing.kicad_sch"
-			(at 64.77 146.6346 0)
+			(at 60.96 151.7146 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5910,7 +4985,7 @@
 			)
 		)
 		(pin "+3.3V" input
-			(at 64.77 139.7 180)
+			(at 60.96 144.78 180)
 			(uuid "22e212c4-6166-4016-b1b4-53ca8064905c")
 			(effects
 				(font
@@ -5920,7 +4995,7 @@
 			)
 		)
 		(pin "I_in" input
-			(at 64.77 142.24 180)
+			(at 60.96 147.32 180)
 			(uuid "d2156d04-1145-45ec-b792-3703919f9df6")
 			(effects
 				(font
@@ -5930,7 +5005,7 @@
 			)
 		)
 		(pin "U_Shunt" output
-			(at 87.63 139.7 0)
+			(at 83.82 144.78 0)
 			(uuid "f41747f3-63e1-4d58-8b6b-c5ed202d20f0")
 			(effects
 				(font
@@ -5940,7 +5015,7 @@
 			)
 		)
 		(pin "I_out" output
-			(at 87.63 142.24 0)
+			(at 83.82 147.32 0)
 			(uuid "94fd01ff-eab1-4e53-86da-5dc6d7de30b0")
 			(effects
 				(font
