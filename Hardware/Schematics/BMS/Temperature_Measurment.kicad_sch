@@ -5,7 +5,7 @@
 	(uuid "c124455e-47fb-4966-81b4-083d2ce7a68e")
 	(paper "A4")
 	(lib_symbols
-		(symbol "SamacSys_Parts:CL10B103KB8NFNC"
+		(symbol "SamacSys_Parts:C0603C103K1RACTU"
 			(pin_names
 				(hide yes)
 			)
@@ -21,7 +21,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "CL10B103KB8NFNC"
+			(property "Value" "C0603C103K1RACTU"
 				(at 8.89 3.81 0)
 				(effects
 					(font
@@ -30,7 +30,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "CAPC1608X90N"
+			(property "Footprint" "C0603"
 				(at 8.89 -96.19 0)
 				(effects
 					(font
@@ -40,7 +40,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-DGA10/2408558.pdf"
+			(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
 				(at 8.89 -196.19 0)
 				(effects
 					(font
@@ -50,7 +50,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "CAP CER 10000PF 50V X7R 0603"
+			(property "Description" "SMD Comm X7R, Ceramic, 0.01 uF, 10%, 100 VDC, 250 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 2.5 % , 10 GOhms, 4.8 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
 				(at 0 0 0)
 				(effects
 					(font
@@ -59,7 +59,7 @@
 					(hide yes)
 				)
 			)
-			(property "Height" "0.9"
+			(property "Height" "0.87"
 				(at 8.89 -396.19 0)
 				(effects
 					(font
@@ -69,7 +69,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer_Name" "SAMSUNG"
+			(property "Mouser Part Number" "80-C0603C103K1R"
 				(at 8.89 -496.19 0)
 				(effects
 					(font
@@ -79,7 +79,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer_Part_Number" "CL10B103KB8NFNC"
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C103K1RACTU?qs=cRfsnvmdsa72Sk5Ae%252BpQKQ%3D%3D"
 				(at 8.89 -596.19 0)
 				(effects
 					(font
@@ -89,7 +89,7 @@
 					(hide yes)
 				)
 			)
-			(property "Mouser Part Number" "187-CL10B103KB8NFNC"
+			(property "Manufacturer_Name" "KEMET"
 				(at 8.89 -696.19 0)
 				(effects
 					(font
@@ -99,7 +99,7 @@
 					(hide yes)
 				)
 			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL10B103KB8NFNC?qs=h6Piwd%2FnvzkZ%2Ft0HMdQITA%3D%3D"
+			(property "Manufacturer_Part_Number" "C0603C103K1RACTU"
 				(at 8.89 -796.19 0)
 				(effects
 					(font
@@ -109,27 +109,7 @@
 					(hide yes)
 				)
 			)
-			(property "Arrow Part Number" ""
-				(at 8.89 -896.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Arrow Price/Stock" ""
-				(at 8.89 -996.19 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(symbol "CL10B103KB8NFNC_1_1"
+			(symbol "C0603C103K1RACTU_1_1"
 				(polyline
 					(pts
 						(xy 5.08 0) (xy 5.588 0)
@@ -727,6 +707,128 @@
 		(uuid "e0e01919-e30b-467d-985d-f2050c14a442")
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:C0603C103K1RACTU")
+		(at 193.04 85.09 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07f124ba-ce04-4205-9624-1362021b9702")
+		(property "Reference" "C7"
+			(at 196.85 77.4699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "C0603C103K1RACTU"
+			(at 196.85 80.0099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "C0603"
+			(at 289.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+			(at 389.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "SMD Comm X7R, Ceramic, 0.01 uF, 10%, 100 VDC, 250 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 2.5 % , 10 GOhms, 4.8 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
+			(at 193.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.87"
+			(at 589.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "80-C0603C103K1R"
+			(at 689.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C103K1RACTU?qs=cRfsnvmdsa72Sk5Ae%252BpQKQ%3D%3D"
+			(at 789.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "KEMET"
+			(at 889.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "C0603C103K1RACTU"
+			(at 989.23 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b4eedaa7-dd3e-4edd-9fb6-8a09970af1da")
+		)
+		(pin "2"
+			(uuid "9fa6f346-f6b8-497c-b9bf-d4484aa35b2b")
+		)
+		(instances
+			(project "BMS"
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/9f79b198-b595-496c-8ad7-13247c03a313"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "SamacSys_Parts:ERA-3AEB103V")
 		(at 165.1 49.53 270)
 		(unit 1)
@@ -843,148 +945,6 @@
 			(project ""
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c/9f79b198-b595-496c-8ad7-13247c03a313"
 					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SamacSys_Parts:CL10B103KB8NFNC")
-		(at 130.81 82.55 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3e8959ba-ed6a-409e-807d-7a8e5ab60939")
-		(property "Reference" "C6"
-			(at 134.62 74.9299 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CL10B103KB8NFNC"
-			(at 134.62 77.4699 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "CAPC1608X90N"
-			(at 227 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-DGA10/2408558.pdf"
-			(at 327 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "CAP CER 10000PF 50V X7R 0603"
-			(at 130.81 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.9"
-			(at 527 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "SAMSUNG"
-			(at 627 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CL10B103KB8NFNC"
-			(at 727 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "187-CL10B103KB8NFNC"
-			(at 827 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL10B103KB8NFNC?qs=h6Piwd%2FnvzkZ%2Ft0HMdQITA%3D%3D"
-			(at 927 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 1027 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 1127 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e9cc44bd-909f-4dc7-ba0e-08d53e6deb65")
-		)
-		(pin "2"
-			(uuid "b869f4ca-6c2d-4b5c-998b-3181aab1242e")
-		)
-		(instances
-			(project "BMS"
-				(path "/419e227f-1037-42a3-a903-ce4762720c8c/9f79b198-b595-496c-8ad7-13247c03a313"
-					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -1245,17 +1205,17 @@
 		)
 	)
 	(symbol
-		(lib_id "SamacSys_Parts:CL10B103KB8NFNC")
-		(at 193.04 85.09 90)
+		(lib_id "SamacSys_Parts:C0603C103K1RACTU")
+		(at 130.81 82.55 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d2525f7a-108c-4e6e-968a-44c06e76478f")
-		(property "Reference" "C7"
-			(at 196.85 77.4699 90)
+		(uuid "f7182884-7e51-4919-a15b-02e35d0300e1")
+		(property "Reference" "C6"
+			(at 134.62 74.9299 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1263,8 +1223,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "CL10B103KB8NFNC"
-			(at 196.85 80.0099 90)
+		(property "Value" "C0603C103K1RACTU"
+			(at 134.62 77.4699 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1272,8 +1232,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "CAPC1608X90N"
-			(at 289.23 76.2 0)
+		(property "Footprint" "C0603"
+			(at 227 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1282,8 +1242,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-DGA10/2408558.pdf"
-			(at 389.23 76.2 0)
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_C1002_X7R_SMD.pdf"
+			(at 327 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1292,8 +1252,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 10000PF 50V X7R 0603"
-			(at 193.04 85.09 0)
+		(property "Description" "SMD Comm X7R, Ceramic, 0.01 uF, 10%, 100 VDC, 250 VDC, 125C, -55C, X7R, SMD, MLCC, Temperature Stable, Class II, 2.5 % , 10 GOhms, 4.8 mg, 0603, 1.6mm, 0.8mm, 0.8mm, 0.7mm, 0.35mm, 4000, 78  Weeks, 80"
+			(at 130.81 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1301,18 +1261,8 @@
 				(hide yes)
 			)
 		)
-		(property "Height" "0.9"
-			(at 589.23 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "SAMSUNG"
-			(at 689.23 76.2 0)
+		(property "Height" "0.87"
+			(at 527 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1321,8 +1271,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B103KB8NFNC"
-			(at 789.23 76.2 0)
+		(property "Mouser Part Number" "80-C0603C103K1R"
+			(at 627 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1331,8 +1281,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10B103KB8NFNC"
-			(at 889.23 76.2 0)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/KEMET/C0603C103K1RACTU?qs=cRfsnvmdsa72Sk5Ae%252BpQKQ%3D%3D"
+			(at 727 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1341,8 +1291,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL10B103KB8NFNC?qs=h6Piwd%2FnvzkZ%2Ft0HMdQITA%3D%3D"
-			(at 989.23 76.2 0)
+		(property "Manufacturer_Name" "KEMET"
+			(at 827 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1351,18 +1301,8 @@
 				(hide yes)
 			)
 		)
-		(property "Arrow Part Number" ""
-			(at 1089.23 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 1189.23 76.2 0)
+		(property "Manufacturer_Part_Number" "C0603C103K1RACTU"
+			(at 927 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1372,15 +1312,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "882e89d9-93bd-4af1-8842-95e4fac71f65")
+			(uuid "94f69b32-375b-41db-9bf6-8e58c5f88446")
 		)
 		(pin "2"
-			(uuid "ee6eb57e-1394-495f-873a-578040f5346c")
+			(uuid "0549d282-82a2-47a2-9332-181651cf53ee")
 		)
 		(instances
-			(project "BMS"
+			(project ""
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c/9f79b198-b595-496c-8ad7-13247c03a313"
-					(reference "C7")
+					(reference "C6")
 					(unit 1)
 				)
 			)

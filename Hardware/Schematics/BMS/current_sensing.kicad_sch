@@ -352,7 +352,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SamacSys_Parts:ERA-1AEB102C"
+		(symbol "SamacSys_Parts:ERA-3AEB102V"
 			(pin_names
 				(hide yes)
 			)
@@ -368,7 +368,7 @@
 					(justify left top)
 				)
 			)
-			(property "Value" "ERA-1AEB102C"
+			(property "Value" "ERA-3AEB102V"
 				(at 13.97 3.81 0)
 				(effects
 					(font
@@ -377,7 +377,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "ERA1A_(0201)"
+			(property "Footprint" "ERA3AEB101V"
 				(at 13.97 -96.19 0)
 				(effects
 					(font
@@ -387,7 +387,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
 				(at 13.97 -196.19 0)
 				(effects
 					(font
@@ -397,7 +397,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
+			(property "Description" "Thin Film Resistors - SMD 0603 1/10W 1Kohms 0.1% 25ppm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -406,7 +406,7 @@
 					(hide yes)
 				)
 			)
-			(property "Height" "0.26"
+			(property "Height" "0.55"
 				(at 13.97 -396.19 0)
 				(effects
 					(font
@@ -416,7 +416,7 @@
 					(hide yes)
 				)
 			)
-			(property "Mouser Part Number" "667-ERA-1AEB102C"
+			(property "Mouser Part Number" "667-ERA-3AEB102V"
 				(at 13.97 -496.19 0)
 				(effects
 					(font
@@ -426,7 +426,7 @@
 					(hide yes)
 				)
 			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB102V?qs=1VWA5LkbEaoqrqE7i0E0xA%3D%3D"
 				(at 13.97 -596.19 0)
 				(effects
 					(font
@@ -446,7 +446,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer_Part_Number" "ERA-1AEB102C"
+			(property "Manufacturer_Part_Number" "ERA-3AEB102V"
 				(at 13.97 -796.19 0)
 				(effects
 					(font
@@ -456,7 +456,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "ERA-1AEB102C_1_1"
+			(symbol "ERA-3AEB102V_1_1"
 				(rectangle
 					(start 5.08 1.27)
 					(end 12.7 -1.27)
@@ -3378,128 +3378,6 @@
 		)
 	)
 	(symbol
-		(lib_id "SamacSys_Parts:ERA-1AEB102C")
-		(at 144.78 71.12 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "336861c0-3ecf-4ba6-84d1-16f655c0236a")
-		(property "Reference" "R9"
-			(at 147.32 60.9599 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "ERA-1AEB102C"
-			(at 147.32 63.4999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "ERA1A_(0201)"
-			(at 240.97 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "http://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
-			(at 340.97 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Thin Film Resistors - SMD 0201 1Kohm 0.1% 25ppm"
-			(at 144.78 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "0.26"
-			(at 540.97 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "667-ERA-1AEB102C"
-			(at 640.97 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-1AEB102C?qs=6%252Bc%252B2ke79U6BeTXQY2Cvbw%3D%3D"
-			(at 740.97 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Panasonic"
-			(at 840.97 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "ERA-1AEB102C"
-			(at 940.97 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d67da698-98c0-4cf1-be03-d2faeaad54c4")
-		)
-		(pin "2"
-			(uuid "e440689e-631b-441f-a638-469046f3a7d4")
-		)
-		(instances
-			(project ""
-				(path "/419e227f-1037-42a3-a903-ce4762720c8c/c5e7af28-fe85-4925-b131-d5c3aa06bdd9"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "SamacSys_Parts:INA2181A2QDGSRQ1")
 		(at 199.39 57.15 0)
 		(unit 1)
@@ -3638,6 +3516,127 @@
 			(project ""
 				(path "/419e227f-1037-42a3-a903-ce4762720c8c/c5e7af28-fe85-4925-b131-d5c3aa06bdd9"
 					(reference "IC5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:ERA-3AEB102V")
+		(at 144.78 71.12 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "402effdd-4d04-4f7c-a606-244b0251b233")
+		(property "Reference" "R9"
+			(at 147.32 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "ERA-3AEB102V"
+			(at 141.224 54.356 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ERA3AEB101V"
+			(at 240.97 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C307.pdf"
+			(at 340.97 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Thin Film Resistors - SMD 0603 1/10W 1Kohms 0.1% 25ppm"
+			(at 144.78 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "0.55"
+			(at 540.97 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "667-ERA-3AEB102V"
+			(at 640.97 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Panasonic/ERA-3AEB102V?qs=1VWA5LkbEaoqrqE7i0E0xA%3D%3D"
+			(at 740.97 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 840.97 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "ERA-3AEB102V"
+			(at 940.97 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b7fd866b-141e-4b55-8fa6-886a0573825c")
+		)
+		(pin "1"
+			(uuid "14735e5a-a38a-4f79-ad89-18bcb1a8f245")
+		)
+		(instances
+			(project ""
+				(path "/419e227f-1037-42a3-a903-ce4762720c8c/c5e7af28-fe85-4925-b131-d5c3aa06bdd9"
+					(reference "R9")
 					(unit 1)
 				)
 			)
