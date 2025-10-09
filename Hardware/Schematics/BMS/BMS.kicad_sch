@@ -2184,10 +2184,6 @@
 		(uuid "10b72653-3620-45f1-a2b0-b1568e66b0db")
 	)
 	(no_connect
-		(at 238.76 71.12)
-		(uuid "11b605e4-6ac5-466e-abcc-8713bbe21af2")
-	)
-	(no_connect
 		(at 238.76 66.04)
 		(uuid "1249c665-df80-4bb6-b22d-0bc65bc081f0")
 	)
@@ -2268,10 +2264,6 @@
 		(uuid "772fa7f9-b616-4cd0-aa1c-90470fc0a3e1")
 	)
 	(no_connect
-		(at 261.62 68.58)
-		(uuid "7b3d23f7-33a0-4400-8b15-6e1ae9cb8194")
-	)
-	(no_connect
 		(at 172.72 33.02)
 		(uuid "7b477f47-ec2c-401a-b29d-4e968f9b3a8b")
 	)
@@ -2280,8 +2272,16 @@
 		(uuid "7c81056f-f2da-4a4f-90e6-e0c9e11e0e31")
 	)
 	(no_connect
+		(at 195.58 60.96)
+		(uuid "7f4ee0fa-acf5-442c-9199-bb7cb891d239")
+	)
+	(no_connect
 		(at 261.62 58.42)
 		(uuid "85045528-d0e4-4e84-a6c8-1302a40fa2a7")
+	)
+	(no_connect
+		(at 238.76 53.34)
+		(uuid "889e5ff8-e93f-46ae-990d-c2cc4d98d8c3")
 	)
 	(no_connect
 		(at 195.58 55.88)
@@ -2290,10 +2290,6 @@
 	(no_connect
 		(at 238.76 33.02)
 		(uuid "8ee47899-85e9-4ad0-9719-35aaab9ac253")
-	)
-	(no_connect
-		(at 172.72 71.12)
-		(uuid "98d60921-b4e5-4dd1-bd89-95d14c6825a2")
 	)
 	(no_connect
 		(at 261.62 48.26)
@@ -2324,12 +2320,12 @@
 		(uuid "b07d5420-a2f3-4ffa-8449-43b45214ca34")
 	)
 	(no_connect
-		(at 238.76 53.34)
-		(uuid "b44dafc8-61d6-4195-a522-d952b2d1b047")
+		(at 238.76 73.66)
+		(uuid "b51e894a-4011-4224-9f7c-5261f76918e8")
 	)
 	(no_connect
-		(at 261.62 33.02)
-		(uuid "bd04834e-bacc-45ae-8971-b862e86d62a4")
+		(at 238.76 71.12)
+		(uuid "bcfd20e1-22d4-44f6-a381-175366403ac7")
 	)
 	(no_connect
 		(at 238.76 48.26)
@@ -2344,10 +2340,6 @@
 		(uuid "d0e1541c-f6c4-4411-a466-1aede71f9686")
 	)
 	(no_connect
-		(at 261.62 63.5)
-		(uuid "d1003a8a-8d9b-4b98-b94b-85e4f4731831")
-	)
-	(no_connect
 		(at 172.72 60.96)
 		(uuid "d1adedf3-ee10-41f9-a428-19cf8a7584b4")
 	)
@@ -2356,16 +2348,20 @@
 		(uuid "d25eda9c-913c-4f57-8431-f4129c7462ef")
 	)
 	(no_connect
-		(at 238.76 73.66)
-		(uuid "d386917c-b4c8-4124-bec6-c4f99fe2f383")
-	)
-	(no_connect
 		(at 172.72 38.1)
 		(uuid "d4f706e3-f375-4d91-8310-d4ff578ad2e0")
 	)
 	(no_connect
+		(at 195.58 68.58)
+		(uuid "d769d3f6-195e-46ce-b81e-56ecd0658a70")
+	)
+	(no_connect
 		(at 172.72 35.56)
 		(uuid "dcb3e873-bf0d-45b4-8d5d-a2c19243ffba")
+	)
+	(no_connect
+		(at 195.58 66.04)
+		(uuid "e34d9f96-997c-4a4b-b574-6dad75f5b635")
 	)
 	(no_connect
 		(at 261.62 73.66)
@@ -2423,7 +2419,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 50.8) (xy 261.62 50.8)
+			(xy 262.89 50.8) (xy 261.62 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2523,6 +2519,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 63.5) (xy 264.16 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "244b1fb3-ce0e-4008-bc3f-ef8884b244e6")
+	)
+	(wire
+		(pts
 			(xy 53.34 110.49) (xy 60.96 110.49)
 		)
 		(stroke
@@ -2613,6 +2619,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 33.02) (xy 264.16 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c4df9a9-ca39-4c60-9a65-776286a4eef4")
+	)
+	(wire
+		(pts
 			(xy 212.09 138.43) (xy 224.79 138.43)
 		)
 		(stroke
@@ -2643,13 +2659,13 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 66.04) (xy 200.66 66.04)
+			(xy 166.37 71.12) (xy 172.72 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "677beab8-ae51-426e-8f3d-8bc6ad81bf31")
+		(uuid "654fa87e-9063-4067-a2b3-01ffe324a4ce")
 	)
 	(wire
 		(pts
@@ -2703,16 +2719,6 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 68.58) (xy 200.66 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a889904-e865-44eb-b2a7-1e0d8316f831")
-	)
-	(wire
-		(pts
 			(xy 167.64 58.42) (xy 172.72 58.42)
 		)
 		(stroke
@@ -2733,7 +2739,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 66.04) (xy 261.62 66.04)
+			(xy 262.89 66.04) (xy 261.62 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2753,13 +2759,13 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 60.96) (xy 200.66 60.96)
+			(xy 233.68 55.88) (xy 238.76 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9fc2508e-4e2d-4d7b-a2d0-d41bbbdea3a7")
+		(uuid "9a0d659e-91fd-4ef4-a236-122a424e2104")
 	)
 	(wire
 		(pts
@@ -2833,6 +2839,16 @@
 	)
 	(wire
 		(pts
+			(xy 261.62 68.58) (xy 264.16 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6f38008-2bf4-4542-86fb-36dfa27189a3")
+	)
+	(wire
+		(pts
 			(xy 224.79 138.43) (xy 224.79 123.19)
 		)
 		(stroke
@@ -2860,16 +2876,6 @@
 			(type default)
 		)
 		(uuid "be53c751-e780-4bea-a871-7e028c5dc563")
-	)
-	(wire
-		(pts
-			(xy 233.68 55.88) (xy 238.76 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c191f27c-7d3e-4fdf-9f72-f2b0cc3addf7")
 	)
 	(wire
 		(pts
@@ -2981,18 +2987,38 @@
 			)
 		)
 	)
-	(global_label "U_Shunt_50x"
+	(global_label "T2"
 		(shape input)
-		(at 200.66 60.96 0)
+		(at 264.16 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "23726677-8200-45bd-b998-f2c55af4cd6b")
+		(uuid "290e4a7b-d540-47f6-a06a-e303d05513e1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 60.96 0)
+			(at 264.16 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "G_DSG"
+		(shape input)
+		(at 233.68 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "389f3192-d34a-41b1-ae90-564fb57093a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.68 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3065,26 +3091,6 @@
 			)
 		)
 	)
-	(global_label "T1"
-		(shape input)
-		(at 200.66 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "694a631e-97b6-4ac3-bcb2-f9aa480735fe")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "BIT_1"
 		(shape output)
 		(at 173.99 110.49 180)
@@ -3097,26 +3103,6 @@
 		(uuid "7b1c8f59-ac4a-4f86-960a-822185ecb5c1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 173.99 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "T2"
-		(shape input)
-		(at 200.66 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8a97b5d8-216f-4aeb-b99a-dfa311a51c86")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3229,6 +3215,26 @@
 			)
 		)
 	)
+	(global_label "U_Shunt_50x"
+		(shape input)
+		(at 264.16 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a32221e1-467b-4d4c-8ed2-6effecca961b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.16 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "G_CHG"
 		(shape input)
 		(at 45.72 115.57 180)
@@ -3289,26 +3295,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "INH"
-		(shape input)
-		(at 233.68 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b575cfda-6b6b-429d-8fd4-2811cf9a4ad6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.68 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 				(hide yes)
 			)
 		)
@@ -3393,18 +3379,18 @@
 			)
 		)
 	)
-	(global_label "G_DSG"
+	(global_label "T1"
 		(shape input)
-		(at 167.64 55.88 180)
+		(at 264.16 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "d7f36e76-3563-4f91-a1dc-97aacf11ebac")
+		(uuid "df7f69d7-b1fe-4037-98b8-8facf5775d12")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 167.64 55.88 0)
+			(at 264.16 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3473,6 +3459,27 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "INH"
+		(shape input)
+		(at 166.37 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f79c4d9a-e140-4468-8c2f-e2bec7474bdd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.37 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -3775,7 +3782,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 265.43 66.04 90)
+		(at 262.89 66.04 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3784,7 +3791,7 @@
 		(fields_autoplaced yes)
 		(uuid "377ecfd2-cacb-4624-a0d5-a718e53b1385")
 		(property "Reference" "#PWR027"
-			(at 271.78 66.04 0)
+			(at 269.24 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3793,7 +3800,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 269.24 66.0399 90)
+			(at 266.7 66.0399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3802,7 +3809,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 66.04 0)
+			(at 262.89 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3811,7 +3818,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 66.04 0)
+			(at 262.89 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3820,7 +3827,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 265.43 66.04 0)
+			(at 262.89 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4729,7 +4736,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 265.43 50.8 90)
+		(at 262.89 50.8 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4738,7 +4745,7 @@
 		(fields_autoplaced yes)
 		(uuid "f4d373ab-a4ba-4462-80f1-0007fe57a2c7")
 		(property "Reference" "#PWR025"
-			(at 271.78 50.8 0)
+			(at 269.24 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4747,7 +4754,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 269.24 50.7999 90)
+			(at 266.7 50.7999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4756,7 +4763,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 50.8 0)
+			(at 262.89 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4765,7 +4772,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 50.8 0)
+			(at 262.89 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4774,7 +4781,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 265.43 50.8 0)
+			(at 262.89 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
