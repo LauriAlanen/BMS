@@ -1318,6 +1318,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Absolute Maximum here is 3.6V which means 4V cell voltage! \nIf it goes above that STM32 ADC will go kaput. "
+		(exclude_from_sim no)
+		(at 196.596 69.596 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6dd849b6-8fd1-4a9a-b9d8-ad463c708912")
+	)
 	(junction
 		(at 158.75 80.01)
 		(diameter 0)
