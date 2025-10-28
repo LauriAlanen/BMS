@@ -1,0 +1,8 @@
+Checks: >
+  clang-analyzer-*,
+  bugprone-*,
+  portability-*,
+  readability-*
+  -readability-magic-numbers
+
+WarningsAsErrors: 'clang-analyzer-*,bugprone-*'

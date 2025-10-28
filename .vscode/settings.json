@@ -1,0 +1,28 @@
+{
+  "cmake.sourceDirectory": "/workspaces/bms/Software",
+  "cmake.configureSettings": {
+    "CMAKE_TOOLCHAIN_FILE": "/workspaces/Software/cmake/gcc-arm-none-eabi.cmake"
+  },
+  "clangd.arguments": [
+    "-background-index",
+    "-compile-commands-dir=Software/build/Debug"
+  ],
+  "editor.formatOnSave": true,
+  "[c]": {
+    "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+  },
+  "files.associations": {
+    "*.h": "c"
+  },
+  "workbench.colorCustomizations": {
+    "[Bearded Theme Black & Gold Soft]": {}
+  },
+  "python.testing.pytestArgs": [
+    "Software/Tests",
+    "--device=/dev/ttyACM0",
+    "--junitxml=report.xml"
+  ],
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestEnabled": true,
+  "python.testing.autoTestDiscoverOnSaveEnabled": true
+}

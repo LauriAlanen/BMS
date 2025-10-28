@@ -1,0 +1,118 @@
+# .gitlab-ci.yml (for Shell Executor)
+
+stages:
+  - mirror
+  - build
+  - lint
+  - flash
+  - hil-test
+
+mirror_to_bitbucket:
+  stage: mirror
+  tags:
+    - hil
+
+  before_script:
+    - eval $(ssh-agent -s)
+
+    - |
+        (
+        echo "-----BEGIN OPENSSH PRIVATE KEY-----"
+        echo "$SSH_PRIVATE_KEY" | base64 -d
+        echo "-----END OPENSSH PRIVATE KEY-----"
+        ) | ssh-add -
+
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan bitbucket.org >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+
+  script:
+    - export BITBUCKET_URL="git@bitbucket.org:manhattan-project-revisited/bms-backup.git"
+    - |
+      if git remote get-url bitbucket >/dev/null 2>&1; then
+        echo "bitbucket remote already exists — setting URL to ${BITBUCKET_URL}"
+        git remote set-url bitbucket "$BITBUCKET_URL"
+      else
+        echo "adding bitbucket remote -> ${BITBUCKET_URL}"
+        git remote add bitbucket "$BITBUCKET_URL"
+      fi
+    - git fetch origin '+refs/heads/*:refs/heads/*'
+    - git push --force bitbucket --all
+    - git push --force bitbucket --tags
+
+build_firmware:
+  stage: build
+  script:
+    - echo "Building firmware..."
+
+    - |
+      cmake -DCMAKE_BUILD_TYPE=Debug \
+            -DCMAKE_EXPORT_COMPILE_COMMANDS=ON \
+            -DCMAKE_TOOLCHAIN_FILE=$CI_PROJECT_DIR/Software/cmake/gcc-arm-none-eabi.cmake \
+            -S $CI_PROJECT_DIR/Software \
+            -B $CI_PROJECT_DIR/Software/build/Debug \
+            -G Ninja
+
+    - cmake --build $CI_PROJECT_DIR/Software/build/Debug
+    - echo "Verifying compile_commands.json was created..."
+    - ls -l $CI_PROJECT_DIR/Software/build/Debug/compile_commands.json
+
+  artifacts:
+    paths:
+      - Software/build/Debug
+    expire_in: 1 hour
+
+clang_tidy_analysis:
+  stage: lint
+  needs:
+    - job: build_firmware
+      artifacts: true
+  script:
+    - echo "Running clang-tidy analysis..."
+    - >
+      clang-tidy
+      -p $CI_PROJECT_DIR/Software/build/Debug
+      $(find $CI_PROJECT_DIR/Software/Core -name "*.c" | grep -v -f .clang-tidy.ignore)
+      
+    - echo "Analysis complete."
+  allow_failure: true
+
+flash_to_nucleo:
+  stage: flash
+
+  needs:
+    - build_firmware
+
+  script:
+    - echo "Checking for USB devices..."
+    - lsusb
+    - echo "Flashing device..."
+
+    - |
+      openocd -f /usr/share/openocd/scripts/interface/stlink.cfg \
+              -f /usr/share/openocd/scripts/target/stm32l1x_dual_bank.cfg \
+              -c "init; reset halt; flash write_image erase Software/build/Debug/bms.bin 0x8000000; reset; exit"
+  tags:
+    - hil
+
+run_hil_tests:
+  stage: hil-test
+  tags:
+    - hil
+  needs:
+    - flash_to_nucleo
+  script:
+    - python3 -m venv venv
+    - source venv/bin/activate
+    - pip install -r $CI_PROJECT_DIR/requirements.txt
+    
+    - echo "Waiting for device to boot..."
+    - sleep 3
+    
+    - echo "Running HIL pytests"
+    - pytest $CI_PROJECT_DIR/Software/Tests/serial_test.py --device /dev/ttyACM0 --junitxml=report.xml
+  artifacts:
+    when: always
+    reports:
+      junit: report.xml

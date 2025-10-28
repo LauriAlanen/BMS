@@ -1,0 +1,38 @@
+{
+  "name": "Manhattan Project",
+  "build": {
+    "dockerfile": "Dockerfile",
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/ruby:1": {
+      "version": "latest"
+    },
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cmake-tools",
+        "llvm-vs-code-extensions.vscode-clangd",
+        "beardedbear.beardedtheme",
+        "ms-python.python"
+      ]
+    }
+  },
+  "runArgs": [
+    "--privileged"
+  ],
+  "mounts": [
+    {
+      "source": "${localEnv:HOME}${localEnv:USERPROFILE}/.ssh",
+      "target": "/home/vscode/.ssh",
+      "type": "bind"
+    },
+    {
+      "source": "${localEnv:HOME}${localEnv:USERPROFILE}/.gitconfig",
+      "target": "/home/vscode/.gitconfig",
+      "type": "bind"
+    }
+  ],
+  "postCreateCommand": "pip3 install -r requirements.txt && bundle install && sudo chown -R vscode:vscode /home/vscode/.ssh && sudo chmod 700 /home/vscode/.ssh && sudo chmod 600 /home/vscode/.ssh/id_* && sudo chmod 644 /home/vscode/.ssh/*.pub"
+}

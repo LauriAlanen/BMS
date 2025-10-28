@@ -1,0 +1,11 @@
+{
+    "name": "Flash Device",
+    "type": "cppdbg",
+    "request": "launch",
+    "program": "/${workspaceFolder}/Software/build/bms.bin",
+    "cwd": "${workspaceFolder}",
+    "MIMode": "gdb",
+    "stopAtEntry": false,
+    "preLaunchTask": "CMake: build flash",
+    "configurations": []
+}
