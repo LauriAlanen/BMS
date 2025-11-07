@@ -18,6 +18,7 @@ RUN apt update && export DEBIAN_FRONTEND=noninteractive \
     clangd \
     clang-format\
     git-lfs \
-    minicom 
+    minicom \
+    gdb-multiarch
 
 RUN apt autoremove -y && apt clean -y

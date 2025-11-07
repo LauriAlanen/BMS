@@ -1,11 +1,21 @@
 {
-    "name": "Flash Device",
-    "type": "cppdbg",
-    "request": "launch",
-    "program": "/${workspaceFolder}/Software/build/bms.bin",
-    "cwd": "${workspaceFolder}",
-    "MIMode": "gdb",
-    "stopAtEntry": false,
-    "preLaunchTask": "CMake: build flash",
-    "configurations": []
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug (OpenOCD)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/Software/build/Debug/bms.elf",
+            "servertype": "openocd",
+            "configFiles": [
+                "/usr/share/openocd/scripts/interface/stlink.cfg",
+                "/usr/share/openocd/scripts/target/stm32l1x_dual_bank.cfg"
+            ],
+            "device": "STM32L152RE",
+            "runToEntryPoint": "main",
+            "preLaunchTask": "CMake: build",
+            "svdFile": "${workspaceRoot}/STM32L152.svd"
+        }
+    ]
 }

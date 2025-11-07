@@ -15,7 +15,8 @@
         "ms-vscode.cmake-tools",
         "llvm-vs-code-extensions.vscode-clangd",
         "beardedbear.beardedtheme",
-        "ms-python.python"
+        "ms-python.python",
+        "marus25.cortex-debug"
       ]
     }
   },
