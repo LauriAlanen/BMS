@@ -5,7 +5,8 @@
   },
   "clangd.arguments": [
     "-background-index",
-    "-compile-commands-dir=Software/build/Debug"
+    "-compile-commands-dir=Software/build/Debug",
+    "--query-driver=/usr/bin/arm-none-eabi-gcc"
   ],
   "editor.formatOnSave": true,
   "[c]": {

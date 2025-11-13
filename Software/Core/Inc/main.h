@@ -36,6 +36,7 @@ extern "C" {
 #include "stm32l1xx_ll_utils.h"
 #include "stm32l1xx_ll_pwr.h"
 #include "stm32l1xx_ll_dma.h"
+#include "stm32l1xx_ll_tim.h"
 #include "stm32l1xx_ll_usart.h"
 #include "stm32l1xx_ll_gpio.h"
 
@@ -73,6 +74,8 @@ void Error_Handler(void);
 /* Private defines -----------------------------------------------------------*/
 #define LED_BUILTIN_Pin LL_GPIO_PIN_5
 #define LED_BUILTIN_GPIO_Port GPIOA
+#define RS485_DE_Pin LL_GPIO_PIN_7
+#define RS485_DE_GPIO_Port GPIOC
 #ifndef NVIC_PRIORITYGROUP_0
 #define NVIC_PRIORITYGROUP_0         ((uint32_t)0x00000007) /*!< 0 bit  for pre-emption priority,
                                                                  4 bits for subpriority */
