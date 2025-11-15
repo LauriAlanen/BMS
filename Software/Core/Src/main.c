@@ -19,14 +19,18 @@
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
 #include "adc.h"
+#include "bms.h"
 #include "gpio.h"
+#include "stm32l152xe.h"
 #include "stm32l1xx_ll_gpio.h"
+#include "stm32l1xx_ll_utils.h"
 #include "tim.h"
 #include "usart.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "bms.h"
+#include "modbus.h"
 #include <stdio.h>
 
 /* USER CODE END Includes */
@@ -49,7 +53,7 @@
 /* Private variables ---------------------------------------------------------*/
 
 /* USER CODE BEGIN PV */
-
+extern BMS_control_t *pBMS_Control;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -100,24 +104,43 @@ int main(void) {
   /* USER CODE END SysInit */
 
   /* Initialize all configured peripherals */
+  /* USER CODE BEGIN 2 */
   MX_GPIO_Init();
   MX_USART2_UART_Init();
-  MX_USART1_UART_Init();
-  MX_TIM7_Init();
   MX_ADC_Init();
-  /* USER CODE BEGIN 2 */
+  LL_SYSTICK_EnableIT();
+  MODBUS_init();
 
   LL_GPIO_ResetOutputPin(MUX_INH_GPIO_Port, MUX_INH_Pin);
-
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
+  BMS_output_t data = {0};
+  data.bms_id = 1;
+
+  data.current_x100 = 545;
+  data.temperature_x100[0] = 243;
+  data.temperature_x100[0] = 245;
+
   while (1) {
     /* USER CODE END WHILE */
+    data.cell_voltage_mV[0] = BMS_measure_cell_voltage_mV(0);
+    data.cell_voltage_mV[1] = BMS_measure_cell_voltage_mV(1);
+    data.cell_voltage_mV[2] = BMS_measure_cell_voltage_mV(2);
+    data.cell_voltage_mV[3] = BMS_measure_cell_voltage_mV(3);
+    MODBUS_set_values(&data);
+    eMBPoll();
 
-    /* USER CODE BEGIN 3 */
+    if (pBMS_Control->mosfet_control) {
+      LL_GPIO_SetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+    } else {
+      LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+    }
+    LL_mDelay(500);
   }
+
+  /* USER CODE BEGIN 3 */
 }
 /* USER CODE END 3 */
 
@@ -141,25 +164,18 @@ void SystemClock_Config(void) {
   while (LL_RCC_HSI_IsReady() != 1) {
   }
   LL_RCC_HSI_SetCalibTrimming(16);
-  LL_RCC_MSI_Enable();
-
-  /* Wait till MSI is ready */
-  while (LL_RCC_MSI_IsReady() != 1) {
-  }
-  LL_RCC_MSI_SetRange(LL_RCC_MSIRANGE_5);
-  LL_RCC_MSI_SetCalibTrimming(0);
   LL_RCC_SetAHBPrescaler(LL_RCC_SYSCLK_DIV_1);
   LL_RCC_SetAPB1Prescaler(LL_RCC_APB1_DIV_1);
   LL_RCC_SetAPB2Prescaler(LL_RCC_APB2_DIV_1);
-  LL_RCC_SetSysClkSource(LL_RCC_SYS_CLKSOURCE_MSI);
+  LL_RCC_SetSysClkSource(LL_RCC_SYS_CLKSOURCE_HSI);
 
   /* Wait till System clock is ready */
-  while (LL_RCC_GetSysClkSource() != LL_RCC_SYS_CLKSOURCE_STATUS_MSI) {
+  while (LL_RCC_GetSysClkSource() != LL_RCC_SYS_CLKSOURCE_STATUS_HSI) {
   }
 
-  LL_Init1msTick(2097000);
+  LL_Init1msTick(16000000);
 
-  LL_SetSystemCoreClock(2097000);
+  LL_SetSystemCoreClock(16000000);
 }
 
 /* USER CODE BEGIN 4 */
@@ -176,6 +192,8 @@ void Error_Handler(void) {
    */
   __disable_irq();
   while (1) {
+    LL_GPIO_TogglePin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+    LL_mDelay(100);
   }
   /* USER CODE END Error_Handler_Debug */
 }

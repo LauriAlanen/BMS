@@ -50,7 +50,7 @@ void MX_GPIO_Init(void) {
   LL_GPIO_ResetOutputPin(GPIOC, MUX_INH_Pin | RS485_DE_Pin);
 
   /**/
-  LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+  LL_GPIO_ResetOutputPin(GPIOA, LED_BUILTIN_Pin|TIM_DEBUG_Pin);
 
   /**/
   GPIO_InitStruct.Pin = First_Bit_Pin;
@@ -83,6 +83,14 @@ void MX_GPIO_Init(void) {
   GPIO_InitStruct.OutputType = LL_GPIO_OUTPUT_PUSHPULL;
   GPIO_InitStruct.Pull = LL_GPIO_PULL_NO;
   LL_GPIO_Init(LED_BUILTIN_GPIO_Port, &GPIO_InitStruct);
+
+  /**/
+  GPIO_InitStruct.Pin = TIM_DEBUG_Pin;
+  GPIO_InitStruct.Mode = LL_GPIO_MODE_OUTPUT;
+  GPIO_InitStruct.Speed = LL_GPIO_SPEED_FREQ_LOW;
+  GPIO_InitStruct.OutputType = LL_GPIO_OUTPUT_PUSHPULL;
+  GPIO_InitStruct.Pull = LL_GPIO_PULL_NO;
+  LL_GPIO_Init(TIM_DEBUG_GPIO_Port, &GPIO_InitStruct);
 
   /**/
   GPIO_InitStruct.Pin = RS485_DE_Pin;

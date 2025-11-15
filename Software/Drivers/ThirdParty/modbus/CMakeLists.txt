@@ -15,6 +15,7 @@ set(FREEMODBUS_INCLUDE_DIRS
     ${CMAKE_CURRENT_SOURCE_DIR}/port
     ${CMAKE_CURRENT_SOURCE_DIR}/../../CMSIS/Include
     ${CMAKE_CURRENT_SOURCE_DIR}/../../CMSIS/Device/ST/STM32L1xx/Include
+    ${CMAKE_CURRENT_SOURCE_DIR}/../../STM32L1xx_HAL_Driver/Inc
 )
 
 # Use FREEMODBUS_INCLUDE_DIRS in target_include_directories
@@ -55,4 +56,7 @@ set_property(TARGET freemodbus PROPERTY POSITION_INDEPENDENT_CODE ON)
 # Set compiler options
 target_compile_options(freemodbus PRIVATE
     -DSTM32_CMAKE
+    -DSTM32L152xE
 )
+
+target_link_libraries(freemodbus PUBLIC stm32cubemx)
