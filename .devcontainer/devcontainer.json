@@ -28,11 +28,6 @@
       "source": "${localEnv:HOME}${localEnv:USERPROFILE}/.ssh",
       "target": "/home/vscode/.ssh",
       "type": "bind"
-    },
-    {
-      "source": "${localEnv:HOME}${localEnv:USERPROFILE}/.gitconfig",
-      "target": "/home/vscode/.gitconfig",
-      "type": "bind"
     }
   ],
   "postCreateCommand": "pip3 install -r requirements.txt && bundle install && sudo chown -R vscode:vscode /home/vscode/.ssh && sudo chmod 700 /home/vscode/.ssh && sudo chmod 600 /home/vscode/.ssh/id_* && sudo chmod 644 /home/vscode/.ssh/*.pub"
