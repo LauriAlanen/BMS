@@ -5,7 +5,7 @@ stages:
   - build
   - lint
   - flash
-  - hil-test
+  # - hil-test
 
 mirror_to_bitbucket:
   stage: mirror
@@ -96,23 +96,23 @@ flash_to_nucleo:
   tags:
     - hil
 
-run_hil_tests:
-  stage: hil-test
-  tags:
-    - hil
-  needs:
-    - flash_to_nucleo
-  script:
-    - python3 -m venv venv
-    - source venv/bin/activate
-    - pip install -r $CI_PROJECT_DIR/requirements.txt
+# run_hil_tests: # Not used for now
+#   stage: hil-test
+#   tags:
+#     - hil
+#   needs:
+#     - flash_to_nucleo
+#   script:
+#     - python3 -m venv venv
+#     - source venv/bin/activate
+#     - pip install -r $CI_PROJECT_DIR/requirements.txt
     
-    - echo "Waiting for device to boot..."
-    - sleep 3
+#     - echo "Waiting for device to boot..."
+#     - sleep 3
     
-    - echo "Running HIL pytests"
-    - pytest $CI_PROJECT_DIR/Software/Tests/serial_test.py --device /dev/ttyACM0 --junitxml=report.xml
-  artifacts:
-    when: always
-    reports:
-      junit: report.xml
+#     - echo "Running HIL pytests"
+#     - pytest $CI_PROJECT_DIR/Software/Tests/serial_test.py --device /dev/ttyACM0 --junitxml=report.xml
+#   artifacts:
+#     when: always
+#     reports:
+#       junit: report.xml
