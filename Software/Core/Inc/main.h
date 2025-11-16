@@ -80,10 +80,18 @@ void Error_Handler(void);
 #define MUX_INH_GPIO_Port GPIOC
 #define ADC_BAT_Pin LL_GPIO_PIN_1
 #define ADC_BAT_GPIO_Port GPIOA
+#define NTC_IN_1_Pin LL_GPIO_PIN_4
+#define NTC_IN_1_GPIO_Port GPIOA
+#define NTC_IN_2_Pin LL_GPIO_PIN_13
+#define NTC_IN_2_GPIO_Port GPIOB
 #define LED_BUILTIN_Pin LL_GPIO_PIN_5
 #define LED_BUILTIN_GPIO_Port GPIOA
 #define TIM_DEBUG_Pin LL_GPIO_PIN_7
 #define TIM_DEBUG_GPIO_Port GPIOA
+#define LED_BUILTIN_Pin LL_GPIO_PIN_5
+#define LED_BUILTIN_GPIO_Port GPIOA
+#define Current_IN_Pin LL_GPIO_PIN_5
+#define Current_IN_GPIO_Port GPIOC
 #define RS485_DE_Pin LL_GPIO_PIN_7
 #define RS485_DE_GPIO_Port GPIOC
 #ifndef NVIC_PRIORITYGROUP_0
