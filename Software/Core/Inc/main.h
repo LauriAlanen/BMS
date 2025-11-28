@@ -28,17 +28,18 @@ extern "C" {
 
 /* Includes ------------------------------------------------------------------*/
 
-#include "stm32l1xx_ll_rcc.h"
+#include "stm32l1xx_ll_adc.h"
 #include "stm32l1xx_ll_bus.h"
-#include "stm32l1xx_ll_system.h"
-#include "stm32l1xx_ll_exti.h"
 #include "stm32l1xx_ll_cortex.h"
-#include "stm32l1xx_ll_utils.h"
-#include "stm32l1xx_ll_pwr.h"
 #include "stm32l1xx_ll_dma.h"
+#include "stm32l1xx_ll_exti.h"
+#include "stm32l1xx_ll_gpio.h"
+#include "stm32l1xx_ll_pwr.h"
+#include "stm32l1xx_ll_rcc.h"
+#include "stm32l1xx_ll_system.h"
 #include "stm32l1xx_ll_tim.h"
 #include "stm32l1xx_ll_usart.h"
-#include "stm32l1xx_ll_gpio.h"
+#include "stm32l1xx_ll_utils.h"
 
 #if defined(USE_FULL_ASSERT)
 #include "stm32_assert.h"
@@ -46,7 +47,6 @@ extern "C" {
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
 /* USER CODE END Includes */
 
 /* Exported types ------------------------------------------------------------*/
@@ -72,21 +72,34 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define First_Bit_Pin LL_GPIO_PIN_0
+#define MUX_BIT0_GPIO_Port GPIOH
+#define Second_Bit_Pin LL_GPIO_PIN_1
+#define MUX_BIT1_GPIO_Port GPIOH
+#define MUX_INH_Pin LL_GPIO_PIN_2
+#define MUX_INH_GPIO_Port GPIOC
+#define ADC_BAT_Pin LL_GPIO_PIN_1
+#define ADC_BAT_GPIO_Port GPIOA
 #define LED_BUILTIN_Pin LL_GPIO_PIN_5
 #define LED_BUILTIN_GPIO_Port GPIOA
 #define RS485_DE_Pin LL_GPIO_PIN_7
 #define RS485_DE_GPIO_Port GPIOC
 #ifndef NVIC_PRIORITYGROUP_0
-#define NVIC_PRIORITYGROUP_0         ((uint32_t)0x00000007) /*!< 0 bit  for pre-emption priority,
-                                                                 4 bits for subpriority */
-#define NVIC_PRIORITYGROUP_1         ((uint32_t)0x00000006) /*!< 1 bit  for pre-emption priority,
-                                                                 3 bits for subpriority */
-#define NVIC_PRIORITYGROUP_2         ((uint32_t)0x00000005) /*!< 2 bits for pre-emption priority,
-                                                                 2 bits for subpriority */
-#define NVIC_PRIORITYGROUP_3         ((uint32_t)0x00000004) /*!< 3 bits for pre-emption priority,
-                                                                 1 bit  for subpriority */
-#define NVIC_PRIORITYGROUP_4         ((uint32_t)0x00000003) /*!< 4 bits for pre-emption priority,
-                                                                 0 bit  for subpriority */
+#define NVIC_PRIORITYGROUP_0                                                   \
+  ((uint32_t)0x00000007) /*!< 0 bit  for pre-emption priority,                 \
+                              4 bits for subpriority */
+#define NVIC_PRIORITYGROUP_1                                                   \
+  ((uint32_t)0x00000006) /*!< 1 bit  for pre-emption priority,                 \
+                              3 bits for subpriority */
+#define NVIC_PRIORITYGROUP_2                                                   \
+  ((uint32_t)0x00000005) /*!< 2 bits for pre-emption priority,                 \
+                              2 bits for subpriority */
+#define NVIC_PRIORITYGROUP_3                                                   \
+  ((uint32_t)0x00000004) /*!< 3 bits for pre-emption priority,                 \
+                              1 bit  for subpriority */
+#define NVIC_PRIORITYGROUP_4                                                   \
+  ((uint32_t)0x00000003) /*!< 4 bits for pre-emption priority,                 \
+                              0 bit  for subpriority */
 #endif
 
 /* USER CODE BEGIN Private defines */
