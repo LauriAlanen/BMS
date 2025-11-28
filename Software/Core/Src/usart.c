@@ -99,12 +99,6 @@ void MX_USART1_UART_Init(void)
   LL_USART_Enable(USART1);
   /* USER CODE BEGIN USART1_Init 2 */
 
-  LL_USART_EnableDMAReq_RX(USART1);
-  LL_USART_EnableDMAReq_TX(USART1);
-
-  LL_USART_EnableIT_IDLE(USART1);
-
-  LL_DMA_EnableChannel(DMA1, LL_DMA_CHANNEL_5);
   /* USER CODE END USART1_Init 2 */
 
 }

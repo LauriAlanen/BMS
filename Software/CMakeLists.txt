@@ -47,6 +47,7 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     ${CMAKE_SOURCE_DIR}/Core/Src/bms.c
     ${CMAKE_SOURCE_DIR}/Core/Src/modbus.c
+    ${CMAKE_SOURCE_DIR}/Core/Src/utils.c
     ${FREEMODBUS_APP_SOURCES}
 )
 

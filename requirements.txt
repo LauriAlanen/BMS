@@ -1,2 +1,5 @@
 pytest
 pyserial
+pymodbus[serial]
+Flask
+influxdb-client
