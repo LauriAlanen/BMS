@@ -1,12 +1,8 @@
-FROM python:3.9-slim
+FROM python:3.10-slim
 
 WORKDIR /app
 
-# Install dependencies
-RUN pip install -r ../../requirements.txt
+RUN pip install pymodbus[serial] pyserial influxdb-client
 
-# Copy your script
 COPY modbus.py .
-
-# Run the script
-CMD ["python", "-u", "modbus.py"]
+COPY modbus_mock_client.py .

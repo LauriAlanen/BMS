@@ -16,8 +16,8 @@ typedef struct {
 typedef struct __attribute__((packed)) {
   USHORT bms_id;
   USHORT cell_voltage_mV[BMS_MAX_CELLS];
-  USHORT current_x100;
-  USHORT temperature_x100[BMS_MAX_TEMP_SENSORS];
+  USHORT current_mA;
+  USHORT temperature_x100_c[BMS_MAX_TEMP_SENSORS];
 } BMS_output_t;
 
 typedef struct __attribute__((packed)) {

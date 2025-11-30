@@ -73,7 +73,7 @@ eMBErrorCode eMBRegHoldingCB(UCHAR *pucRegBuffer, USHORT usAddress,
       }
       break;
 
-    // Master is WRITING (Function Code 06 or 16)
+    // Master is WRITING (Function Code 06, 16)
     case MB_REG_WRITE:
       while (usNRegs > 0) {
         usRegHoldingBuf[iRegIndex] = *pucRegBuffer++ << 8;

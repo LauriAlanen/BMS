@@ -26,8 +26,18 @@ services:
   bms_poller:
     build: .
     restart: always
+    command: ["python", "-u", "modbus.py"]
     devices:
       - "/dev/ttyUSB0:/dev/ttyUSB0"
+    depends_on:
+      - influxdb
+    environment:
+      - INFLUX_URL=http://influxdb:8086
+
+  modbus_mock:
+    build: .
+    restart: always
+    command: ["python", "-u", "modbus_mock_client.py"]
     depends_on:
       - influxdb
     environment:

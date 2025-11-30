@@ -118,18 +118,17 @@ int main(void) {
   /* USER CODE BEGIN WHILE */
   BMS_output_t data = {0};
   data.bms_id = 1;
-
-  data.current_x100 = 545;
-  data.temperature_x100[0] = 243;
-  data.temperature_x100[0] = 245;
+  data.current_mA = 545;
+  data.temperature_x100_c[0] = 243;
+  data.temperature_x100_c[1] = 245;
 
   while (1) {
-    /* USER CODE END WHILE */
     data.cell_voltage_mV[0] = BMS_measure_cell_voltage_mV(0);
     data.cell_voltage_mV[1] = BMS_measure_cell_voltage_mV(1);
     data.cell_voltage_mV[2] = BMS_measure_cell_voltage_mV(2);
     data.cell_voltage_mV[3] = BMS_measure_cell_voltage_mV(3);
     MODBUS_set_values(&data);
+
     eMBPoll();
 
     if (pBMS_Control->mosfet_control) {
@@ -137,7 +136,9 @@ int main(void) {
     } else {
       LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
     }
+
     LL_mDelay(500);
+    /* USER CODE END WHILE */
   }
 
   /* USER CODE BEGIN 3 */

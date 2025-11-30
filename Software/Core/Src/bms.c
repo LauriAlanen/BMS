@@ -18,7 +18,6 @@ USHORT BMS_measure_cell_voltage_mV(uint8_t cell) {
     }
   }
 
-  LL_mDelay(1);
   LL_ADC_ClearFlag_OVR(ADC1);
   LL_ADC_ClearFlag_EOCS(ADC1);
 

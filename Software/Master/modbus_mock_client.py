@@ -7,7 +7,7 @@ from influxdb_client.client.write_api import SYNCHRONOUS
 
 # --- CONFIGURATION ---
 PORT = '/dev/ttyUSB0' 
-SLAVE_IDS = [1, 2, 3] # Simulating 3 distinct batteries
+SLAVE_IDS = [2, 3, 4] # Simulating 3 distinct batteries
 BAUDRATE = 9600
 
 # Struct constants
@@ -15,7 +15,7 @@ BMS_MAX_CELLS = 4
 BMS_MAX_TEMP_SENSORS = 2
 TOTAL_REGISTERS = 1 + BMS_MAX_CELLS + 1 + BMS_MAX_TEMP_SENSORS # 8 regs
 
-INFLUX_URL = "http://gitlab.local:8086"
+INFLUX_URL = "http://influxdb:8086"
 INFLUX_TOKEN = "manhattan-project"
 INFLUX_ORG = "project-manhattan"
 INFLUX_BUCKET = "bms_data"

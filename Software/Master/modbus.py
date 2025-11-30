@@ -12,7 +12,7 @@ BMS_MAX_CELLS = 4
 BMS_MAX_TEMP_SENSORS = 2
 TOTAL_REGISTERS = 1 + BMS_MAX_CELLS + 1 + BMS_MAX_TEMP_SENSORS # Match the struct at bms.h
 
-INFLUX_URL = "http://gitlab.local:8086"
+INFLUX_URL = "http://influxdb:8086"
 INFLUX_TOKEN = "manhattan-project"
 INFLUX_ORG = "project-manhattan"
 INFLUX_BUCKET = "bms_data"
@@ -28,15 +28,15 @@ def parse_and_create_point(registers, slave_id):
 
     cell_start_idx = 1
     for i in range(BMS_MAX_CELLS):
-        val = registers[cell_start_idx + i] / 1000.0
+        val = registers[cell_start_idx + i] / 1000.0 # Convert from mV to V
         p.field(f"cell_voltage_{i+1}_v", val)
 
     current_idx = cell_start_idx + BMS_MAX_CELLS
-    p.field("current_a", get_signed_number(registers[current_idx]) / 1000.0)
+    p.field("current_a", get_signed_number(registers[current_idx]) / 1000.0) # Convert from mA to A
 
     temp_start_idx = current_idx + 1
     for i in range(BMS_MAX_TEMP_SENSORS):
-        val = get_signed_number(registers[temp_start_idx + i]) / 1000.0
+        val = get_signed_number(registers[temp_start_idx + i]) / 100.0 # Divide by 100 to get float value
         p.field(f"temp_{i+1}_c", val)
 
     return p
