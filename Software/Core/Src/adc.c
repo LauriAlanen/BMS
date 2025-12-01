@@ -19,7 +19,6 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "adc.h"
-#include "stm32l1xx_ll_adc.h"
 
 /* USER CODE BEGIN 0 */
 
@@ -41,14 +40,34 @@ void MX_ADC_Init(void) {
   /* Peripheral clock enable */
   LL_APB2_GRP1_EnableClock(LL_APB2_GRP1_PERIPH_ADC1);
 
-  LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOA);
+  LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOC);
+  LL_AHB1_GRP1_EnableClock(LL_AHB1_GRP1_PERIPH_GPIOB);
   /**ADC GPIO Configuration
   PA1   ------> ADC_IN1
+  PC4   ------> ADC_IN14
+  PC5   ------> ADC_IN15
+  PB13   ------> ADC_IN19
+cubemx changes)
   */
   GPIO_InitStruct.Pin = ADC_BAT_Pin;
   GPIO_InitStruct.Mode = LL_GPIO_MODE_ANALOG;
   GPIO_InitStruct.Pull = LL_GPIO_PULL_NO;
   LL_GPIO_Init(ADC_BAT_GPIO_Port, &GPIO_InitStruct);
+
+  GPIO_InitStruct.Pin = NTC_IN_1_Pin;
+  GPIO_InitStruct.Mode = LL_GPIO_MODE_ANALOG;
+  GPIO_InitStruct.Pull = LL_GPIO_PULL_NO;
+  LL_GPIO_Init(NTC_IN_1_GPIO_Port, &GPIO_InitStruct);
+
+  GPIO_InitStruct.Pin = Current_IN_Pin;
+  GPIO_InitStruct.Mode = LL_GPIO_MODE_ANALOG;
+  GPIO_InitStruct.Pull = LL_GPIO_PULL_NO;
+  LL_GPIO_Init(Current_IN_GPIO_Port, &GPIO_InitStruct);
+
+  GPIO_InitStruct.Pin = NTC_IN_2_Pin;
+  GPIO_InitStruct.Mode = LL_GPIO_MODE_ANALOG;
+  GPIO_InitStruct.Pull = LL_GPIO_PULL_NO;
+  LL_GPIO_Init(NTC_IN_2_GPIO_Port, &GPIO_InitStruct);
 
   /* USER CODE BEGIN ADC_Init 1 */
 
@@ -57,6 +76,8 @@ void MX_ADC_Init(void) {
   /** Configure the global features of the ADC (Clock, Resolution, Data
    * Alignment and number of conversion)
    */
+  /* USER CODE BEGIN ADC_Init 2 */
+
   ADC_CommonInitStruct.CommonClock = LL_ADC_CLOCK_ASYNC_DIV1;
   LL_ADC_CommonInit(__LL_ADC_COMMON_INSTANCE(ADC1), &ADC_CommonInitStruct);
   ADC_InitStruct.Resolution = LL_ADC_RESOLUTION_12B;
@@ -74,17 +95,9 @@ void MX_ADC_Init(void) {
   LL_ADC_REG_SetFlagEndOfConversion(ADC1, LL_ADC_REG_FLAG_EOC_SEQUENCE_CONV);
   LL_ADC_SetChannelsBank(ADC1, LL_ADC_CHANNELS_BANK_A);
 
-  /** Configure Regular Channel
-   */
-  LL_ADC_REG_SetSequencerRanks(ADC1, LL_ADC_REG_RANK_1, LL_ADC_CHANNEL_1);
   LL_ADC_SetChannelSamplingTime(ADC1, LL_ADC_CHANNEL_1,
                                 LL_ADC_SAMPLINGTIME_192CYCLES);
-  /* USER CODE BEGIN ADC_Init 2 */
-
-  if (!LL_ADC_IsEnabled(ADC1)) {
-    LL_ADC_Enable(ADC1);
-    LL_mDelay(1);
-  }
+  LL_ADC_Enable(ADC1);
 
   /* USER CODE END ADC_Init 2 */
 }

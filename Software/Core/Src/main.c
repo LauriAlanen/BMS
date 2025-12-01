@@ -118,17 +118,17 @@ int main(void) {
   /* USER CODE BEGIN WHILE */
   BMS_output_t data = {0};
   data.bms_id = 1;
-  data.current_mA = 545;
-  data.temperature_x100_c[0] = 243;
-  data.temperature_x100_c[1] = 245;
 
   while (1) {
     data.cell_voltage_mV[0] = BMS_measure_cell_voltage_mV(0);
     data.cell_voltage_mV[1] = BMS_measure_cell_voltage_mV(1);
     data.cell_voltage_mV[2] = BMS_measure_cell_voltage_mV(2);
     data.cell_voltage_mV[3] = BMS_measure_cell_voltage_mV(3);
-    MODBUS_set_values(&data);
+    data.current_mA = BMS_read_pack_current_mA();
+    data.temperature_x100_c[0] = BMS_read_cell_temperature_c(0);
+    data.temperature_x100_c[1] = BMS_read_cell_temperature_c(1);
 
+    MODBUS_set_values(&data);
     eMBPoll();
 
     if (pBMS_Control->mosfet_control) {
