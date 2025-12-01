@@ -74,7 +74,8 @@ void SystemClock_Config(void);
 int main(void) {
 
   /* USER CODE BEGIN 1 */
-
+  BMS_handle_t bms;
+  BMS_output_t data = {0};
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -110,13 +111,14 @@ int main(void) {
   MX_ADC_Init();
   LL_SYSTICK_EnableIT();
   MODBUS_init();
+  BMS_init(&bms);
 
   LL_GPIO_ResetOutputPin(MUX_INH_GPIO_Port, MUX_INH_Pin);
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
-  BMS_output_t data = {0};
+
   data.bms_id = 1;
 
   while (1) {
@@ -124,7 +126,8 @@ int main(void) {
     data.cell_voltage_mV[1] = BMS_measure_cell_voltage_mV(1);
     data.cell_voltage_mV[2] = BMS_measure_cell_voltage_mV(2);
     data.cell_voltage_mV[3] = BMS_measure_cell_voltage_mV(3);
-    data.current_mA = BMS_read_pack_current_mA();
+    data.current_mA = BMS_read_pack_current_mA(&bms);
+    data.soc = BMS_get_soc(&bms);
     data.temperature_x100_c[0] = BMS_read_cell_temperature_c(0);
     data.temperature_x100_c[1] = BMS_read_cell_temperature_c(1);
 
@@ -137,7 +140,6 @@ int main(void) {
       LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
     }
 
-    LL_mDelay(500);
     /* USER CODE END WHILE */
   }
 

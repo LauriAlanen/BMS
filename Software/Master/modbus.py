@@ -39,6 +39,10 @@ def parse_and_create_point(registers, slave_id):
         val = get_signed_number(registers[temp_start_idx + i]) / 100.0 # Divide by 100 to get float value
         p.field(f"temp_{i+1}_c", val)
 
+    soc_start_idx = temp_start_idx + BMS_MAX_TEMP_SENSORS
+    val = registers[soc_start_idx] / 100
+    p.field("soc_percentage", val)
+    
     return p
 
 def main():
