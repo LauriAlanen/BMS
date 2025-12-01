@@ -72,9 +72,9 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
-#define First_Bit_Pin LL_GPIO_PIN_0
+#define MUX_BIT0_Pin LL_GPIO_PIN_0
 #define MUX_BIT0_GPIO_Port GPIOH
-#define Second_Bit_Pin LL_GPIO_PIN_1
+#define MUX_BIT1_Pin LL_GPIO_PIN_1
 #define MUX_BIT1_GPIO_Port GPIOH
 #define MUX_INH_Pin LL_GPIO_PIN_2
 #define MUX_INH_GPIO_Port GPIOC

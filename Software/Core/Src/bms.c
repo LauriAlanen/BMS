@@ -4,8 +4,8 @@
 #include <stdint.h>
 
 const MuxPin_t MUX_PINS[] = {
-    {MUX_BIT0_GPIO_Port, First_Bit_Pin}, // Bit 0 (LSB)
-    {MUX_BIT1_GPIO_Port, Second_Bit_Pin},
+    {MUX_BIT0_GPIO_Port, MUX_BIT0_Pin}, // Bit 0 (LSB)
+    {MUX_BIT1_GPIO_Port, MUX_BIT1_Pin},
 };
 
 // Private functions
