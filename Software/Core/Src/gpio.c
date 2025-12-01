@@ -99,8 +99,38 @@ void MX_GPIO_Init(void) {
   GPIO_InitStruct.OutputType = LL_GPIO_OUTPUT_PUSHPULL;
   GPIO_InitStruct.Pull = LL_GPIO_PULL_NO;
   LL_GPIO_Init(RS485_DE_GPIO_Port, &GPIO_InitStruct);
+
+  /**/
+  GPIO_InitStruct.Pin = LL_GPIO_PIN_13 | LL_GPIO_PIN_14;
+  GPIO_InitStruct.Mode = LL_GPIO_MODE_OUTPUT;
+  GPIO_InitStruct.Speed = LL_GPIO_SPEED_FREQ_LOW;
+  GPIO_InitStruct.OutputType = LL_GPIO_OUTPUT_PUSHPULL;
+  GPIO_InitStruct.Pull = LL_GPIO_PULL_NO;
+  LL_GPIO_Init(GPIOC, &GPIO_InitStruct);
 }
 
 /* USER CODE BEGIN 2 */
+
+void bms_mode_set_charge(void) {
+  // 1. Turn off Discharge Pin (PC13)
+  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
+
+  // 2. Turn on Charge Pin (PC14)
+  LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_14);
+}
+
+void bms_mode_set_discharge(void) {
+  // 1. Turn off Charge Pin (PC14)
+  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
+
+  // 2. Turn on Discharge Pin (PC13)
+  LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_13);
+}
+
+void bms_mode_set_off(void) {
+  // Turn on both pins
+  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
+  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
+}
 
 /* USER CODE END 2 */
