@@ -8,6 +8,7 @@
 // Generic
 #define BMS_MAX_CELLS 4
 #define BMS_MAX_TEMP_SENSORS 2
+#define SLOW_LOOP_INTERVAL_MS 500
 
 // NTC
 #define BETA 3984.0f
@@ -35,7 +36,12 @@ typedef struct {
 // These are not sent anywhere by default
 typedef struct {
   float remaining_capacity_mAh;
+  int16_t current_mA;
+  uint16_t cell_voltages_mV[BMS_MAX_CELLS];
+  uint16_t cell_temperature_c[BMS_MAX_TEMP_SENSORS];
+
   uint32_t last_time_ms;
+  uint32_t last_slow_loop_ms;
   uint8_t flags;
   uint8_t cell_avg_mV;
 } BMS_handle_t;
@@ -45,7 +51,7 @@ typedef struct {
   USHORT bms_id;
   USHORT cell_voltage_mV[BMS_MAX_CELLS];
   USHORT current_mA;
-  USHORT temperature_x100_c[BMS_MAX_TEMP_SENSORS];
+  USHORT cell_temperature_x100_c[BMS_MAX_TEMP_SENSORS];
   USHORT soc;
 } BMS_output_t;
 
@@ -54,10 +60,13 @@ typedef struct {
   USHORT mosfet_control; // 0=charge, 1=discharge
 } BMS_control_t;
 
-USHORT BMS_get_cell_voltage_mV(uint8_t cell);
-USHORT BMS_get_cell_temperature_c(int channel);
+void BMS_init(BMS_handle_t *handle);
+void BMS_update(BMS_handle_t *handle);
+
+USHORT BMS_get_cell_voltage_mV(BMS_handle_t *handle, uint8_t cell);
+USHORT BMS_get_pack_avg_cell_voltage_mV(BMS_handle_t *handle);
+USHORT BMS_get_cell_temperature_c(BMS_handle_t *handle, int channel);
 USHORT BMS_get_pack_current_mA(BMS_handle_t *handle);
 USHORT BMS_get_soc(BMS_handle_t *handle);
-void BMS_init(BMS_handle_t *handle);
 
 #endif // __BMS_H__

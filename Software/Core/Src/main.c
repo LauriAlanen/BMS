@@ -26,6 +26,7 @@
 #include "stm32l1xx_ll_utils.h"
 #include "tim.h"
 #include "usart.h"
+#include "utils.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -76,6 +77,7 @@ int main(void) {
   /* USER CODE BEGIN 1 */
   BMS_handle_t bms;
   BMS_output_t data = {0};
+  uint32_t last_bms_update = 0;
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -122,24 +124,29 @@ int main(void) {
   data.bms_id = 1;
 
   while (1) {
-    data.cell_voltage_mV[0] = BMS_get_cell_voltage_mV(0);
-    data.cell_voltage_mV[1] = BMS_get_cell_voltage_mV(1);
-    data.cell_voltage_mV[2] = BMS_get_cell_voltage_mV(2);
-    data.cell_voltage_mV[3] = BMS_get_cell_voltage_mV(3);
-    data.current_mA = BMS_get_pack_current_mA(&bms);
-    data.soc = BMS_get_soc(&bms);
-    data.temperature_x100_c[0] = BMS_get_cell_temperature_c(0);
-    data.temperature_x100_c[1] = BMS_get_cell_temperature_c(1);
-
-    MODBUS_set_values(&data);
     eMBPoll();
 
-    if (pBMS_Control->mosfet_control) {
-      LL_GPIO_SetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
-    } else {
-      LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
-    }
+    if ((util_get_sys_time() - last_bms_update) >= 10) {
+      last_bms_update = util_get_sys_time();
 
+      BMS_update(&bms);
+
+      data.current_mA = BMS_get_pack_current_mA(&bms);
+      data.soc = BMS_get_soc(&bms);
+
+      for (int i = 0; i < 4; i++)
+        data.cell_voltage_mV[i] = BMS_get_cell_voltage_mV(&bms, i);
+      for (int i = 0; i < 2; i++)
+        data.cell_temperature_x100_c[i] = BMS_get_cell_temperature_c(&bms, i);
+
+      MODBUS_set_values(&data);
+
+      if (pBMS_Control->mosfet_control) {
+        LL_GPIO_SetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+      } else {
+        LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+      }
+    }
     /* USER CODE END WHILE */
   }
 

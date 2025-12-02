@@ -3,6 +3,7 @@
 #include "utils.h"
 #include <math.h>
 #include <stdint.h>
+#include <string.h>
 
 const MuxPin_t MUX_PINS[] = {
     {MUX_BIT0_GPIO_Port, MUX_BIT0_Pin}, // Bit 0 (LSB)
@@ -10,56 +11,102 @@ const MuxPin_t MUX_PINS[] = {
 };
 
 // Private functions
-float pBMS_calculate_temp(uint16_t result);
-float pBMS_calculate_current(uint16_t result);
-void pBMS_update_coulomb_counter(BMS_handle_t *handle, int16_t current_mA,
-                                 uint32_t current_time_ms);
+static uint16_t pBMS_hw_read_current_adc(void);
+static uint16_t pBMS_hw_read_voltage_adc(uint8_t cell_idx);
+static uint16_t pBMS_hw_read_temp_adc(uint8_t channel);
+static void pBMS_update_coulomb_counter(BMS_handle_t *handle);
+static uint16_t pBMS_calc_voltage_from_adc(uint16_t raw_voltage);
+static float pBMS_calc_current_from_adc(uint16_t raw_current);
+static float pBMS_calc_temp_from_adc(uint16_t raw_temperature);
 
+// Core functions
 void BMS_init(BMS_handle_t *handle) {
+  memset(handle, 0, sizeof(BMS_handle_t));
   handle->last_time_ms = util_get_sys_time();
+  handle->last_slow_loop_ms = util_get_sys_time();
   handle->remaining_capacity_mAh = BATTERY_CAPACITY_MAH / 2.0f;
 }
 
-USHORT BMS_get_cell_voltage_mV(uint8_t cell) {
-  int num_pins = sizeof(MUX_PINS) / sizeof(MuxPin_t);
+// Note that this runs two different loops
+// Fast loop, time critical soc calculation and current sensing
+// Slow loop, voltage and temperature sensing
+void BMS_update(BMS_handle_t *handle) {
+  uint32_t now = util_get_sys_time();
 
-  for (int i = 0; i < num_pins; i++) {
-    if ((cell >> i) & 0x01) {
-      LL_GPIO_SetOutputPin(MUX_PINS[i].port, MUX_PINS[i].pin);
-    } else {
-      LL_GPIO_ResetOutputPin(MUX_PINS[i].port, MUX_PINS[i].pin);
+  uint16_t raw_current = pBMS_hw_read_current_adc();
+  float current = pBMS_calc_current_from_adc(raw_current);
+
+  handle->current_mA = (int16_t)(current * 1000.0f);
+
+  pBMS_update_coulomb_counter(handle);
+
+  if ((now - handle->last_slow_loop_ms) >= SLOW_LOOP_INTERVAL_MS) {
+    handle->last_slow_loop_ms = now;
+
+    for (int i = 0; i < BMS_MAX_CELLS; i++) {
+      uint16_t raw_voltage = pBMS_hw_read_voltage_adc(i);
+      handle->cell_voltages_mV[i] = pBMS_calc_voltage_from_adc(raw_voltage);
     }
+
+    for (int i = 0; i < BMS_MAX_TEMP_SENSORS; i++) {
+      uint16_t raw_temperature = pBMS_hw_read_temp_adc(i);
+      float temperature_c = pBMS_calc_temp_from_adc(raw_temperature);
+      handle->cell_temperature_c[i] = (uint16_t)(temperature_c * 100.0f);
+    }
+  }
+}
+
+// Getters, read from "cache"
+USHORT BMS_get_cell_voltage_mV(BMS_handle_t *handle, uint8_t cell_index) {
+  if (cell_index >= BMS_MAX_CELLS)
+    return 0;
+  return handle->cell_voltages_mV[cell_index];
+}
+
+USHORT BMS_get_pack_current_mA(BMS_handle_t *handle) {
+  return (USHORT)handle->current_mA;
+}
+
+USHORT BMS_get_cell_temperature_c(BMS_handle_t *handle, int channel) {
+  if (channel >= BMS_MAX_TEMP_SENSORS)
+    return 0;
+  return handle->cell_temperature_c[channel];
+}
+
+USHORT BMS_get_soc(BMS_handle_t *handle) {
+  float soc = (handle->remaining_capacity_mAh / BATTERY_CAPACITY_MAH) * 100.0f;
+  return (USHORT)(soc * 100.0f);
+}
+
+// Private helpers
+static uint16_t pBMS_hw_read_voltage_adc(uint8_t cell) {
+  int num_pins = sizeof(MUX_PINS) / sizeof(MuxPin_t);
+  for (int i = 0; i < num_pins; i++) {
+    if ((cell >> i) & 0x01)
+      LL_GPIO_SetOutputPin(MUX_PINS[i].port, MUX_PINS[i].pin);
+    else
+      LL_GPIO_ResetOutputPin(MUX_PINS[i].port, MUX_PINS[i].pin);
   }
   LL_mDelay(1);
 
   LL_ADC_REG_SetSequencerRanks(ADC1, LL_ADC_REG_RANK_1, LL_ADC_CHANNEL_1);
-
   LL_ADC_ClearFlag_OVR(ADC1);
   LL_ADC_ClearFlag_EOCS(ADC1);
-
   LL_ADC_REG_StartConversionSWStart(ADC1);
   while (!LL_ADC_IsActiveFlag_EOCS(ADC1))
     ;
-
-  // Scale to max rating of 4V and return in mV
-  uint16_t raw_adc = LL_ADC_REG_ReadConversionData12(ADC1);
-  return (USHORT)((raw_adc * 4000) / 4095);
+  return LL_ADC_REG_ReadConversionData12(ADC1);
 }
 
-// Someone did this on arduino so tried this (Steinhart-Hart equation
-// simplified)
-float pBMS_calculate_temp(uint16_t result) {
-  if (result == 0)
-    return -999.0f;
-
-  float NTC_Resistance = RESISTOR_SERIES / ((4095.0f / (float)result) - 1.0f);
-  float log_value = logf(NTC_Resistance / R_NOMINAL);
-  float temperature_kelvin = 1.0f / ((1.0f / T_NOMINAL) + (log_value / BETA));
-
-  return temperature_kelvin - 273.15f;
+static uint16_t pBMS_hw_read_current_adc(void) {
+  LL_ADC_REG_SetSequencerRanks(ADC1, LL_ADC_REG_RANK_1, LL_ADC_CHANNEL_15);
+  LL_ADC_REG_StartConversionSWStart(ADC1);
+  while (!LL_ADC_IsActiveFlag_EOCS(ADC1))
+    ;
+  return LL_ADC_REG_ReadConversionData12(ADC1);
 }
 
-USHORT BMS_get_cell_temperature_c(int channel) {
+static uint16_t pBMS_hw_read_temp_adc(uint8_t channel) {
   uint32_t ADC_CHANNEL;
 
   if (channel == 0) {
@@ -78,58 +125,52 @@ USHORT BMS_get_cell_temperature_c(int channel) {
   LL_ADC_REG_StartConversionSWStart(ADC1);
   while (!LL_ADC_IsActiveFlag_EOCS(ADC1))
     ;
-  uint16_t result = LL_ADC_REG_ReadConversionData12(ADC1);
-
-  float temperature = pBMS_calculate_temp(result);
-  int16_t temperature_scaled = (int16_t)(temperature * 100.0f);
-
-  return (USHORT)temperature_scaled;
+  return LL_ADC_REG_ReadConversionData12(ADC1);
 }
 
-float pBMS_calculate_current(uint16_t result) {
-  float V_out = ((float)result / 4095.0f) * V_IN;
+static uint16_t pBMS_calc_voltage_from_adc(uint16_t raw_voltage) {
+  // Scale to max rating of 4V (4000mV)
+  return (uint16_t)((raw_voltage * 4000) / 4095);
+}
+
+static float pBMS_calc_current_from_adc(uint16_t raw_current) {
+  float V_out = ((float)raw_current / 4095.0f) * V_IN;
   float V_shunt = (V_out - REFERENCE_V) / GAIN;
-  float Current = V_shunt / R_SHUNT;
 
-  return Current;
+  return V_shunt / R_SHUNT;
 }
 
-USHORT BMS_get_pack_current_mA(BMS_handle_t *handle) {
-  LL_ADC_REG_SetSequencerRanks(ADC1, LL_ADC_REG_RANK_1, LL_ADC_CHANNEL_15);
-  LL_ADC_REG_StartConversionSWStart(ADC1);
-  while (!LL_ADC_IsActiveFlag_EOCS(ADC1))
-    ;
-  uint16_t result = LL_ADC_REG_ReadConversionData12(ADC1);
+// Someone did this on arduino so tried this (Steinhart-Hart equation
+// simplified)
+static float pBMS_calc_temp_from_adc(uint16_t raw_temperature) {
+  if (raw_temperature == 0)
+    return -999.0f;
 
-  float current_amperes = pBMS_calculate_current(result);
-  int16_t current_mA = (int16_t)(current_amperes * 1000.0f);
+  float NTC_Resistance =
+      RESISTOR_SERIES / ((4095.0f / (float)raw_temperature) - 1.0f);
+  float log_value = logf(NTC_Resistance / R_NOMINAL);
+  float temperature_kelvin = 1.0f / ((1.0f / T_NOMINAL) + (log_value / BETA));
 
-  pBMS_update_coulomb_counter(handle, current_mA, util_get_sys_time());
-
-  return (USHORT)current_mA;
+  return temperature_kelvin - 273.15f;
 }
 
-void pBMS_update_coulomb_counter(BMS_handle_t *handle, int16_t current_mA,
-                                 uint32_t current_time_ms) {
-  uint32_t dt_ms = current_time_ms - handle->last_time_ms;
-  handle->last_time_ms = current_time_ms;
+static void pBMS_update_coulomb_counter(BMS_handle_t *handle) {
+  uint32_t now = util_get_sys_time();
+  uint32_t dt_ms = now - handle->last_time_ms;
+
+  if (dt_ms == 0)
+    return;
+
+  handle->last_time_ms = now;
   float dt_hours = (float)dt_ms / 3600000.0f;
 
-  float charge_step_mA = (float)current_mA * dt_hours; // Q=It
+  float charge_step_mAh = (float)handle->current_mA * dt_hours; // Q=It
   handle->remaining_capacity_mAh -=
-      charge_step_mA; // Chargestep positive on discharge, negative on charge
+      charge_step_mAh; // Chargestep positive on discharge, negative on charge
 
   // Clamping, not the ideal case but might happen due to inaccuracy
-  if (handle->remaining_capacity_mAh > BATTERY_CAPACITY_MAH) {
+  if (handle->remaining_capacity_mAh > BATTERY_CAPACITY_MAH)
     handle->remaining_capacity_mAh = BATTERY_CAPACITY_MAH;
-  }
-  if (handle->remaining_capacity_mAh < 0.0f) {
+  if (handle->remaining_capacity_mAh < 0.0f)
     handle->remaining_capacity_mAh = 0.0f;
-  }
-}
-
-USHORT BMS_get_soc(BMS_handle_t *handle) {
-  float soc_percent =
-      (handle->remaining_capacity_mAh / BATTERY_CAPACITY_MAH) * 100.0f;
-  return (USHORT)(soc_percent * 100.0f);
 }
