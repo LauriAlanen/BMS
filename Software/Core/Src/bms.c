@@ -20,7 +20,7 @@ void BMS_init(BMS_handle_t *handle) {
   handle->remaining_capacity_mAh = BATTERY_CAPACITY_MAH / 2.0f;
 }
 
-USHORT BMS_measure_cell_voltage_mV(uint8_t cell) {
+USHORT BMS_get_cell_voltage_mV(uint8_t cell) {
   int num_pins = sizeof(MUX_PINS) / sizeof(MuxPin_t);
 
   for (int i = 0; i < num_pins; i++) {
@@ -59,7 +59,7 @@ float pBMS_calculate_temp(uint16_t result) {
   return temperature_kelvin - 273.15f;
 }
 
-USHORT BMS_read_cell_temperature_c(int channel) {
+USHORT BMS_get_cell_temperature_c(int channel) {
   uint32_t ADC_CHANNEL;
 
   if (channel == 0) {
@@ -94,7 +94,7 @@ float pBMS_calculate_current(uint16_t result) {
   return Current;
 }
 
-USHORT BMS_read_pack_current_mA(BMS_handle_t *handle) {
+USHORT BMS_get_pack_current_mA(BMS_handle_t *handle) {
   LL_ADC_REG_SetSequencerRanks(ADC1, LL_ADC_REG_RANK_1, LL_ADC_CHANNEL_15);
   LL_ADC_REG_StartConversionSWStart(ADC1);
   while (!LL_ADC_IsActiveFlag_EOCS(ADC1))
@@ -116,9 +116,10 @@ void pBMS_update_coulomb_counter(BMS_handle_t *handle, int16_t current_mA,
   float dt_hours = (float)dt_ms / 3600000.0f;
 
   float charge_step_mA = (float)current_mA * dt_hours; // Q=It
-  handle->remaining_capacity_mAh += charge_step_mA;
+  handle->remaining_capacity_mAh -=
+      charge_step_mA; // Chargestep positive on discharge, negative on charge
 
-  // Clamping
+  // Clamping, not the ideal case but might happen due to inaccuracy
   if (handle->remaining_capacity_mAh > BATTERY_CAPACITY_MAH) {
     handle->remaining_capacity_mAh = BATTERY_CAPACITY_MAH;
   }

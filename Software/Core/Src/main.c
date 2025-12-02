@@ -122,14 +122,14 @@ int main(void) {
   data.bms_id = 1;
 
   while (1) {
-    data.cell_voltage_mV[0] = BMS_measure_cell_voltage_mV(0);
-    data.cell_voltage_mV[1] = BMS_measure_cell_voltage_mV(1);
-    data.cell_voltage_mV[2] = BMS_measure_cell_voltage_mV(2);
-    data.cell_voltage_mV[3] = BMS_measure_cell_voltage_mV(3);
-    data.current_mA = BMS_read_pack_current_mA(&bms);
+    data.cell_voltage_mV[0] = BMS_get_cell_voltage_mV(0);
+    data.cell_voltage_mV[1] = BMS_get_cell_voltage_mV(1);
+    data.cell_voltage_mV[2] = BMS_get_cell_voltage_mV(2);
+    data.cell_voltage_mV[3] = BMS_get_cell_voltage_mV(3);
+    data.current_mA = BMS_get_pack_current_mA(&bms);
     data.soc = BMS_get_soc(&bms);
-    data.temperature_x100_c[0] = BMS_read_cell_temperature_c(0);
-    data.temperature_x100_c[1] = BMS_read_cell_temperature_c(1);
+    data.temperature_x100_c[0] = BMS_get_cell_temperature_c(0);
+    data.temperature_x100_c[1] = BMS_get_cell_temperature_c(1);
 
     MODBUS_set_values(&data);
     eMBPoll();

@@ -36,11 +36,12 @@ typedef struct {
 typedef struct {
   float remaining_capacity_mAh;
   uint32_t last_time_ms;
+  uint8_t flags;
+  uint8_t cell_avg_mV;
 } BMS_handle_t;
 
-// Prevent adding of padding bytes
 // This struct is sent over MODBUS by DEFAULT
-typedef struct __attribute__((packed)) {
+typedef struct {
   USHORT bms_id;
   USHORT cell_voltage_mV[BMS_MAX_CELLS];
   USHORT current_mA;
@@ -48,14 +49,14 @@ typedef struct __attribute__((packed)) {
   USHORT soc;
 } BMS_output_t;
 
-// Prevent adding of padding bytes
-typedef struct __attribute__((packed)) {
+// This struct is used to receive data from MODBUS
+typedef struct {
   USHORT mosfet_control; // 0=charge, 1=discharge
 } BMS_control_t;
 
-USHORT BMS_measure_cell_voltage_mV(uint8_t cell);
-USHORT BMS_read_cell_temperature_c(int channel);
-USHORT BMS_read_pack_current_mA(BMS_handle_t *handle);
+USHORT BMS_get_cell_voltage_mV(uint8_t cell);
+USHORT BMS_get_cell_temperature_c(int channel);
+USHORT BMS_get_pack_current_mA(BMS_handle_t *handle);
 USHORT BMS_get_soc(BMS_handle_t *handle);
 void BMS_init(BMS_handle_t *handle);
 

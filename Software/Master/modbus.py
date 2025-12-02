@@ -10,7 +10,7 @@ BAUDRATE = 9600
 
 BMS_MAX_CELLS = 4
 BMS_MAX_TEMP_SENSORS = 2
-TOTAL_REGISTERS = 1 + BMS_MAX_CELLS + 1 + BMS_MAX_TEMP_SENSORS # Match the struct at bms.h
+TOTAL_REGISTERS = 1 + BMS_MAX_CELLS + 1 + BMS_MAX_TEMP_SENSORS # Match the struct at bms.h, this is so clunky should be reworked
 
 INFLUX_URL = "http://influxdb:8086"
 INFLUX_TOKEN = "manhattan-project"
