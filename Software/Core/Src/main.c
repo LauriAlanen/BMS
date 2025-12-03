@@ -124,11 +124,13 @@ int main(void) {
   /* USER CODE BEGIN WHILE */
 
   MODBUS_out.bms_id = 1;
+  MODBUS_in->mosfet_control = BMS_STATE_OFF;
 
   while (1) {
     eMBPoll();
     BMS_overcurrent_protection(&bms);
 
+    // This is just used to relax the MCU a little
     if ((util_get_sys_time() - last_update) >= 10) {
       last_update = util_get_sys_time();
       BMS_update(&bms);
@@ -142,9 +144,9 @@ int main(void) {
         MODBUS_out.cell_temperature_x100_c[i] =
             BMS_get_cell_temperature_c(&bms, i);
 
+      // Only for testing
       if (UTIL_FLAG_IS_SET(bms.flags, BMS_FLAG_OVERCURRENT)) {
-        MODBUS_out.cell_voltage_mV[1] = 4000;
-        MODBUS_out.cell_voltage_mV[2] = 3000;
+        MODBUS_out.cell_temperature_x100_c[0] = 3000;
       }
 
       MODBUS_set_output_buffer(&MODBUS_out);

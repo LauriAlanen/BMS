@@ -4,6 +4,7 @@
 #include "utils.h"
 #include <math.h>
 #include <stdint.h>
+#include <stdlib.h>
 #include <string.h>
 
 const MuxPin_t MUX_PINS[] = {
@@ -16,6 +17,7 @@ static uint16_t pBMS_hw_read_current_adc(void);
 static uint16_t pBMS_hw_read_voltage_adc(uint8_t cell_idx);
 static uint16_t pBMS_hw_read_temp_adc(uint8_t channel);
 static void pBMS_update_coulomb_counter(BMS_handle_t *handle);
+static void pBMS_try_ocv_recalibration(BMS_handle_t *handle);
 static uint16_t pBMS_calc_voltage_from_adc(uint16_t raw_voltage);
 static float pBMS_calc_current_from_adc(uint16_t raw_current);
 static float pBMS_calc_temp_from_adc(uint16_t raw_temperature);
@@ -55,7 +57,19 @@ void BMS_update(BMS_handle_t *handle) {
       float temperature_c = pBMS_calc_temp_from_adc(raw_temperature);
       handle->cell_temperature_c[i] = (uint16_t)(temperature_c * 100.0f);
     }
+
+    if (BMS_overvoltage_protection(handle)) {
+      UTIL_FLAG_SET(handle->flags, BMS_FLAG_OVERVOLTAGE);
+      BMS_mode_set_off(handle);
+    }
+
+    if (BMS_undervoltage_protection(handle)) {
+      UTIL_FLAG_SET(handle->flags, BMS_FLAG_UNDERVOLTAGE);
+      BMS_mode_set_off(handle);
+    }
   }
+
+  pBMS_try_ocv_recalibration(handle);
 }
 
 // Getters, read from "cache"
@@ -176,6 +190,40 @@ static void pBMS_update_coulomb_counter(BMS_handle_t *handle) {
     handle->remaining_capacity_mAh = 0.0f;
 }
 
+static void pBMS_try_ocv_recalibration(BMS_handle_t *handle) {
+  uint32_t now = util_get_sys_time();
+
+  if (abs(handle->current_mA) <= OCV_QUIET_CURRENT_mA) {
+    if (handle->rest_start_time_ms == 0) {
+      handle->rest_start_time_ms = now;
+    }
+
+    if ((now - handle->rest_start_time_ms) >= OCV_SETTLING_TIME_MS) {
+
+      uint16_t max_cell_mV = 0;
+      for (int i = 0; i < BMS_MAX_CELLS; i++) {
+        if (BMS_get_cell_voltage_mV(handle, i) > max_cell_mV)
+          max_cell_mV = BMS_get_cell_voltage_mV(handle, i);
+      }
+
+      if (max_cell_mV >= OCV_REST_TOP_mV) {
+        handle->remaining_capacity_mAh = BATTERY_CAPACITY_MAH;
+      }
+
+      uint16_t min_cell_mV = 0xFFFF;
+      for (int i = 0; i < BMS_MAX_CELLS; i++) {
+        if (BMS_get_cell_voltage_mV(handle, i) < min_cell_mV)
+          min_cell_mV = BMS_get_cell_voltage_mV(handle, i);
+      }
+      if (min_cell_mV <= OCV_REST_BOTTOM_mV) {
+        handle->remaining_capacity_mAh = 0;
+      }
+    }
+  } else {
+    handle->rest_start_time_ms = 0;
+  }
+}
+
 void BMS_mode_set_charge(BMS_handle_t *handle) {
   if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERVOLTAGE | BMS_FLAG_OVERTEMP |
                                           BMS_FLAG_UNDERTEMP |
@@ -183,9 +231,12 @@ void BMS_mode_set_charge(BMS_handle_t *handle) {
     return;
   }
 
+  UTIL_FLAG_SET(handle->flags, BMS_FLAG_MODE_CHARGE);
+  UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_MODE_DISCHARGE | BMS_FLAG_MODE_OFF);
+
   LL_GPIO_ResetOutputPin(G_DSG_GPIO_Port, G_DSG_Pin);
   LL_GPIO_SetOutputPin(G_CHG_GPIO_Port, G_CHG_Pin);
-  LL_GPIO_SetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+  LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
 }
 
 void BMS_mode_set_discharge(BMS_handle_t *handle) {
@@ -195,12 +246,19 @@ void BMS_mode_set_discharge(BMS_handle_t *handle) {
     return;
   }
 
+  UTIL_FLAG_SET(handle->flags, BMS_FLAG_MODE_DISCHARGE);
+  UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_MODE_CHARGE | BMS_FLAG_MODE_OFF);
+
   LL_GPIO_ResetOutputPin(G_CHG_GPIO_Port, G_CHG_Pin);
   LL_GPIO_SetOutputPin(G_DSG_GPIO_Port, G_DSG_Pin);
-  LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+  LL_GPIO_SetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
 }
 
 void BMS_mode_set_off(BMS_handle_t *handle) {
+  UTIL_FLAG_SET(handle->flags, BMS_FLAG_MODE_OFF);
+  UTIL_FLAG_CLEAR(handle->flags,
+                  BMS_FLAG_MODE_CHARGE | BMS_FLAG_MODE_DISCHARGE);
+
   LL_GPIO_ResetOutputPin(G_CHG_GPIO_Port, G_CHG_Pin);
   LL_GPIO_ResetOutputPin(G_DSG_GPIO_Port, G_DSG_Pin);
   LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
@@ -247,7 +305,7 @@ uint8_t BMS_overvoltage_protection(BMS_handle_t *handle) {
   for (int i = 0; i < BMS_MAX_CELLS; i++) {
     uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
 
-    if (voltage > OCV_ZERO_LIMIT_TOP_mV) {
+    if (voltage > OVERVOLTAGE_LIMIT) {
       return 1;
     }
   }
@@ -258,7 +316,7 @@ uint8_t BMS_undervoltage_protection(BMS_handle_t *handle) {
   for (int i = 0; i < BMS_MAX_CELLS; i++) {
     uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
 
-    if (voltage < OCV_ZERO_LIMIT_BOTTOM_mV) {
+    if (voltage < UNDERVOLTAGE_LIMIT) {
       return 1;
     }
   }
