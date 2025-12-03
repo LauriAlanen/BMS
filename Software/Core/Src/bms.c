@@ -242,3 +242,25 @@ void BMS_manage_protection(BMS_handle_t *handle) {
     handle->fault_start_time = 0;
   }
 }
+
+uint8_t BMS_Overvoltage_protection(BMS_handle_t *handle) {
+  for (int i = 0; i < BMS_MAX_CELLS; i++) {
+    uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
+
+    if (voltage > OCV_ZERO_LIMIT_TOP_mV) {
+      return 1;
+    }
+  }
+  return 0;
+}
+
+uint8_t BMS_Undervoltage_protection(BMS_handle_t *handle) {
+  for (int i = 0; i < BMS_MAX_CELLS; i++) {
+    uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
+
+    if (voltage < OCV_ZERO_LIMIT_BOTTOM_mV) {
+      return 1;
+    }
+  }
+  return 0;
+}
