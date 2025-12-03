@@ -39,9 +39,6 @@ extern "C" {
 void MX_GPIO_Init(void);
 
 /* USER CODE BEGIN Prototypes */
-void bms_mode_set_charge(void);
-void bms_mode_set_discharge(void);
-void bms_mode_set_off(void);
 /* USER CODE END Prototypes */
 
 #ifdef __cplusplus

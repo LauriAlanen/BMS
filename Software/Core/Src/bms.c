@@ -45,7 +45,7 @@ void BMS_update(BMS_handle_t *handle) {
 
     for (int i = 0; i < BMS_MAX_CELLS; i++) {
       uint16_t raw_voltage = pBMS_hw_read_voltage_adc(i);
-      handle->cell_voltages_mV[i] = pBMS_calc_voltage_from_adc(raw_voltage);
+      handle->cell_voltage_mV[i] = pBMS_calc_voltage_from_adc(raw_voltage);
     }
 
     for (int i = 0; i < BMS_MAX_TEMP_SENSORS; i++) {
@@ -60,7 +60,7 @@ void BMS_update(BMS_handle_t *handle) {
 USHORT BMS_get_cell_voltage_mV(BMS_handle_t *handle, uint8_t cell_index) {
   if (cell_index >= BMS_MAX_CELLS)
     return 0;
-  return handle->cell_voltages_mV[cell_index];
+  return handle->cell_voltage_mV[cell_index];
 }
 
 USHORT BMS_get_pack_current_mA(BMS_handle_t *handle) {
@@ -173,4 +173,19 @@ static void pBMS_update_coulomb_counter(BMS_handle_t *handle) {
     handle->remaining_capacity_mAh = BATTERY_CAPACITY_MAH;
   if (handle->remaining_capacity_mAh < 0.0f)
     handle->remaining_capacity_mAh = 0.0f;
+}
+
+void BMS_mode_set_charge(void) {
+  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
+  LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_14);
+}
+
+void BMS_mode_set_discharge(void) {
+  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
+  LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_13);
+}
+
+void BMS_mode_set_off(void) {
+  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
+  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
 }

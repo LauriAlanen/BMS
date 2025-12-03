@@ -1,5 +1,5 @@
 {
-  "cmake.sourceDirectory": "/workspaces/bms/Software",
+  "cmake.sourceDirectory": "/workspaces/manhattan-project/Software",
   "cmake.configureSettings": {
     "CMAKE_TOOLCHAIN_FILE": "/workspaces/Software/cmake/gcc-arm-none-eabi.cmake"
   },

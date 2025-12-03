@@ -37,13 +37,12 @@ typedef struct {
 typedef struct {
   float remaining_capacity_mAh;
   int16_t current_mA;
-  uint16_t cell_voltages_mV[BMS_MAX_CELLS];
+  uint16_t cell_voltage_mV[BMS_MAX_CELLS];
   uint16_t cell_temperature_c[BMS_MAX_TEMP_SENSORS];
 
   uint32_t last_time_ms;
   uint32_t last_slow_loop_ms;
   uint8_t flags;
-  uint8_t cell_avg_mV;
 } BMS_handle_t;
 
 // This struct is sent over MODBUS by DEFAULT
@@ -68,5 +67,8 @@ USHORT BMS_get_pack_avg_cell_voltage_mV(BMS_handle_t *handle);
 USHORT BMS_get_cell_temperature_c(BMS_handle_t *handle, int channel);
 USHORT BMS_get_pack_current_mA(BMS_handle_t *handle);
 USHORT BMS_get_soc(BMS_handle_t *handle);
+void BMS_mode_set_charge(void);
+void BMS_mode_set_discharge(void);
+void BMS_mode_set_off(void);
 
 #endif // __BMS_H__

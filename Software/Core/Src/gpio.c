@@ -111,26 +111,4 @@ void MX_GPIO_Init(void) {
 
 /* USER CODE BEGIN 2 */
 
-void bms_mode_set_charge(void) {
-  // 1. Turn off Discharge Pin (PC13)
-  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
-
-  // 2. Turn on Charge Pin (PC14)
-  LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_14);
-}
-
-void bms_mode_set_discharge(void) {
-  // 1. Turn off Charge Pin (PC14)
-  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
-
-  // 2. Turn on Discharge Pin (PC13)
-  LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_13);
-}
-
-void bms_mode_set_off(void) {
-  // Turn on both pins
-  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
-  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
-}
-
 /* USER CODE END 2 */
