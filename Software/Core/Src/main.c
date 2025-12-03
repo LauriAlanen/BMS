@@ -160,7 +160,8 @@ int main(void) {
         break;
 
       case BMS_STATE_CHARGE:
-        BMS_mode_set_charge(&bms);
+        BMS_mode_set_charge(
+            &bms); // HARDWARE MISTAKE Pin already reserved, wont work
         break;
 
       case BMS_STATE_DISCHARGE:

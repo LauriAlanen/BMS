@@ -1,4 +1,5 @@
 #include "bms.h"
+#include "main.h"
 #include "stm32l1xx_ll_utils.h"
 #include "utils.h"
 #include <math.h>
@@ -88,7 +89,6 @@ static uint16_t pBMS_hw_read_voltage_adc(uint8_t cell) {
     else
       LL_GPIO_ResetOutputPin(MUX_PINS[i].port, MUX_PINS[i].pin);
   }
-  LL_mDelay(1);
 
   LL_ADC_REG_SetSequencerRanks(ADC1, LL_ADC_REG_RANK_1, LL_ADC_CHANNEL_1);
   LL_ADC_ClearFlag_OVR(ADC1);
@@ -183,8 +183,8 @@ void BMS_mode_set_charge(BMS_handle_t *handle) {
     return;
   }
 
-  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
-  LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_14);
+  LL_GPIO_ResetOutputPin(G_DSG_GPIO_Port, G_DSG_Pin);
+  LL_GPIO_SetOutputPin(G_CHG_GPIO_Port, G_CHG_Pin);
   LL_GPIO_SetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
 }
 
@@ -195,14 +195,14 @@ void BMS_mode_set_discharge(BMS_handle_t *handle) {
     return;
   }
 
-  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
-  LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_13);
+  LL_GPIO_ResetOutputPin(G_CHG_GPIO_Port, G_CHG_Pin);
+  LL_GPIO_SetOutputPin(G_DSG_GPIO_Port, G_DSG_Pin);
   LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
 }
 
 void BMS_mode_set_off(BMS_handle_t *handle) {
-  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
-  LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
+  LL_GPIO_ResetOutputPin(G_CHG_GPIO_Port, G_CHG_Pin);
+  LL_GPIO_ResetOutputPin(G_DSG_GPIO_Port, G_DSG_Pin);
   LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
 }
 

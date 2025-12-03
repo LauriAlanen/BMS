@@ -94,6 +94,11 @@ void Error_Handler(void);
 #define Current_IN_GPIO_Port GPIOC
 #define RS485_DE_Pin LL_GPIO_PIN_7
 #define RS485_DE_GPIO_Port GPIOC
+#define G_CHG_Pin LL_GPIO_PIN_14
+#define G_CHG_GPIO_Port GPIOC
+#define G_DSG_Pin LL_GPIO_PIN_8
+#define G_DSG_GPIO_Port GPIOA
+
 #ifndef NVIC_PRIORITYGROUP_0
 #define NVIC_PRIORITYGROUP_0                                                   \
   ((uint32_t)0x00000007) /*!< 0 bit  for pre-emption priority,                 \
