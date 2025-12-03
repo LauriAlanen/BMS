@@ -32,6 +32,7 @@
 /* USER CODE BEGIN Includes */
 #include "bms.h"
 #include "modbus.h"
+#include <stdint.h>
 #include <stdio.h>
 
 /* USER CODE END Includes */
@@ -77,6 +78,8 @@ int main(void) {
 
   /* USER CODE BEGIN 1 */
   BMS_output_t MODBUS_out = {0};
+  uint32_t last_update = 0;
+
   /* USER CODE END 1 */
 
   /* MCU Configuration--------------------------------------------------------*/
@@ -124,33 +127,50 @@ int main(void) {
 
   while (1) {
     eMBPoll();
-    BMS_update(&bms);
+    BMS_manage_protection(&bms);
 
-    MODBUS_out.current_mA = BMS_get_pack_current_mA(&bms);
-    MODBUS_out.soc = BMS_get_soc(&bms);
+    if ((util_get_sys_time() - last_update) >= 10) {
+      last_update = util_get_sys_time();
+      BMS_update(&bms);
 
-    for (int i = 0; i < 4; i++)
-      MODBUS_out.cell_voltage_mV[i] = BMS_get_cell_voltage_mV(&bms, i);
-    for (int i = 0; i < 2; i++)
-      MODBUS_out.cell_temperature_x100_c[i] =
-          BMS_get_cell_temperature_c(&bms, i);
+      MODBUS_out.current_mA = BMS_get_pack_current_mA(&bms);
+      MODBUS_out.soc = BMS_get_soc(&bms);
 
-    if (UTIL_FLAG_IS_SET(bms.flags, BMS_FLAG_OVERCURRENT)) {
-      MODBUS_out.cell_voltage_mV[1] = 4000;
-      MODBUS_out.cell_voltage_mV[2] = 3000;
-    } else {
-      MODBUS_out.cell_voltage_mV[1] = 0;
-      MODBUS_out.cell_voltage_mV[2] = 0;
-    }
+      for (int i = 0; i < 4; i++)
+        MODBUS_out.cell_voltage_mV[i] = BMS_get_cell_voltage_mV(&bms, i);
+      for (int i = 0; i < 2; i++)
+        MODBUS_out.cell_temperature_x100_c[i] =
+            BMS_get_cell_temperature_c(&bms, i);
 
-    MODBUS_set_output_buffer(&MODBUS_out);
+      if (UTIL_FLAG_IS_SET(bms.flags, BMS_FLAG_OVERCURRENT)) {
+        MODBUS_out.cell_voltage_mV[1] = 4000;
+        MODBUS_out.cell_voltage_mV[2] = 3000;
+      }
 
-    if (MODBUS_in->mosfet_control == 1) {
-      BMS_mode_set_charge(&bms);
-    } else if (MODBUS_in->mosfet_control == 2) {
-      BMS_mode_set_discharge(&bms);
-    } else {
-      BMS_mode_set_off(&bms);
+      MODBUS_set_output_buffer(&MODBUS_out);
+
+      switch (MODBUS_in->mosfet_control) {
+      case BMS_STATE_RESET:
+        BMS_reset_faults(&bms);
+        BMS_mode_set_off(&bms);
+        break;
+
+      case BMS_STATE_OFF:
+        BMS_mode_set_off(&bms);
+        break;
+
+      case BMS_STATE_CHARGE:
+        BMS_mode_set_charge(&bms);
+        break;
+
+      case BMS_STATE_DISCHARGE:
+        BMS_mode_set_discharge(&bms);
+        break;
+
+      default:
+        BMS_mode_set_off(&bms);
+        break;
+      }
     }
     /* USER CODE END WHILE */
   }

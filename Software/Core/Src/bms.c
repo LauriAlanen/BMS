@@ -207,5 +207,38 @@ void BMS_mode_set_off(BMS_handle_t *handle) {
 }
 
 void BMS_reset_faults(BMS_handle_t *handle) {
+  handle->oc_retry_count = 0;
+  handle->fault_start_time = 0;
+
   UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERCURRENT);
+
+  LL_ADC_ClearFlag_AWD1(ADC1);
+}
+
+void BMS_manage_protection(BMS_handle_t *handle) {
+  uint32_t now = util_get_sys_time();
+
+  if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERCURRENT)) {
+
+    if (handle->oc_retry_count >= OC_MAX_RETRIES) {
+      return;
+    }
+
+    if (handle->fault_start_time == 0) {
+      handle->fault_start_time = now;
+    }
+
+    if ((now - handle->fault_start_time) >= OC_COOLDOWN_MS) {
+      handle->oc_retry_count++;
+      handle->fault_start_time = 0;
+      UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERCURRENT);
+    }
+  } else {
+    if ((now - handle->last_healthy_time) >= HEALTY_STATE_MS) {
+      handle->oc_retry_count = 0;
+    }
+
+    handle->last_healthy_time = now;
+    handle->fault_start_time = 0;
+  }
 }

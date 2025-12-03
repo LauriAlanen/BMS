@@ -22,13 +22,21 @@
 #define REFERENCE_V 1.65f
 #define GAIN 50.0f
 #define R_SHUNT 0.003f
-#define THRESHOLD_DEFAULT_LOW 0
-#define THRESHOLD_DEFAULT_HIGH 3900
+#define OC_THRESHOLD_HIGH_DEFAULT 3900 // Pure adc value
+#define OC_MAX_RETRIES 3
+#define OC_COOLDOWN_MS 2000
+#define HEALTY_STATE_MS 30000
 
 // State of Charge
 #define BATTERY_CAPACITY_MAH 2500
 #define OCV_ZERO_LIMIT_TOP_mV 3500
 #define OCV_ZERO_LIMIT_BOTTOM_mV 2900
+
+// Mosfet flags
+#define BMS_STATE_RESET 0
+#define BMS_STATE_CHARGE 1
+#define BMS_STATE_DISCHARGE 2
+#define BMS_STATE_OFF 3
 
 typedef struct {
   GPIO_TypeDef *port;
@@ -42,10 +50,12 @@ typedef struct {
   int16_t current_mA;
   uint16_t cell_voltage_mV[BMS_MAX_CELLS];
   uint16_t cell_temperature_c[BMS_MAX_TEMP_SENSORS];
-
   uint32_t last_time_ms;
   uint32_t last_slow_loop_ms;
   uint8_t flags;
+  uint8_t oc_retry_count;
+  uint32_t fault_start_time;
+  uint32_t last_healthy_time;
 } BMS_handle_t;
 
 // This struct is sent over MODBUS by DEFAULT
@@ -85,5 +95,6 @@ void BMS_mode_set_charge(BMS_handle_t *handle);
 void BMS_mode_set_discharge(BMS_handle_t *handle);
 void BMS_mode_set_off(BMS_handle_t *handle);
 void BMS_reset_faults(BMS_handle_t *handle);
+void BMS_manage_protection(BMS_handle_t *handle);
 
 #endif // __BMS_H__
