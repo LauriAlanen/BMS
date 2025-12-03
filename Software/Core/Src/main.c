@@ -127,7 +127,7 @@ int main(void) {
 
   while (1) {
     eMBPoll();
-    BMS_manage_protection(&bms);
+    BMS_overcurrent_protection(&bms);
 
     if ((util_get_sys_time() - last_update) >= 10) {
       last_update = util_get_sys_time();

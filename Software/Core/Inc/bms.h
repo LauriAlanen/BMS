@@ -95,9 +95,8 @@ void BMS_mode_set_charge(BMS_handle_t *handle);
 void BMS_mode_set_discharge(BMS_handle_t *handle);
 void BMS_mode_set_off(BMS_handle_t *handle);
 void BMS_reset_faults(BMS_handle_t *handle);
-void BMS_manage_protection(BMS_handle_t *handle);
-
-uint8_t BMS_Overvoltage_protection(BMS_handle_t *handle);
-uint8_t BMS_Undervoltage_protection(BMS_handle_t *handle);
+void BMS_overcurrent_protection(BMS_handle_t *handle);
+uint8_t BMS_overvoltage_protection(BMS_handle_t *handle);
+uint8_t BMS_undervoltage_protection(BMS_handle_t *handle);
 
 #endif // __BMS_H__

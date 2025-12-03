@@ -215,7 +215,7 @@ void BMS_reset_faults(BMS_handle_t *handle) {
   LL_ADC_ClearFlag_AWD1(ADC1);
 }
 
-void BMS_manage_protection(BMS_handle_t *handle) {
+void BMS_overcurrent_protection(BMS_handle_t *handle) {
   uint32_t now = util_get_sys_time();
 
   if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERCURRENT)) {
@@ -243,7 +243,7 @@ void BMS_manage_protection(BMS_handle_t *handle) {
   }
 }
 
-uint8_t BMS_Overvoltage_protection(BMS_handle_t *handle) {
+uint8_t BMS_overvoltage_protection(BMS_handle_t *handle) {
   for (int i = 0; i < BMS_MAX_CELLS; i++) {
     uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
 
@@ -254,7 +254,7 @@ uint8_t BMS_Overvoltage_protection(BMS_handle_t *handle) {
   return 0;
 }
 
-uint8_t BMS_Undervoltage_protection(BMS_handle_t *handle) {
+uint8_t BMS_undervoltage_protection(BMS_handle_t *handle) {
   for (int i = 0; i < BMS_MAX_CELLS; i++) {
     uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
 
