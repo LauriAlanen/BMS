@@ -10,7 +10,7 @@ void Error_Handler(void);
 
 static USHORT usRegHoldingBuf[REG_HOLDING_NREGS] = {0};
 static USHORT usRegInputBuf[REG_INPUT_NREGS] = {0};
-BMS_control_t *pBMS_Control = (BMS_control_t *)&usRegHoldingBuf[0];
+BMS_control_t *MODBUS_in = (BMS_control_t *)&usRegHoldingBuf[0];
 
 void MODBUS_init(void) {
   eMBErrorCode eStatus;
@@ -24,7 +24,7 @@ void MODBUS_init(void) {
   }
 }
 
-void MODBUS_set_values(BMS_output_t *pData) {
+void MODBUS_set_output_buffer(BMS_output_t *pData) {
   memcpy(usRegInputBuf, pData, sizeof(BMS_output_t));
 }
 

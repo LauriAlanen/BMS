@@ -40,6 +40,7 @@ void BMS_update(BMS_handle_t *handle) {
 
   pBMS_update_coulomb_counter(handle);
 
+  // Slow loop start
   if ((now - handle->last_slow_loop_ms) >= SLOW_LOOP_INTERVAL_MS) {
     handle->last_slow_loop_ms = now;
 
@@ -175,17 +176,36 @@ static void pBMS_update_coulomb_counter(BMS_handle_t *handle) {
     handle->remaining_capacity_mAh = 0.0f;
 }
 
-void BMS_mode_set_charge(void) {
+void BMS_mode_set_charge(BMS_handle_t *handle) {
+  if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERVOLTAGE | BMS_FLAG_OVERTEMP |
+                                          BMS_FLAG_UNDERTEMP |
+                                          BMS_FLAG_OVERCURRENT)) {
+    return;
+  }
+
   LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
   LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_14);
+  LL_GPIO_SetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
 }
 
-void BMS_mode_set_discharge(void) {
+void BMS_mode_set_discharge(BMS_handle_t *handle) {
+  if (UTIL_FLAG_IS_SET(handle->flags,
+                       BMS_FLAG_UNDERVOLTAGE | BMS_FLAG_OVERTEMP |
+                           BMS_FLAG_UNDERTEMP | BMS_FLAG_OVERCURRENT)) {
+    return;
+  }
+
   LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
   LL_GPIO_SetOutputPin(GPIOC, LL_GPIO_PIN_13);
+  LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
 }
 
-void BMS_mode_set_off(void) {
+void BMS_mode_set_off(BMS_handle_t *handle) {
   LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_14);
   LL_GPIO_ResetOutputPin(GPIOC, LL_GPIO_PIN_13);
+  LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+}
+
+void BMS_reset_faults(BMS_handle_t *handle) {
+  UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERCURRENT);
 }

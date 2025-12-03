@@ -19,6 +19,7 @@
 
 /* Includes ------------------------------------------------------------------*/
 #include "stm32l1xx_it.h"
+#include "bms.h"
 #include "main.h"
 
 /* Private includes ----------------------------------------------------------*/
@@ -50,6 +51,9 @@
 /* Private variables ---------------------------------------------------------*/
 /* USER CODE BEGIN PV */
 __IO uint32_t SysTick_counter;
+extern __IO USHORT downcounter;
+extern BMS_handle_t bms;
+
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -268,7 +272,6 @@ void USART2_IRQHandler(void) {
  */
 void TIM7_IRQHandler(void) {
   /* USER CODE BEGIN TIM7_IRQn 0 */
-  extern volatile USHORT downcounter;
 
   if (LL_TIM_IsActiveFlag_UPDATE(TIM7) != 0) {
     LL_TIM_ClearFlag_UPDATE(TIM7);
@@ -281,6 +284,25 @@ void TIM7_IRQHandler(void) {
   /* USER CODE BEGIN TIM7_IRQn 1 */
 
   /* USER CODE END TIM7_IRQn 1 */
+}
+
+/**
+ * @brief This function handles ADC1 global interrupt.
+ */
+void ADC1_IRQHandler(void) {
+  /* USER CODE BEGIN ADC1_IRQn 0 */
+  if (LL_ADC_IsActiveFlag_AWD1(ADC1)) {
+    LL_ADC_ClearFlag_AWD1(ADC1);
+
+    if (!UTIL_FLAG_IS_SET(bms.flags, BMS_FLAG_OVERCURRENT)) {
+      BMS_mode_set_off(&bms);
+      UTIL_FLAG_SET(bms.flags, BMS_FLAG_OVERCURRENT);
+    }
+  }
+  /* USER CODE END ADC1_IRQn 0 */
+  /* USER CODE BEGIN ADC1_IRQn 1 */
+
+  /* USER CODE END ADC1_IRQn 1 */
 }
 
 /* USER CODE BEGIN 1 */

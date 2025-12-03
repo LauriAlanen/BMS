@@ -26,6 +26,6 @@ eMBErrorCode eMBRegDiscreteCB(UCHAR *pucRegBuffer, USHORT usAddress,
                               USHORT usNDiscrete);
 
 void MODBUS_init(void);
-void MODBUS_set_values(BMS_output_t *pData);
+void MODBUS_set_output_buffer(BMS_output_t *pData);
 
 #endif // __MODBUS_H__

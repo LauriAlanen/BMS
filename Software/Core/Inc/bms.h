@@ -3,6 +3,7 @@
 
 #include "gpio.h"
 #include "port.h"
+#include "utils.h"
 #include <stdint.h>
 
 // Generic
@@ -21,6 +22,8 @@
 #define REFERENCE_V 1.65f
 #define GAIN 50.0f
 #define R_SHUNT 0.003f
+#define THRESHOLD_DEFAULT_LOW 0
+#define THRESHOLD_DEFAULT_HIGH 3900
 
 // State of Charge
 #define BATTERY_CAPACITY_MAH 2500
@@ -46,6 +49,7 @@ typedef struct {
 } BMS_handle_t;
 
 // This struct is sent over MODBUS by DEFAULT
+// Note that for signed values 2s complement is used
 typedef struct {
   USHORT bms_id;
   USHORT cell_voltage_mV[BMS_MAX_CELLS];
@@ -56,8 +60,18 @@ typedef struct {
 
 // This struct is used to receive data from MODBUS
 typedef struct {
-  USHORT mosfet_control; // 0=charge, 1=discharge
+  USHORT mosfet_control; // 0=off, 1=charge, 2=discharge
+  USHORT cell_high_threshold;
+  USHORT cell_low_threshold;
 } BMS_control_t;
+
+typedef enum {
+  BMS_FLAG_OVERVOLTAGE = (1 << 0),
+  BMS_FLAG_UNDERVOLTAGE = (1 << 1),
+  BMS_FLAG_OVERCURRENT = (1 << 2),
+  BMS_FLAG_OVERTEMP = (1 << 3),
+  BMS_FLAG_UNDERTEMP = (1 << 4),
+} BMS_flags_t;
 
 void BMS_init(BMS_handle_t *handle);
 void BMS_update(BMS_handle_t *handle);
@@ -67,8 +81,9 @@ USHORT BMS_get_pack_avg_cell_voltage_mV(BMS_handle_t *handle);
 USHORT BMS_get_cell_temperature_c(BMS_handle_t *handle, int channel);
 USHORT BMS_get_pack_current_mA(BMS_handle_t *handle);
 USHORT BMS_get_soc(BMS_handle_t *handle);
-void BMS_mode_set_charge(void);
-void BMS_mode_set_discharge(void);
-void BMS_mode_set_off(void);
+void BMS_mode_set_charge(BMS_handle_t *handle);
+void BMS_mode_set_discharge(BMS_handle_t *handle);
+void BMS_mode_set_off(BMS_handle_t *handle);
+void BMS_reset_faults(BMS_handle_t *handle);
 
 #endif // __BMS_H__

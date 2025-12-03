@@ -19,6 +19,8 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "adc.h"
+#include "bms.h"
+#include "stm32l152xe.h"
 
 /* USER CODE BEGIN 0 */
 
@@ -97,6 +99,14 @@ cubemx changes)
 
   LL_ADC_SetChannelSamplingTime(ADC1, LL_ADC_CHANNEL_1,
                                 LL_ADC_SAMPLINGTIME_192CYCLES);
+
+  LL_ADC_SetAnalogWDMonitChannels(ADC1, LL_ADC_AWD_CHANNEL_15_REG);
+  LL_ADC_SetAnalogWDThresholds(ADC1, LL_ADC_AWD_THRESHOLD_HIGH,
+                               THRESHOLD_DEFAULT_HIGH);
+  LL_ADC_EnableIT_AWD1(ADC1);
+  NVIC_EnableIRQ(ADC1_IRQn);
+  NVIC_SetPriority(ADC1_IRQn, 0);
+
   LL_ADC_Enable(ADC1);
 
   /* USER CODE END ADC_Init 2 */
