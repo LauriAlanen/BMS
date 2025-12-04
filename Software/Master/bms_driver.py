@@ -37,10 +37,10 @@ class BMS:
         return None
 
     def _read(self):
-        if not self.client.connected:
-            self.client.connect()
-
         try:
+            if not self.client.connected:
+                self.client.connect()
+
             rr = self.client.read_input_registers(address=0, count=self.READ_LEN, device_id=self.slave_id)
             if rr.isError():
                 return None

@@ -15,14 +15,24 @@ INFLUX_TOKEN = "manhattan-project"
 INFLUX_ORG = "project-manhattan"
 INFLUX_BUCKET = "bms_data"
 
-if 'client' not in st.session_state:
-    st.session_state.client = ModbusSerialClient(port=PORT, baudrate=BAUDRATE, timeout=1)
+@st.cache_resource
+def get_shared_modbus_client():
+    client = ModbusSerialClient(port=PORT, baudrate=BAUDRATE, timeout=1)
+    if client.connect():
+        print(f"✅ Hardware Connection Established on {PORT}")
+    else:
+        print(f"❌ Failed to acquire lock on {PORT}")
+    return client
 
-if 'influx' not in st.session_state:
-    st.session_state.influx = InfluxDBClient(url=INFLUX_URL, token=INFLUX_TOKEN, org=INFLUX_ORG)
-    st.session_state.write_api = st.session_state.influx.write_api(write_options=SYNCHRONOUS)
+@st.cache_resource
+def get_influx_client():
+    return InfluxDBClient(url=INFLUX_URL, token=INFLUX_TOKEN, org="project-manhattan")
 
-bms_units = [BMS(st.session_state.client, slave_id) for slave_id in SLAVE_IDS]
+client = get_shared_modbus_client()
+influx = get_influx_client()
+write_api = influx.write_api(write_options=SYNCHRONOUS)
+
+bms_units = [BMS(client, slave_id) for slave_id in SLAVE_IDS]
 
 st.set_page_config(page_title="Manhattan BMS", layout="wide")
 st.title("🔋 BMS Command Center")
@@ -40,7 +50,7 @@ for i, bms in enumerate(bms_units):
 
         if data:
             p = bms.get_influx_point()
-            st.session_state.write_api.write(bucket=INFLUX_BUCKET, org=INFLUX_ORG, record=p)
+            write_api.write(bucket=INFLUX_BUCKET, org=INFLUX_ORG, record=p)
 
             with st.container(border=True):
                 c_ctrl, c_ov, c_uv = st.columns(3)
