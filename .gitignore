@@ -6,6 +6,7 @@
 
 # Ceedling build artifacts
 build/
+influxdb/
 .cache
 
 # Ruby bundle artifacts

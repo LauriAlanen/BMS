@@ -39,31 +39,24 @@ def get_signed_number(number):
     return number if number < 0x8000 else number - 0x10000
 
 def parse_and_create_point(registers, slave_id):
-    """
-    Your exact parsing logic to ensure Grafana compatibility
-    """
     bms_id = registers[0]
     p = Point("bms_measurement").tag("bms_id", str(bms_id))
 
-    # 1. Cell Voltages
     cell_start_idx = 1
     for i in range(BMS_MAX_CELLS):
         val = registers[cell_start_idx + i] / 1000.0
         p.field(f"cell_voltage_{i+1}_v", val)
 
-    # 2. Current
     current_idx = cell_start_idx + BMS_MAX_CELLS
     p.field("current_a", get_signed_number(registers[current_idx]) / 1000.0)
 
-    # 3. Temperatures
     temp_start_idx = current_idx + 1
     for i in range(BMS_MAX_TEMP_SENSORS):
         val = get_signed_number(registers[temp_start_idx + i]) / 100.0
         p.field(f"temp_{i+1}_c", val)
 
-    # 4. SoC
     soc_start_idx = temp_start_idx + BMS_MAX_TEMP_SENSORS
-    val = registers[soc_start_idx] / 100.0 # Note: Scaled by 100 in C
+    val = registers[soc_start_idx] / 100.0 
     p.field("soc_percentage", val)
     
     return p
