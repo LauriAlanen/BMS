@@ -1,15 +1,28 @@
 import time
 from influxdb_client import Point
+from pymodbus.constants import Endian
+from pymodbus.payload import BinaryPayloadBuilder, BinaryPayloadDecoder
 
 class BMS:
     # --- Write Register Map ---
-    REG_MOSFET_CTRL = 0
-    REG_OV_LIMIT    = 1
-    REG_UV_LIMIT    = 2
+    # This must always match to BMS_input_t in the BMS
+    REG_MOSFET_CTRL    = 0
+    REG_SLOW_LOOP      = 1
+    REG_OCV_QUIET      = 2
+    REG_OCV_TOP        = 3
+    REG_OCV_BOT        = 4
+    REG_CAPACITY       = 5  # 32-bit (5-6)
+    REG_SETTLING       = 7
+    REG_OV_LIMIT       = 8
+    REG_UV_LIMIT       = 9
+    REG_OC_THRESH      = 10
+    REG_OC_RETRY       = 11
+    REG_OC_COOLDOWN    = 12
+    REG_HEALTHY_STATE  = 13 # 32-bit (13-14)
     
     # --- Configuration ---
-    # Total read registers (ID + 4 Cells + Current + 2 Temps + SoC)
-    READ_LEN = 1 + 4 + 1 + 2 + 1 
+    READ_LEN_TELEMETRY = 9
+    READ_LEN_CONFIG    = 15
     MAX_CELLS = 4
     MAX_TEMPS = 2
 
@@ -22,13 +35,13 @@ class BMS:
         return val if val < 0x8000 else val - 0x10000
 
     def fetch_data(self, st=None):
-        data = self._read()
+        data = self._read_telemetry()
         if data:
             self.last_data = data
             return data
 
         self._reconnect()
-        data = self._read()
+        data = self._read_telemetry()
         
         if data:
             self.last_data = data
@@ -36,12 +49,12 @@ class BMS:
             
         return None
 
-    def _read(self):
+    def _read_telemetry(self):
         try:
             if not self.client.connected:
                 self.client.connect()
 
-            rr = self.client.read_input_registers(address=0, count=self.READ_LEN, device_id=self.slave_id)
+            rr = self.client.read_input_registers(address=0, count=self.READ_LEN_TELEMETRY, slave=self.slave_id)
             if rr.isError():
                 return None
             
@@ -62,7 +75,55 @@ class BMS:
             return data
         except Exception:
             return None
+        
+    def fetch_config(self):
+        if not self.client.connected: 
+            self.client.connect()
+        
+        rr = self.client.read_holding_registers(address=0, count=self.READ_LEN_CONFIG, slave=self.slave_id)
+        decoder = BinaryPayloadDecoder.fromRegisters(
+            rr.registers, 
+            byteorder=Endian.BIG, 
+            wordorder=Endian.LITTLE
+        )
 
+        cfg = {}
+        cfg['mosfet_control']   = decoder.decode_16bit_uint() 
+        cfg['slow_loop_ms']     = decoder.decode_16bit_uint() 
+        cfg['ocv_quiet_mA']     = decoder.decode_16bit_uint() 
+        cfg['ocv_rest_top']     = decoder.decode_16bit_uint() 
+        cfg['ocv_rest_bot']     = decoder.decode_16bit_uint() 
+        cfg['capacity_mAh']     = decoder.decode_32bit_uint()
+        cfg['ocv_settling_ms']  = decoder.decode_16bit_uint()
+        cfg['ov_limit_mV']      = decoder.decode_16bit_uint()
+        cfg['uv_limit_mV']      = decoder.decode_16bit_uint() 
+        cfg['oc_thresh_adc']    = decoder.decode_16bit_uint()
+        cfg['oc_retry']         = decoder.decode_16bit_uint()
+        cfg['oc_cooldown_ms']   = decoder.decode_16bit_uint()
+        cfg['healthy_state_ms'] = decoder.decode_32bit_uint()
+        return cfg
+        
+    def write_config(self, cfg_dict):
+        builder = BinaryPayloadBuilder(byteorder=Endian.BIG, wordorder=Endian.LITTLE)
+        
+        builder.add_16bit_uint(cfg_dict.get('mosfet_control', 0))
+        builder.add_16bit_uint(cfg_dict['slow_loop_ms'])
+        builder.add_16bit_uint(cfg_dict['ocv_quiet_mA'])
+        builder.add_16bit_uint(cfg_dict['ocv_rest_top'])
+        builder.add_16bit_uint(cfg_dict['ocv_rest_bot'])
+        builder.add_32bit_uint(cfg_dict['capacity_mAh']) # 32-bit
+        builder.add_16bit_uint(cfg_dict['ocv_settling_ms'])
+        builder.add_16bit_uint(cfg_dict['ov_limit_mV'])
+        builder.add_16bit_uint(cfg_dict['uv_limit_mV'])
+        builder.add_16bit_uint(cfg_dict['oc_thresh_adc'])
+        builder.add_16bit_uint(cfg_dict['oc_retry'])
+        builder.add_16bit_uint(cfg_dict['oc_cooldown_ms'])
+        builder.add_32bit_uint(cfg_dict['healthy_state_ms']) # 32-bit
+
+        payload = builder.to_registers()
+        return self._write_multiple(0, payload)   
+
+    
     def _reconnect(self):
         try:
             self.client.close()
@@ -89,22 +150,25 @@ class BMS:
             
         return p
 
-    def set_mosfet_mode(self, mode_val):
+    def set_bms_mode(self, mode_val):
         """0=Reset, 2=Discharge, 3=Off"""
-        return self._write(self.REG_MOSFET_CTRL, mode_val)
+        return self._write_single(self.REG_MOSFET_CTRL, mode_val)
 
-    def set_ov_limit(self, limit_mV):
-        return self._write(self.REG_OV_LIMIT, int(limit_mV))
-
-    def set_uv_limit(self, limit_mV):
-        return self._write(self.REG_UV_LIMIT, int(limit_mV))
-
-    def _write(self, address, value):
+    def _write_single(self, address, value):
         try:
             if not self.client.connected:
                 self.client.connect()
             
-            self.client.write_register(address=address, value=value, device_id=self.slave_id, no_response_expected=True)
+            self.client.write_register(address=address, value=value, slave=self.slave_id)
+            return True
+        except:
+            self._reconnect()
+            return False
+        
+    def _write_multiple(self, address, values):
+        try:
+            if not self.client.connected: self.client.connect()
+            self.client.write_registers(address=address, values=values, slave=self.slave_id)
             return True
         except:
             self._reconnect()
