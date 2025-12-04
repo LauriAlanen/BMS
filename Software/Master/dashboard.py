@@ -44,9 +44,9 @@ for i, bms in enumerate(bms_units):
         data = bms.fetch_data()
         
         if data:
-            st.markdown(f"### Device {bms.slave_id} :green[ONLINE]")
+            st.markdown(f"### BMS {bms.slave_id} :green[ONLINE]")
         else:
-            st.markdown(f"### Device {bms.slave_id} :red[OFFLINE]")
+            st.markdown(f"### BMS {bms.slave_id} :red[OFFLINE]")
 
         if data:
             p = bms.get_influx_point()
@@ -59,6 +59,7 @@ for i, bms in enumerate(bms_units):
                     st.caption("MOSFET Control")
                     b1, b2, b3 = st.columns(3)
                     if b1.button("RST", key=f"r{bms.slave_id}"): bms.set_mosfet_mode(0)
+                    if b1.button("CHG", key=f"c{bms.slave_id}"): bms.set_mosfet_mode(1)
                     if b2.button("DSG", key=f"d{bms.slave_id}"): bms.set_mosfet_mode(2)
                     if b3.button("OFF", key=f"o{bms.slave_id}"): bms.set_mosfet_mode(3)
 
@@ -78,6 +79,7 @@ for i, bms in enumerate(bms_units):
                 m2.metric("Current", f"{data['current_a']} A")
                 m3.metric("Pack Voltage", f"{data['pack_voltage']:.2f} V")
                 m4.metric("Max Temp", f"{max(data['temps_c'])}°C")
+                m4.metric("Min Temp", f"{min(data['temps_c'])}°C")
 
                 st.bar_chart(data['cells'])
             

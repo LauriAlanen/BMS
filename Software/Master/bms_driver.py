@@ -104,7 +104,7 @@ class BMS:
             if not self.client.connected:
                 self.client.connect()
             
-            self.client.write_register(address, value, slave=self.slave_id)
+            self.client.write_register(address=address, value=value, device_id=self.slave_id, no_response_expected=True)
             return True
         except:
             self._reconnect()
