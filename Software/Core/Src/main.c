@@ -56,7 +56,7 @@
 
 /* USER CODE BEGIN PV */
 BMS_handle_t bms;
-extern BMS_control_t *MODBUS_in;
+extern BMS_input_t *MODBUS_in;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -110,12 +110,13 @@ int main(void) {
 
   /* Initialize all configured peripherals */
   /* USER CODE BEGIN 2 */
+  BMS_init(&bms);
   MX_GPIO_Init();
   MX_USART2_UART_Init();
   MX_ADC_Init();
   LL_SYSTICK_EnableIT();
   MODBUS_init();
-  BMS_init(&bms);
+  BMS_copy_conf_to_modbus(&bms, MODBUS_in);
 
   LL_GPIO_ResetOutputPin(MUX_INH_GPIO_Port, MUX_INH_Pin);
   /* USER CODE END 2 */
@@ -125,6 +126,8 @@ int main(void) {
 
   MODBUS_out.bms_id = 1;
   MODBUS_in->mosfet_control = BMS_STATE_OFF;
+
+  UART_Send_String(USART2, "Starting main loop\r\n");
 
   while (1) {
     eMBPoll();

@@ -27,7 +27,22 @@ void BMS_init(BMS_handle_t *handle) {
   memset(handle, 0, sizeof(BMS_handle_t));
   handle->last_time_ms = util_get_sys_time();
   handle->last_slow_loop_ms = util_get_sys_time();
-  handle->remaining_capacity_mAh = BATTERY_CAPACITY_MAH / 2.0f;
+  handle->remaining_capacity_mAh =
+      BATTERY_CAPACITY_DEFAULT_MAH / 2.0f; // Set initially to 50%
+
+  // Set configs to default values
+  handle->conf.slow_loop_interval_ms = SLOW_LOOP_INTERVAL_DEFAULT_MS;
+  handle->conf.ocv_quiet_current_mA = OCV_QUIET_CURRENT_DEFAULT_mA;
+  handle->conf.ocv_rest_top_mV = OCV_REST_TOP_DEFAULT_mV;
+  handle->conf.ocv_rest_bottom_mV = OCV_REST_BOTTOM_DEFAULT_mV;
+  handle->conf.battery_capacity_mAh = BATTERY_CAPACITY_DEFAULT_MAH;
+  handle->conf.ocv_settling_time_ms = OCV_SETTLING_TIME_DEFAULT_MS;
+  handle->conf.overvoltage_limit_mV = OVERVOLTAGE_LIMIT_DEFAULT_mV;
+  handle->conf.undervoltage_limit_mV = UNDERVOLTAGE_LIMIT_DEFAULT_mV;
+  handle->conf.oc_threshold_high_adc = OC_THRESHOLD_HIGH_ADC_DEFAULT;
+  handle->conf.oc_retry_count = OC_RETRY_COUNT_DEFAULT;
+  handle->conf.oc_retry_cooldown_ms = OC_RETRY_COOLDOWN_DEFAULT_MS;
+  handle->conf.oc_healthy_state_ms = OC_HEALTHY_STATE_DEFAULT_MS;
 }
 
 // Note that this runs two different loops
@@ -44,7 +59,7 @@ void BMS_update(BMS_handle_t *handle) {
   pBMS_update_coulomb_counter(handle);
 
   // Slow loop start
-  if ((now - handle->last_slow_loop_ms) >= SLOW_LOOP_INTERVAL_MS) {
+  if ((now - handle->last_slow_loop_ms) >= handle->conf.slow_loop_interval_ms) {
     handle->last_slow_loop_ms = now;
 
     for (int i = 0; i < BMS_MAX_CELLS; i++) {
@@ -57,6 +72,9 @@ void BMS_update(BMS_handle_t *handle) {
       float temperature_c = pBMS_calc_temp_from_adc(raw_temperature);
       handle->cell_temperature_c[i] = (int16_t)(temperature_c * 100.0f);
     }
+
+    handle->cell_voltage_mV[1] = 3800; // For testing overvoltage
+    handle->cell_voltage_mV[2] = 3700; // For testing overvoltage
 
     if (BMS_overvoltage_protection(handle)) {
       UTIL_FLAG_SET(handle->flags, BMS_FLAG_OVERVOLTAGE);
@@ -90,7 +108,9 @@ USHORT BMS_get_cell_temperature_c(BMS_handle_t *handle, int channel) {
 }
 
 USHORT BMS_get_soc(BMS_handle_t *handle) {
-  float soc = (handle->remaining_capacity_mAh / BATTERY_CAPACITY_MAH) * 100.0f;
+  float soc = (handle->remaining_capacity_mAh /
+               (float)handle->conf.battery_capacity_mAh) *
+              100.0f;
   return (USHORT)(soc * 100.0f);
 }
 
@@ -184,21 +204,24 @@ static void pBMS_update_coulomb_counter(BMS_handle_t *handle) {
       charge_step_mAh; // Chargestep positive on discharge, negative on charge
 
   // Clamping, not the ideal case but might happen due to inaccuracy
-  if (handle->remaining_capacity_mAh > BATTERY_CAPACITY_MAH)
-    handle->remaining_capacity_mAh = BATTERY_CAPACITY_MAH;
+  if (handle->remaining_capacity_mAh > (float)handle->conf.battery_capacity_mAh)
+    handle->remaining_capacity_mAh = (float)handle->conf.battery_capacity_mAh;
   if (handle->remaining_capacity_mAh < 0.0f)
     handle->remaining_capacity_mAh = 0.0f;
 }
 
+/* This is still kinda problematic in case one of the cells is extremely
+ unbalanced */
 static void pBMS_try_ocv_recalibration(BMS_handle_t *handle) {
   uint32_t now = util_get_sys_time();
 
-  if (abs(handle->current_mA) <= OCV_QUIET_CURRENT_mA) {
+  if (abs(handle->current_mA) <= handle->conf.ocv_quiet_current_mA) {
     if (handle->rest_start_time_ms == 0) {
       handle->rest_start_time_ms = now;
     }
 
-    if ((now - handle->rest_start_time_ms) >= OCV_SETTLING_TIME_MS) {
+    if ((now - handle->rest_start_time_ms) >=
+        handle->conf.ocv_settling_time_ms) {
 
       uint16_t max_cell_mV = 0;
       for (int i = 0; i < BMS_MAX_CELLS; i++) {
@@ -206,8 +229,9 @@ static void pBMS_try_ocv_recalibration(BMS_handle_t *handle) {
           max_cell_mV = BMS_get_cell_voltage_mV(handle, i);
       }
 
-      if (max_cell_mV >= OCV_REST_TOP_mV) {
-        handle->remaining_capacity_mAh = BATTERY_CAPACITY_MAH;
+      if (max_cell_mV >= handle->conf.ocv_rest_top_mV) {
+        handle->remaining_capacity_mAh =
+            (float)handle->conf.battery_capacity_mAh;
       }
 
       uint16_t min_cell_mV = 0xFFFF;
@@ -215,7 +239,8 @@ static void pBMS_try_ocv_recalibration(BMS_handle_t *handle) {
         if (BMS_get_cell_voltage_mV(handle, i) < min_cell_mV)
           min_cell_mV = BMS_get_cell_voltage_mV(handle, i);
       }
-      if (min_cell_mV <= OCV_REST_BOTTOM_mV) {
+
+      if (min_cell_mV <= handle->conf.ocv_rest_bottom_mV) {
         handle->remaining_capacity_mAh = 0;
       }
     }
@@ -236,7 +261,7 @@ void BMS_mode_set_charge(BMS_handle_t *handle) {
 
   LL_GPIO_ResetOutputPin(G_DSG_GPIO_Port, G_DSG_Pin);
   LL_GPIO_SetOutputPin(G_CHG_GPIO_Port, G_CHG_Pin);
-  LL_GPIO_ResetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
+  LL_GPIO_SetOutputPin(LED_BUILTIN_GPIO_Port, LED_BUILTIN_Pin);
 }
 
 void BMS_mode_set_discharge(BMS_handle_t *handle) {
@@ -266,7 +291,7 @@ void BMS_mode_set_off(BMS_handle_t *handle) {
 
 void BMS_reset_faults(BMS_handle_t *handle) {
   handle->oc_retry_count = 0;
-  handle->fault_start_time = 0;
+  handle->fault_start_time_ms = 0;
 
   UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERCURRENT);
 
@@ -278,26 +303,28 @@ void BMS_overcurrent_protection(BMS_handle_t *handle) {
 
   if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERCURRENT)) {
 
-    if (handle->oc_retry_count >= OC_MAX_RETRIES) {
+    if (handle->oc_retry_count >= handle->conf.oc_retry_count) {
       return;
     }
 
-    if (handle->fault_start_time == 0) {
-      handle->fault_start_time = now;
+    if (handle->fault_start_time_ms == 0) {
+      handle->fault_start_time_ms = now;
     }
 
-    if ((now - handle->fault_start_time) >= OC_COOLDOWN_MS) {
+    if ((now - handle->fault_start_time_ms) >=
+        handle->conf.oc_retry_cooldown_ms) {
       handle->oc_retry_count++;
-      handle->fault_start_time = 0;
+      handle->fault_start_time_ms = 0;
       UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERCURRENT);
     }
   } else {
-    if ((now - handle->last_healthy_time) >= HEALTY_STATE_MS) {
+    if ((now - handle->last_healthy_time_ms) >=
+        handle->conf.oc_healthy_state_ms) {
       handle->oc_retry_count = 0;
     }
 
-    handle->last_healthy_time = now;
-    handle->fault_start_time = 0;
+    handle->last_healthy_time_ms = now;
+    handle->fault_start_time_ms = 0;
   }
 }
 
@@ -305,7 +332,7 @@ uint8_t BMS_overvoltage_protection(BMS_handle_t *handle) {
   for (int i = 0; i < BMS_MAX_CELLS; i++) {
     uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
 
-    if (voltage > OVERVOLTAGE_LIMIT) {
+    if (voltage > handle->conf.overvoltage_limit_mV) {
       return 1;
     }
   }
@@ -316,7 +343,7 @@ uint8_t BMS_undervoltage_protection(BMS_handle_t *handle) {
   for (int i = 0; i < BMS_MAX_CELLS; i++) {
     uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
 
-    if (voltage < UNDERVOLTAGE_LIMIT) {
+    if (voltage < handle->conf.undervoltage_limit_mV) {
       return 1;
     }
   }
@@ -329,4 +356,12 @@ uint8_t BMS_undervoltage_protection(BMS_handle_t *handle) {
     }
   }
   return 0;
+}
+
+void BMS_copy_conf_from_modbus(BMS_handle_t *handle, BMS_input_t *modbus) {
+  memcpy(&handle->conf, &modbus->conf, sizeof(BMS_config_t));
+}
+
+void BMS_copy_conf_to_modbus(BMS_handle_t *handle, BMS_input_t *modbus_input) {
+  memcpy(&modbus_input->conf, &handle->conf, sizeof(BMS_config_t));
 }
