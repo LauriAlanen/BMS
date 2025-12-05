@@ -21,7 +21,7 @@ class BMS:
     REG_HEALTHY_STATE  = 13 # 32-bit (13-14)
     
     # --- Configuration ---
-    READ_LEN_TELEMETRY = 9
+    READ_LEN_TELEMETRY = 11
     READ_LEN_CONFIG    = 15
     MAX_CELLS = 4
     MAX_TEMPS = 2
@@ -58,19 +58,23 @@ class BMS:
             if rr.isError():
                 return None
             
-            regs = rr.registers
-            
-            data = {
-                "id": regs[0],
-                "cells": [regs[1 + i]/1000.0 for i in range(self.MAX_CELLS)],
-                "current_a": self._to_signed(regs[5]) / 1000.0,
-                "temps_c": [self._to_signed(regs[6 + i])/100.0 for i in range(self.MAX_TEMPS)],
-                "soc": regs[8] / 100.0
-            }
+            decoder = BinaryPayloadDecoder.fromRegisters(
+                rr.registers, 
+                byteorder=Endian.BIG, 
+                wordorder=Endian.LITTLE
+            )            
+
+            data = {}
+            data["id"] = decoder.decode_16bit_uint()
+            data["cells"] = [decoder.decode_16bit_uint() / 1000.0 for _ in range(self.MAX_CELLS)]
+            data["current_a"] = self._to_signed(decoder.decode_16bit_uint()) / 1000.0
+            data["temps_c"] = [self._to_signed(decoder.decode_16bit_uint()) / 100.0 for _ in range(self.MAX_TEMPS)]
+            data["soc"] = decoder.decode_16bit_uint() / 100.0
+            data["flags"] = decoder.decode_32bit_uint()
             
             data["pack_voltage"] = sum(data["cells"])
-            data["max_cell_v"] = max(data["cells"])
-            data["min_cell_v"] = min(data["cells"])
+            data["max_cell_v"] = max(data["cells"]) if data["cells"] else 0
+            data["min_cell_v"] = min(data["cells"]) if data["cells"] else 0
             
             return data
         except Exception:
