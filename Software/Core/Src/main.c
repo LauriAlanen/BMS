@@ -177,6 +177,8 @@ int main(void) {
         BMS_mode_set_off(&bms);
         break;
       }
+
+      BMS_copy_conf_from_modbus(&bms, MODBUS_in);
     }
     /* USER CODE END WHILE */
   }

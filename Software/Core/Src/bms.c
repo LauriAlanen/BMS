@@ -27,8 +27,8 @@ void BMS_init(BMS_handle_t *handle) {
   memset(handle, 0, sizeof(BMS_handle_t));
   handle->last_time_ms = util_get_sys_time();
   handle->last_slow_loop_ms = util_get_sys_time();
-  handle->remaining_capacity_mAh =
-      BATTERY_CAPACITY_DEFAULT_MAH / 2.0f; // Set initially to 50%
+  // Set initially to 50%
+  handle->remaining_capacity_mAh = BATTERY_CAPACITY_DEFAULT_MAH / 2.0f;
 
   // Set configs to default values
   handle->conf.slow_loop_interval_ms = SLOW_LOOP_INTERVAL_DEFAULT_MS;
@@ -73,8 +73,8 @@ void BMS_update(BMS_handle_t *handle) {
       handle->cell_temperature_c[i] = (int16_t)(temperature_c * 100.0f);
     }
 
-    handle->cell_voltage_mV[1] = 3800; // For testing overvoltage
-    handle->cell_voltage_mV[2] = 3700; // For testing overvoltage
+    handle->cell_voltage_mV[1] = 3800;
+    handle->cell_voltage_mV[2] = 3700;
 
     if (BMS_overvoltage_protection(handle)) {
       UTIL_FLAG_SET(handle->flags, BMS_FLAG_OVERVOLTAGE);
@@ -211,15 +211,17 @@ static void pBMS_update_coulomb_counter(BMS_handle_t *handle) {
 }
 
 /* This is still kinda problematic in case one of the cells is extremely
- unbalanced */
+ unbalanced. At the end low cell voltage "wins" */
 static void pBMS_try_ocv_recalibration(BMS_handle_t *handle) {
   uint32_t now = util_get_sys_time();
 
+  // Check if we can try recalibration
   if (abs(handle->current_mA) <= handle->conf.ocv_quiet_current_mA) {
     if (handle->rest_start_time_ms == 0) {
       handle->rest_start_time_ms = now;
     }
 
+    // Wait for battery to settle
     if ((now - handle->rest_start_time_ms) >=
         handle->conf.ocv_settling_time_ms) {
 
@@ -293,8 +295,9 @@ void BMS_reset_faults(BMS_handle_t *handle) {
   handle->oc_retry_count = 0;
   handle->fault_start_time_ms = 0;
 
-  UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERCURRENT);
-
+  UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERVOLTAGE | BMS_FLAG_UNDERVOLTAGE |
+                                     BMS_FLAG_OVERTEMP | BMS_FLAG_UNDERTEMP |
+                                     BMS_FLAG_OVERCURRENT);
   LL_ADC_ClearFlag_AWD1(ADC1);
 }
 
@@ -302,15 +305,15 @@ void BMS_overcurrent_protection(BMS_handle_t *handle) {
   uint32_t now = util_get_sys_time();
 
   if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERCURRENT)) {
-
     if (handle->oc_retry_count >= handle->conf.oc_retry_count) {
-      return;
+      return; // Issue persists, requires a manual reset
     }
 
     if (handle->fault_start_time_ms == 0) {
       handle->fault_start_time_ms = now;
     }
 
+    // Clear fault after cooldown
     if ((now - handle->fault_start_time_ms) >=
         handle->conf.oc_retry_cooldown_ms) {
       handle->oc_retry_count++;
@@ -318,6 +321,7 @@ void BMS_overcurrent_protection(BMS_handle_t *handle) {
       UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERCURRENT);
     }
   } else {
+    // System recovered, reset retry count
     if ((now - handle->last_healthy_time_ms) >=
         handle->conf.oc_healthy_state_ms) {
       handle->oc_retry_count = 0;
@@ -360,6 +364,10 @@ uint8_t BMS_undervoltage_protection(BMS_handle_t *handle) {
 
 void BMS_copy_conf_from_modbus(BMS_handle_t *handle, BMS_input_t *modbus) {
   memcpy(&handle->conf, &modbus->conf, sizeof(BMS_config_t));
+
+  // This violates the functions purpose, but remains like this for now
+  LL_ADC_SetAnalogWDThresholds(ADC1, LL_ADC_AWD_THRESHOLD_HIGH,
+                               handle->conf.oc_threshold_high_adc);
 }
 
 void BMS_copy_conf_to_modbus(BMS_handle_t *handle, BMS_input_t *modbus_input) {
