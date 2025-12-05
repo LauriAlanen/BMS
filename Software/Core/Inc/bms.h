@@ -16,6 +16,8 @@
 #define RESISTOR_SERIES 10000.0f
 #define R_NOMINAL 10000.0f
 #define T_NOMINAL 298.15f
+#define MIN_TEMP -2000
+#define MAX_TEMP 4000
 
 // Current Sensing
 #define V_IN 3.3f
@@ -55,7 +57,7 @@ typedef struct {
   float remaining_capacity_mAh;
   int16_t current_mA;
   uint16_t cell_voltage_mV[BMS_MAX_CELLS];
-  uint16_t cell_temperature_c[BMS_MAX_TEMP_SENSORS];
+  int16_t cell_temperature_c[BMS_MAX_TEMP_SENSORS];
   uint32_t last_time_ms;
   uint32_t last_slow_loop_ms;
   uint32_t flags;

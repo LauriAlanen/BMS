@@ -55,7 +55,7 @@ void BMS_update(BMS_handle_t *handle) {
     for (int i = 0; i < BMS_MAX_TEMP_SENSORS; i++) {
       uint16_t raw_temperature = pBMS_hw_read_temp_adc(i);
       float temperature_c = pBMS_calc_temp_from_adc(raw_temperature);
-      handle->cell_temperature_c[i] = (uint16_t)(temperature_c * 100.0f);
+      handle->cell_temperature_c[i] = (int16_t)(temperature_c * 100.0f);
     }
 
     if (BMS_overvoltage_protection(handle)) {
@@ -86,7 +86,7 @@ USHORT BMS_get_pack_current_mA(BMS_handle_t *handle) {
 USHORT BMS_get_cell_temperature_c(BMS_handle_t *handle, int channel) {
   if (channel >= BMS_MAX_TEMP_SENSORS)
     return 0;
-  return handle->cell_temperature_c[channel];
+  return (USHORT)handle->cell_temperature_c[channel];
 }
 
 USHORT BMS_get_soc(BMS_handle_t *handle) {
@@ -317,6 +317,14 @@ uint8_t BMS_undervoltage_protection(BMS_handle_t *handle) {
     uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
 
     if (voltage < UNDERVOLTAGE_LIMIT) {
+      return 1;
+    }
+  }
+
+  for (int i = 0; i < BMS_MAX_TEMP_SENSORS; i++) {
+    int16_t temperature = (int16_t)BMS_get_cell_temperature_c(handle, i);
+
+    if (temperature < MIN_TEMP || temperature > MAX_TEMP) {
       return 1;
     }
   }
