@@ -18,6 +18,7 @@ static uint16_t pBMS_hw_read_voltage_adc(uint8_t cell_idx);
 static uint16_t pBMS_hw_read_temp_adc(uint8_t channel);
 static void pBMS_update_coulomb_counter(BMS_handle_t *handle);
 static void pBMS_try_ocv_recalibration(BMS_handle_t *handle);
+static void pBMS_try_overcurrrent_recovery(BMS_handle_t *handle);
 static uint16_t pBMS_calc_voltage_from_adc(uint16_t raw_voltage);
 static float pBMS_calc_current_from_adc(uint16_t raw_current);
 static float pBMS_calc_temp_from_adc(uint16_t raw_temperature);
@@ -73,8 +74,8 @@ void BMS_update(BMS_handle_t *handle) {
       handle->cell_temperature_c[i] = (int16_t)(temperature_c * 100.0f);
     }
 
-    handle->cell_voltage_mV[1] = 3800;
-    handle->cell_voltage_mV[2] = 3700;
+    handle->cell_voltage_mV[1] = 3512;
+    handle->cell_voltage_mV[2] = 3652;
 
     if (BMS_overvoltage_protection(handle)) {
       UTIL_FLAG_SET(handle->flags, BMS_FLAG_OVERVOLTAGE);
@@ -251,6 +252,40 @@ static void pBMS_try_ocv_recalibration(BMS_handle_t *handle) {
   }
 }
 
+void pBMS_try_overcurrrent_recovery(BMS_handle_t *handle) {
+  uint32_t now = util_get_sys_time();
+
+  if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERCURRENT)) {
+    if (handle->oc_retry_count >= handle->conf.oc_retry_count) {
+      UTIL_FLAG_SET(handle->flags, BMS_FLAG_RESTART_REQUIRED);
+      return; // Issue persists, requires a manual reset
+    }
+
+    if (handle->fault_start_time_ms == 0) {
+      handle->fault_start_time_ms = now;
+    }
+
+    // Clear fault after cooldown
+    if ((now - handle->fault_start_time_ms) >=
+        handle->conf.oc_retry_cooldown_ms) {
+      handle->oc_retry_count++;
+      handle->fault_start_time_ms = 0;
+      UTIL_FLAG_CLEAR(handle->flags,
+                      BMS_FLAG_OVERCURRENT | BMS_FLAG_RESTART_REQUIRED);
+    }
+  } else {
+    // System recovered, reset retry count
+    // THIS CAN BE REMOVED
+    if ((now - handle->last_healthy_time_ms) >=
+        handle->conf.oc_healthy_state_ms) {
+      handle->oc_retry_count = 0;
+    }
+
+    handle->last_healthy_time_ms = now;
+    handle->fault_start_time_ms = 0;
+  }
+}
+
 void BMS_mode_set_charge(BMS_handle_t *handle) {
   if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERVOLTAGE | BMS_FLAG_OVERTEMP |
                                           BMS_FLAG_UNDERTEMP |
@@ -268,8 +303,9 @@ void BMS_mode_set_charge(BMS_handle_t *handle) {
 
 void BMS_mode_set_discharge(BMS_handle_t *handle) {
   if (UTIL_FLAG_IS_SET(handle->flags,
-                       BMS_FLAG_UNDERVOLTAGE | BMS_FLAG_OVERTEMP |
-                           BMS_FLAG_UNDERTEMP | BMS_FLAG_OVERCURRENT)) {
+                       BMS_FLAG_UNDERVOLTAGE | BMS_FLAG_OVERVOLTAGE |
+                           BMS_FLAG_OVERTEMP | BMS_FLAG_UNDERTEMP |
+                           BMS_FLAG_OVERCURRENT)) {
     return;
   }
 
@@ -297,39 +333,13 @@ void BMS_reset_faults(BMS_handle_t *handle) {
 
   UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERVOLTAGE | BMS_FLAG_UNDERVOLTAGE |
                                      BMS_FLAG_OVERTEMP | BMS_FLAG_UNDERTEMP |
-                                     BMS_FLAG_OVERCURRENT);
+                                     BMS_FLAG_OVERCURRENT |
+                                     BMS_FLAG_RESTART_REQUIRED);
   LL_ADC_ClearFlag_AWD1(ADC1);
 }
 
-void BMS_overcurrent_protection(BMS_handle_t *handle) {
-  uint32_t now = util_get_sys_time();
-
-  if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERCURRENT)) {
-    if (handle->oc_retry_count >= handle->conf.oc_retry_count) {
-      return; // Issue persists, requires a manual reset
-    }
-
-    if (handle->fault_start_time_ms == 0) {
-      handle->fault_start_time_ms = now;
-    }
-
-    // Clear fault after cooldown
-    if ((now - handle->fault_start_time_ms) >=
-        handle->conf.oc_retry_cooldown_ms) {
-      handle->oc_retry_count++;
-      handle->fault_start_time_ms = 0;
-      UTIL_FLAG_CLEAR(handle->flags, BMS_FLAG_OVERCURRENT);
-    }
-  } else {
-    // System recovered, reset retry count
-    if ((now - handle->last_healthy_time_ms) >=
-        handle->conf.oc_healthy_state_ms) {
-      handle->oc_retry_count = 0;
-    }
-
-    handle->last_healthy_time_ms = now;
-    handle->fault_start_time_ms = 0;
-  }
+void BMS_manage_faults(BMS_handle_t *handle) {
+  pBMS_try_overcurrrent_recovery(handle);
 }
 
 uint8_t BMS_overvoltage_protection(BMS_handle_t *handle) {
@@ -337,6 +347,7 @@ uint8_t BMS_overvoltage_protection(BMS_handle_t *handle) {
     uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
 
     if (voltage > handle->conf.overvoltage_limit_mV) {
+      UTIL_FLAG_SET(handle->flags, BMS_FLAG_OVERVOLTAGE);
       return 1;
     }
   }
@@ -348,6 +359,7 @@ uint8_t BMS_undervoltage_protection(BMS_handle_t *handle) {
     uint16_t voltage = BMS_get_cell_voltage_mV(handle, i);
 
     if (voltage < handle->conf.undervoltage_limit_mV) {
+      UTIL_FLAG_SET(handle->flags, BMS_FLAG_UNDERVOLTAGE);
       return 1;
     }
   }

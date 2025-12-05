@@ -92,6 +92,7 @@ typedef struct __attribute__((packed)) {
   USHORT current_mA;
   USHORT cell_temperature_x100_c[BMS_MAX_TEMP_SENSORS];
   USHORT soc;
+  ULONG flags;
 } BMS_output_t;
 
 // This struct is used to receive data from MODBUS
@@ -109,6 +110,7 @@ typedef enum {
   BMS_FLAG_MODE_CHARGE = (1 << 5),
   BMS_FLAG_MODE_DISCHARGE = (1 << 6),
   BMS_FLAG_MODE_OFF = (1 << 7),
+  BMS_FLAG_RESTART_REQUIRED = (1 << 8)
 } BMS_flags_t;
 
 void BMS_init(BMS_handle_t *handle);
@@ -124,7 +126,7 @@ void BMS_mode_set_discharge(BMS_handle_t *handle);
 void BMS_mode_set_off(BMS_handle_t *handle);
 
 void BMS_reset_faults(BMS_handle_t *handle);
-void BMS_overcurrent_protection(BMS_handle_t *handle);
+void BMS_manage_faults(BMS_handle_t *handle);
 uint8_t BMS_overvoltage_protection(BMS_handle_t *handle);
 uint8_t BMS_undervoltage_protection(BMS_handle_t *handle);
 
