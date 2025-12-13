@@ -6,10 +6,10 @@
 #include "utils.h"
 #include <stdint.h>
 
-// Generic
+// Generic confgiurations
 #define BMS_MAX_CELLS 4
 #define BMS_MAX_TEMP_SENSORS 2
-#define SLOW_LOOP_INTERVAL_MS 500
+#define SLOW_LOOP_INTERVAL_DEFAULT_MS 500
 
 // NTC
 #define BETA 3984.0f
@@ -26,11 +26,11 @@
 #define R_SHUNT 0.003f
 
 // State of Charge
-#define BATTERY_CAPACITY_MAH 2500
-#define OCV_QUIET_CURRENT_mA 100
-#define OCV_SETTLING_TIME_MS 30000 // 30 secs for test
-#define OCV_REST_TOP_mV 3400
-#define OCV_REST_BOTTOM_mV 3000
+#define OCV_QUIET_CURRENT_DEFAULT_mA 100
+#define OCV_REST_TOP_DEFAULT_mV 3400
+#define OCV_REST_BOTTOM_DEFAULT_mV 3000
+#define BATTERY_CAPACITY_DEFAULT_MAH 2500
+#define OCV_SETTLING_TIME_DEFAULT_MS 30000
 
 // Mosfet flags
 #define BMS_STATE_RESET 0
@@ -39,21 +39,37 @@
 #define BMS_STATE_OFF 3
 
 // Safety
-#define OVERVOLTAGE_LIMIT 3700
-#define UNDERVOLTAGE_LIMIT 2900
-#define OC_THRESHOLD_HIGH_DEFAULT 3900 // Pure adc value
-#define OC_MAX_RETRIES 3
-#define OC_COOLDOWN_MS 2000
-#define HEALTY_STATE_MS 30000
+#define OVERVOLTAGE_LIMIT_DEFAULT_mV 3700
+#define UNDERVOLTAGE_LIMIT_DEFAULT_mV 2900
+#define OC_THRESHOLD_HIGH_ADC_DEFAULT 3900 // Pure adc value
+#define OC_RETRY_COUNT_DEFAULT 3
+#define OC_RETRY_COOLDOWN_DEFAULT_MS 2000
+#define OC_HEALTHY_STATE_DEFAULT_MS 30000
 
 typedef struct {
   GPIO_TypeDef *port;
   uint32_t pin;
 } MuxPin_t;
 
+typedef struct __attribute__((packed)) {
+  USHORT slow_loop_interval_ms;
+  USHORT ocv_quiet_current_mA;
+  USHORT ocv_rest_top_mV;
+  USHORT ocv_rest_bottom_mV;
+  ULONG battery_capacity_mAh;
+  USHORT ocv_settling_time_ms;
+  USHORT overvoltage_limit_mV;
+  USHORT undervoltage_limit_mV;
+  USHORT oc_threshold_high_adc;
+  USHORT oc_retry_count;
+  USHORT oc_retry_cooldown_ms;
+  ULONG oc_healthy_state_ms;
+} BMS_config_t;
+
 // Used for storing BMS related variables
 // These are not sent anywhere by default
-typedef struct {
+typedef struct __attribute__((packed)) {
+  // State Variables
   float remaining_capacity_mAh;
   int16_t current_mA;
   uint16_t cell_voltage_mV[BMS_MAX_CELLS];
@@ -62,27 +78,28 @@ typedef struct {
   uint32_t last_slow_loop_ms;
   uint32_t flags;
   uint8_t oc_retry_count;
-  uint32_t fault_start_time;
-  uint32_t last_healthy_time;
+  uint32_t fault_start_time_ms;
+  uint32_t last_healthy_time_ms;
   uint32_t rest_start_time_ms;
+  BMS_config_t conf;
 } BMS_handle_t;
 
 // This struct is sent over MODBUS by DEFAULT
 // Note that for signed values 2s complement is used
-typedef struct {
+typedef struct __attribute__((packed)) {
   USHORT bms_id;
   USHORT cell_voltage_mV[BMS_MAX_CELLS];
   USHORT current_mA;
   USHORT cell_temperature_x100_c[BMS_MAX_TEMP_SENSORS];
   USHORT soc;
+  ULONG flags;
 } BMS_output_t;
 
 // This struct is used to receive data from MODBUS
-typedef struct {
-  USHORT mosfet_control; // 0=off, 1=charge, 2=discharge
-  USHORT cell_high_threshold;
-  USHORT cell_low_threshold;
-} BMS_control_t;
+typedef struct __attribute__((packed)) {
+  USHORT mosfet_control;
+  BMS_config_t conf;
+} BMS_input_t;
 
 typedef enum {
   BMS_FLAG_OVERVOLTAGE = (1 << 0),
@@ -93,6 +110,7 @@ typedef enum {
   BMS_FLAG_MODE_CHARGE = (1 << 5),
   BMS_FLAG_MODE_DISCHARGE = (1 << 6),
   BMS_FLAG_MODE_OFF = (1 << 7),
+  BMS_FLAG_RESTART_REQUIRED = (1 << 8)
 } BMS_flags_t;
 
 void BMS_init(BMS_handle_t *handle);
@@ -108,8 +126,11 @@ void BMS_mode_set_discharge(BMS_handle_t *handle);
 void BMS_mode_set_off(BMS_handle_t *handle);
 
 void BMS_reset_faults(BMS_handle_t *handle);
-void BMS_overcurrent_protection(BMS_handle_t *handle);
+void BMS_manage_faults(BMS_handle_t *handle);
 uint8_t BMS_overvoltage_protection(BMS_handle_t *handle);
 uint8_t BMS_undervoltage_protection(BMS_handle_t *handle);
+
+void BMS_copy_conf_from_modbus(BMS_handle_t *handle, BMS_input_t *modbus);
+void BMS_copy_conf_to_modbus(BMS_handle_t *handle, BMS_input_t *modbus);
 
 #endif // __BMS_H__

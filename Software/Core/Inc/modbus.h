@@ -8,10 +8,10 @@
 #include "port_internal.h"
 
 #define REG_HOLDING_START 1
-#define REG_HOLDING_NREGS (sizeof(BMS_control_t) / sizeof(USHORT))
+#define REG_HOLDING_NREGS 15
 
 #define REG_INPUT_START 1
-#define REG_INPUT_NREGS (sizeof(BMS_output_t) / sizeof(USHORT))
+#define REG_INPUT_NREGS 11
 
 #define SLAVE_ID 0x01
 #define MB_BAUDRATE 9600

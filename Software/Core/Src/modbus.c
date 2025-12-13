@@ -10,7 +10,7 @@ void Error_Handler(void);
 
 static USHORT usRegHoldingBuf[REG_HOLDING_NREGS] = {0};
 static USHORT usRegInputBuf[REG_INPUT_NREGS] = {0};
-BMS_control_t *MODBUS_in = (BMS_control_t *)&usRegHoldingBuf[0];
+BMS_input_t *MODBUS_in = (BMS_input_t *)&usRegHoldingBuf[0];
 
 void MODBUS_init(void) {
   eMBErrorCode eStatus;
@@ -51,7 +51,6 @@ eMBErrorCode eMBRegInputCB(UCHAR *pucRegBuffer, USHORT usAddress,
   return eStatus;
 }
 
-// Not in use at the moment, but might be needed later
 eMBErrorCode eMBRegHoldingCB(UCHAR *pucRegBuffer, USHORT usAddress,
                              USHORT usNRegs, eMBRegisterMode eMode) {
   eMBErrorCode eStatus = MB_ENOERR;
@@ -73,7 +72,7 @@ eMBErrorCode eMBRegHoldingCB(UCHAR *pucRegBuffer, USHORT usAddress,
       }
       break;
 
-    // Master is WRITING (Function Code 06, 16)
+    // Master is WRITING (Function Code 06)
     case MB_REG_WRITE:
       while (usNRegs > 0) {
         usRegHoldingBuf[iRegIndex] = *pucRegBuffer++ << 8;

@@ -56,7 +56,7 @@
 
 /* USER CODE BEGIN PV */
 BMS_handle_t bms;
-extern BMS_control_t *MODBUS_in;
+extern BMS_input_t *MODBUS_in;
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
@@ -110,12 +110,13 @@ int main(void) {
 
   /* Initialize all configured peripherals */
   /* USER CODE BEGIN 2 */
+  BMS_init(&bms);
   MX_GPIO_Init();
   MX_USART2_UART_Init();
   MX_ADC_Init();
   LL_SYSTICK_EnableIT();
   MODBUS_init();
-  BMS_init(&bms);
+  BMS_copy_conf_to_modbus(&bms, MODBUS_in);
 
   LL_GPIO_ResetOutputPin(MUX_INH_GPIO_Port, MUX_INH_Pin);
   /* USER CODE END 2 */
@@ -126,9 +127,11 @@ int main(void) {
   MODBUS_out.bms_id = 1;
   MODBUS_in->mosfet_control = BMS_STATE_OFF;
 
+  UART_Send_String(USART2, "Starting main loop\r\n");
+
   while (1) {
     eMBPoll();
-    BMS_overcurrent_protection(&bms);
+    BMS_manage_faults(&bms);
 
     // This is just used to relax the MCU a little
     if ((util_get_sys_time() - last_update) >= 10) {
@@ -149,6 +152,7 @@ int main(void) {
         MODBUS_out.cell_temperature_x100_c[0] = 3000;
       }
 
+      MODBUS_out.flags = bms.flags;
       MODBUS_set_output_buffer(&MODBUS_out);
 
       switch (MODBUS_in->mosfet_control) {
@@ -174,6 +178,8 @@ int main(void) {
         BMS_mode_set_off(&bms);
         break;
       }
+
+      BMS_copy_conf_from_modbus(&bms, MODBUS_in);
     }
     /* USER CODE END WHILE */
   }

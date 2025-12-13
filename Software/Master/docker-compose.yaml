@@ -9,10 +9,8 @@ services:
     environment:
       - DOCKER_INFLUXDB_INIT_MODE=setup
       - DOCKER_INFLUXDB_INIT_USERNAME=admin
-      - DOCKER_INFLUXDB_INIT_PASSWORD=project-manhattan
       - DOCKER_INFLUXDB_INIT_ORG=project-manhattan
       - DOCKER_INFLUXDB_INIT_BUCKET=bms_data
-      - DOCKER_INFLUXDB_INIT_ADMIN_TOKEN=manhattan-project
 
   grafana:
     image: grafana/grafana
@@ -23,25 +21,24 @@ services:
     depends_on:
       - influxdb
 
-  bms_poller:
+  bms_dashboard:
     build: .
-    restart: always
-    command: ["python", "-u", "modbus.py"]
+    ports:
+      - "8501:8501"
     devices:
       - "/dev/ttyUSB0:/dev/ttyUSB0"
+    privileged: true
     depends_on:
       - influxdb
-    environment:
-      - INFLUX_URL=http://influxdb:8086
 
-  modbus_mock:
-    build: .
-    restart: always
-    command: ["python", "-u", "modbus_mock_client.py"]
-    depends_on:
-      - influxdb
-    environment:
-      - INFLUX_URL=http://influxdb:8086
+  # modbus_mock:
+  #   build: .
+  #   restart: always
+  #   command: ["python", "-u", "modbus_mock_client.py"]
+  #   depends_on:
+  #     - influxdb
+  #   environment:
+  #     - INFLUX_URL=http://influxdb:8086
 
 volumes:
   grafana-data:

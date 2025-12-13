@@ -3,3 +3,4 @@ pyserial
 pymodbus[serial]
 Flask
 influxdb-client
+streamlit
