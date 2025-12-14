@@ -41,6 +41,8 @@
 // Safety
 #define OVERVOLTAGE_LIMIT_DEFAULT_mV 3700
 #define UNDERVOLTAGE_LIMIT_DEFAULT_mV 2900
+#define OVERTEMPERATURE_LIMIT_DEFAULT_c 80
+#define UNDERTEMPERATURE_LIMIT_DEFAULT_c -20
 #define OC_THRESHOLD_HIGH_ADC_DEFAULT 3900 // Pure adc value
 #define OC_RETRY_COUNT_DEFAULT 3
 #define OC_RETRY_COOLDOWN_DEFAULT_MS 2000
@@ -51,7 +53,7 @@ typedef struct {
   uint32_t pin;
 } MuxPin_t;
 
-typedef struct __attribute__((packed)) {
+typedef struct {
   USHORT slow_loop_interval_ms;
   USHORT ocv_quiet_current_mA;
   USHORT ocv_rest_top_mV;
@@ -60,6 +62,8 @@ typedef struct __attribute__((packed)) {
   USHORT ocv_settling_time_ms;
   USHORT overvoltage_limit_mV;
   USHORT undervoltage_limit_mV;
+  USHORT overtemperature_limit_c;
+  USHORT undertemperature_limit_c;
   USHORT oc_threshold_high_adc;
   USHORT oc_retry_count;
   USHORT oc_retry_cooldown_ms;
@@ -68,7 +72,7 @@ typedef struct __attribute__((packed)) {
 
 // Used for storing BMS related variables
 // These are not sent anywhere by default
-typedef struct __attribute__((packed)) {
+typedef struct {
   // State Variables
   float remaining_capacity_mAh;
   int16_t current_mA;
@@ -129,6 +133,8 @@ void BMS_reset_faults(BMS_handle_t *handle);
 void BMS_manage_faults(BMS_handle_t *handle);
 uint8_t BMS_overvoltage_protection(BMS_handle_t *handle);
 uint8_t BMS_undervoltage_protection(BMS_handle_t *handle);
+uint8_t BMS_overtemperature_protection(BMS_handle_t *handle);
+uint8_t BMS_undertemperature_protection(BMS_handle_t *handle);
 
 void BMS_copy_conf_from_modbus(BMS_handle_t *handle, BMS_input_t *modbus);
 void BMS_copy_conf_to_modbus(BMS_handle_t *handle, BMS_input_t *modbus);

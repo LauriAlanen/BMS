@@ -78,7 +78,6 @@ int main(void) {
 
   /* USER CODE BEGIN 1 */
   BMS_output_t MODBUS_out = {0};
-  uint32_t last_update = 0;
 
   /* USER CODE END 1 */
 
@@ -132,55 +131,45 @@ int main(void) {
   while (1) {
     eMBPoll();
     BMS_manage_faults(&bms);
+    BMS_update(&bms);
 
-    // This is just used to relax the MCU a little
-    if ((util_get_sys_time() - last_update) >= 10) {
-      last_update = util_get_sys_time();
-      BMS_update(&bms);
+    MODBUS_out.current_mA = BMS_get_pack_current_mA(&bms);
+    MODBUS_out.soc = BMS_get_soc(&bms);
 
-      MODBUS_out.current_mA = BMS_get_pack_current_mA(&bms);
-      MODBUS_out.soc = BMS_get_soc(&bms);
+    for (int i = 0; i < 4; i++)
+      MODBUS_out.cell_voltage_mV[i] = BMS_get_cell_voltage_mV(&bms, i);
+    for (int i = 0; i < 2; i++)
+      MODBUS_out.cell_temperature_x100_c[i] =
+          BMS_get_cell_temperature_c(&bms, i);
 
-      for (int i = 0; i < 4; i++)
-        MODBUS_out.cell_voltage_mV[i] = BMS_get_cell_voltage_mV(&bms, i);
-      for (int i = 0; i < 2; i++)
-        MODBUS_out.cell_temperature_x100_c[i] =
-            BMS_get_cell_temperature_c(&bms, i);
+    MODBUS_out.flags = bms.flags;
+    MODBUS_set_output_buffer(&MODBUS_out);
 
-      // Only for testing
-      if (UTIL_FLAG_IS_SET(bms.flags, BMS_FLAG_OVERCURRENT)) {
-        MODBUS_out.cell_temperature_x100_c[0] = 3000;
-      }
+    switch (MODBUS_in->mosfet_control) {
+    case BMS_STATE_RESET:
+      BMS_reset_faults(&bms);
+      BMS_mode_set_off(&bms);
+      break;
 
-      MODBUS_out.flags = bms.flags;
-      MODBUS_set_output_buffer(&MODBUS_out);
+    case BMS_STATE_OFF:
+      BMS_mode_set_off(&bms);
+      break;
 
-      switch (MODBUS_in->mosfet_control) {
-      case BMS_STATE_RESET:
-        BMS_reset_faults(&bms);
-        BMS_mode_set_off(&bms);
-        break;
+    case BMS_STATE_CHARGE:
+      BMS_mode_set_charge(
+          &bms); // HARDWARE MISTAKE Pin already reserved, wont work
+      break;
 
-      case BMS_STATE_OFF:
-        BMS_mode_set_off(&bms);
-        break;
+    case BMS_STATE_DISCHARGE:
+      BMS_mode_set_discharge(&bms);
+      break;
 
-      case BMS_STATE_CHARGE:
-        BMS_mode_set_charge(
-            &bms); // HARDWARE MISTAKE Pin already reserved, wont work
-        break;
-
-      case BMS_STATE_DISCHARGE:
-        BMS_mode_set_discharge(&bms);
-        break;
-
-      default:
-        BMS_mode_set_off(&bms);
-        break;
-      }
-
-      BMS_copy_conf_from_modbus(&bms, MODBUS_in);
+    default:
+      BMS_mode_set_off(&bms);
+      break;
     }
+
+    BMS_copy_conf_from_modbus(&bms, MODBUS_in);
     /* USER CODE END WHILE */
   }
 

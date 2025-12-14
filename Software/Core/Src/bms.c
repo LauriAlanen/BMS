@@ -40,6 +40,8 @@ void BMS_init(BMS_handle_t *handle) {
   handle->conf.ocv_settling_time_ms = OCV_SETTLING_TIME_DEFAULT_MS;
   handle->conf.overvoltage_limit_mV = OVERVOLTAGE_LIMIT_DEFAULT_mV;
   handle->conf.undervoltage_limit_mV = UNDERVOLTAGE_LIMIT_DEFAULT_mV;
+  handle->conf.overtemperature_limit_c = OVERTEMPERATURE_LIMIT_DEFAULT_c;
+  handle->conf.undertemperature_limit_c = UNDERTEMPERATURE_LIMIT_DEFAULT_c;
   handle->conf.oc_threshold_high_adc = OC_THRESHOLD_HIGH_ADC_DEFAULT;
   handle->conf.oc_retry_count = OC_RETRY_COUNT_DEFAULT;
   handle->conf.oc_retry_cooldown_ms = OC_RETRY_COOLDOWN_DEFAULT_MS;
@@ -48,7 +50,7 @@ void BMS_init(BMS_handle_t *handle) {
 
 // Note that this runs two different loops
 // Fast loop, time critical soc calculation and current sensing
-// Slow loop, voltage and temperature sensing
+// Slow loop, voltage, temperature sensing and "slow" protections
 void BMS_update(BMS_handle_t *handle) {
   uint32_t now = util_get_sys_time();
 
@@ -74,9 +76,8 @@ void BMS_update(BMS_handle_t *handle) {
       handle->cell_temperature_c[i] = (int16_t)(temperature_c * 100.0f);
     }
 
-    handle->cell_voltage_mV[1] = 3512;
-    handle->cell_voltage_mV[2] = 3652;
-
+    // Yes all of these could be optimzed into one loop but this is more
+    // readable
     if (BMS_overvoltage_protection(handle)) {
       UTIL_FLAG_SET(handle->flags, BMS_FLAG_OVERVOLTAGE);
       BMS_mode_set_off(handle);
@@ -84,6 +85,16 @@ void BMS_update(BMS_handle_t *handle) {
 
     if (BMS_undervoltage_protection(handle)) {
       UTIL_FLAG_SET(handle->flags, BMS_FLAG_UNDERVOLTAGE);
+      BMS_mode_set_off(handle);
+    }
+
+    if (BMS_overtemperature_protection(handle)) {
+      UTIL_FLAG_SET(handle->flags, BMS_FLAG_OVERTEMP);
+      BMS_mode_set_off(handle);
+    }
+
+    if (BMS_undertemperature_protection(handle)) {
+      UTIL_FLAG_SET(handle->flags, BMS_FLAG_UNDERTEMP);
       BMS_mode_set_off(handle);
     }
   }
@@ -124,6 +135,8 @@ static uint16_t pBMS_hw_read_voltage_adc(uint8_t cell) {
     else
       LL_GPIO_ResetOutputPin(MUX_PINS[i].port, MUX_PINS[i].pin);
   }
+
+  LL_mDelay(1); // Mux settling time
 
   LL_ADC_REG_SetSequencerRanks(ADC1, LL_ADC_REG_RANK_1, LL_ADC_CHANNEL_1);
   LL_ADC_ClearFlag_OVR(ADC1);
@@ -212,7 +225,9 @@ static void pBMS_update_coulomb_counter(BMS_handle_t *handle) {
 }
 
 /* This is still kinda problematic in case one of the cells is extremely
- unbalanced. At the end low cell voltage "wins" */
+ unbalanced. At the end low cell voltage "wins"
+ Also its little bit crude to just jump to 100 or 0 %
+*/
 static void pBMS_try_ocv_recalibration(BMS_handle_t *handle) {
   uint32_t now = util_get_sys_time();
 
@@ -275,17 +290,12 @@ void pBMS_try_overcurrrent_recovery(BMS_handle_t *handle) {
     }
   } else {
     // System recovered, reset retry count
-    // THIS CAN BE REMOVED
-    if ((now - handle->last_healthy_time_ms) >=
-        handle->conf.oc_healthy_state_ms) {
-      handle->oc_retry_count = 0;
-    }
 
-    handle->last_healthy_time_ms = now;
     handle->fault_start_time_ms = 0;
   }
 }
 
+// Generic BMS functions
 void BMS_mode_set_charge(BMS_handle_t *handle) {
   if (UTIL_FLAG_IS_SET(handle->flags, BMS_FLAG_OVERVOLTAGE | BMS_FLAG_OVERTEMP |
                                           BMS_FLAG_UNDERTEMP |
@@ -364,13 +374,32 @@ uint8_t BMS_undervoltage_protection(BMS_handle_t *handle) {
     }
   }
 
+  return 0;
+}
+
+uint8_t BMS_overtemperature_protection(BMS_handle_t *handle) {
   for (int i = 0; i < BMS_MAX_TEMP_SENSORS; i++) {
     int16_t temperature = (int16_t)BMS_get_cell_temperature_c(handle, i);
 
-    if (temperature < MIN_TEMP || temperature > MAX_TEMP) {
+    if (temperature > handle->conf.overtemperature_limit_c) {
+      UTIL_FLAG_SET(handle->flags, BMS_FLAG_OVERTEMP);
       return 1;
     }
   }
+
+  return 0;
+}
+
+uint8_t BMS_undertemperature_protection(BMS_handle_t *handle) {
+  for (int i = 0; i < BMS_MAX_TEMP_SENSORS; i++) {
+    int16_t temperature = (int16_t)BMS_get_cell_temperature_c(handle, i);
+
+    if (temperature < handle->conf.undertemperature_limit_c) {
+      UTIL_FLAG_SET(handle->flags, BMS_FLAG_UNDERTEMP);
+      return 1;
+    }
+  }
+
   return 0;
 }
 
